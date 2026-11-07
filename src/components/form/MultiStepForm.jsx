@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronRight, ChevronLeft, Send, CheckCircle, Loader } from 'lucide-react';
 import { submitInquiry } from '../../services/contactService';
@@ -6,6 +7,10 @@ import Turnstile from './Turnstile';
 import './MultiStepForm.css';
 
 const MultiStepForm = () => {
+  const location = useLocation();
+  const searchParams = new URLSearchParams(location.search);
+  const paramDest = searchParams.get('destination') || '';
+
   const [step, setStep] = useState(1);
   const totalSteps = 4;
   const [errors, setErrors] = useState({});
@@ -19,7 +24,9 @@ const MultiStepForm = () => {
   const [formData, setFormData] = useState({
     name: '', email: '', country: '', whatsapp: '',
     travelDates: '', travelers: '', accommodation: '',
-    interests: [], destinations: [], notes: ''
+    interests: [], 
+    destinations: paramDest ? [paramDest.charAt(0).toUpperCase() + paramDest.slice(1).toLowerCase()] : [], 
+    notes: ''
   });
 
   const handleInputChange = (e) => {

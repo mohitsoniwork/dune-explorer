@@ -132,7 +132,7 @@ const LuxuryTourCost = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_0038-01.jpeg"
+          src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Palace Stays and Tours"
           className="guide-hero-img"
         />
@@ -386,7 +386,7 @@ const LuxuryTourCost = () => {
             </Link>
 
             <Link to="/destinations" className="related-card">
-              <img src="/images/jaipur/DSC_8153-01.jpeg" alt="Jaipur Palace and Forts" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Jaipur Palace and Forts" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Royal Cities: Jaipur, Jodhpur & Udaipur</h3>
                 <span className="related-card-tag">Destinations</span>

@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
+import { useLenis } from 'lenis/react';
 import { rajasthanOverview, destinationsList } from '../data/destinations';
 import { usePageMeta } from '../hooks/usePageMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
@@ -15,19 +16,21 @@ const Destinations = () => {
       'Explore boutique heritage hotels in Rajasthan. Custom Golden Triangle tour packages covering Jaipur, Udaipur, Jodhpur, and Ranthambore.',
   });
 
+  const lenis = useLenis();
+
   useEffect(() => {
     if (location.hash) {
       const targetId = location.hash.replace('#', '');
       const el = document.getElementById(targetId);
       if (el) {
-        setTimeout(() => {
+        if (lenis) {
+          lenis.scrollTo(el, { offset: -110, duration: 1.2 });
+        } else {
           el.scrollIntoView({ behavior: 'smooth' });
-        }, 80);
-        return;
+        }
       }
     }
-    window.scrollTo(0, 0);
-  }, [location.hash, location.pathname]);
+  }, [location.hash, location.pathname, lenis]);
 
   return (
     <div className="destinations-page">
@@ -63,11 +66,17 @@ const Destinations = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
                 <div className="destination-img-wrapper">
-                  <AutoImageSlider images={dest.images} alt={dest.name} />
+                  <Link to={`/destination/${dest.id}`} aria-label={`View ${dest.name} Tour Itinerary`}>
+                    <AutoImageSlider images={dest.images} alt={dest.name} />
+                  </Link>
                 </div>
                 <div className="destination-content">
                   <span className="destination-subtitle">{dest.subtitle}</span>
-                  <h2>{dest.name}</h2>
+                  <h2>
+                    <Link to={`/destination/${dest.id}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                      {dest.name}
+                    </Link>
+                  </h2>
                   <p className="destination-desc">{dest.description}</p>
                   
                   <ul className="destination-highlights">
@@ -76,7 +85,7 @@ const Destinations = () => {
                     ))}
                   </ul>
 
-                  <Link to="/plan-journey" className="destination-btn">
+                  <Link to={`/destination/${dest.id}`} className="destination-btn">
                     Explore Tours
                   </Link>
                 </div>

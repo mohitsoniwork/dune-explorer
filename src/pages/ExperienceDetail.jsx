@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { experiencesData } from '../data/experiences';
 import { usePageMeta } from '../hooks/usePageMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
+import ExperiencePhotoSlider from '../components/common/ExperiencePhotoSlider';
 import './ExperienceDetail.css';
 
 const ExperienceDetail = () => {
@@ -52,6 +53,9 @@ const ExperienceDetail = () => {
           <span className="exp-detail-duration">{experience.duration}</span>
         </motion.div>
       </header>
+
+      {/* Photo Slider for Experience */}
+      <ExperiencePhotoSlider images={experience.images} title={experience.title} />
 
       <section className="exp-detail-content">
         <div className="container">

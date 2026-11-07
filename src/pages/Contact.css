@@ -1,10 +1,12 @@
+/* Hallmark · v2.0.0 · theme: editorial · genre: editorial */
+
 .contact-page {
-  background-color: var(--color-background, #fffdf0);
+  background-color: var(--color-background, var(--color-parchment));
 }
 
 .contact-hero {
   position: relative;
-  height: 58vh;
+  height: 58dvh;
   min-height: 400px;
   display: flex;
   align-items: flex-end;
@@ -23,7 +25,7 @@
 .contact-hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(26, 26, 26, 0.4) 0%, rgba(26, 26, 26, 0.7) 100%);
+  background: linear-gradient(180deg, var(--color-border-card) 0%, var(--color-overlay-dark) 100%);
 }
 
 .contact-hero-content {
@@ -32,15 +34,13 @@
   width: 100%;
   padding: 0 2rem 4rem;
   text-align: center;
-  color: var(--color-ivory, #fffdf0);
+  color: var(--color-ivory);
 }
 
 .contact-label {
   display: inline-block;
-  text-transform: uppercase;
-  letter-spacing: 3px;
   font-size: var(--fs-micro, 0.78rem);
-  color: var(--color-gold, #d9a441);
+  color: var(--color-gold);
   margin-bottom: 0.75rem;
 }
 
@@ -48,8 +48,9 @@
   font-family: var(--font-heading, 'Playfair Display', serif);
   font-size: clamp(2.25rem, 5vw, 4rem);
   margin-bottom: 0.5rem;
-  color: var(--color-ivory, #fffdf0);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+  color: var(--color-ivory);
+  text-wrap: balance;
+  text-shadow: 0 2px 12px var(--color-overlay-dark);
 }
 
 .contact-tagline {
@@ -57,8 +58,9 @@
   margin: 0 auto;
   font-size: var(--fs-body, 1.05rem);
   opacity: 0.92;
-  color: var(--color-ivory, #fffdf0);
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
+  color: var(--color-ivory);
+  text-wrap: balance;
+  text-shadow: 0 1px 8px var(--color-overlay-dark);
 }
 
 .contact-methods {
@@ -72,18 +74,18 @@
 }
 
 .contact-card {
-  background: var(--color-ivory, #fffdf0);
-  border: 1px solid var(--color-cream, #f4f0ce);
+  background: var(--color-parchment);
+  border: 1px solid var(--color-border-card-subtle);
   border-radius: var(--radius, 14px);
   padding: 2rem 1.5rem;
   text-align: center;
-  box-shadow: var(--shadow-sm, 0 4px 20px rgba(26, 26, 26, 0.06));
+  box-shadow: var(--shadow-sm);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .contact-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-md, 0 14px 40px rgba(26, 26, 26, 0.1));
+  box-shadow: var(--shadow-md);
 }
 
 .contact-card-icon {
@@ -93,8 +95,8 @@
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: var(--color-cream, #f4f0ce);
-  color: var(--color-camel, #8c5a10);
+  background: var(--color-sand-soft);
+  color: var(--color-oxblood);
   margin-bottom: 1rem;
 }
 
@@ -102,27 +104,32 @@
   font-family: var(--font-heading, 'Playfair Display', serif);
   font-size: var(--fs-h4, clamp(1.1rem, 1.5vw, 1.35rem));
   margin-bottom: 0.75rem;
-  color: var(--color-dark, #1a1a1a);
+  color: var(--color-dark);
+  text-wrap: balance;
 }
 
 .contact-card p {
-  color: var(--color-text-secondary, #4a4a4a);
+  color: var(--color-charcoal-body);
   font-size: var(--fs-small, 0.875rem);
   line-height: 1.6;
+  font-weight: 500;
 }
 
 .contact-card-link {
   display: inline-block;
   margin-top: 1rem;
   font-weight: 600;
-  color: var(--color-camel, #8c5a10);
+  font-size: 0.92rem;
+  color: var(--color-oxblood);
   text-decoration: none;
-  border-bottom: 2px solid var(--color-gold, #d9a441);
+  border-bottom: 2px solid var(--color-sand);
   padding-bottom: 2px;
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
 }
 
 .contact-card-link:hover {
-  color: var(--color-dark, #1a1a1a);
+  color: var(--color-camel);
+  border-bottom-color: var(--color-oxblood);
 }
 
 .contact-form-section {
@@ -144,19 +151,21 @@
 .contact-form-intro h2 {
   font-family: var(--font-heading, 'Playfair Display', serif);
   font-size: var(--fs-h3, clamp(1.4rem, 2.2vw, 2rem));
-  color: var(--color-dark, #1a1a1a);
+  color: var(--color-dark);
   margin: 0.5rem 0 1rem;
+  text-wrap: balance;
 }
 
 .contact-form-intro p {
-  color: var(--color-text-secondary, #4a4a4a);
-  line-height: 1.7;
+  color: var(--color-charcoal-body);
+  line-height: 1.75;
+  font-size: 1.05rem;
 }
 
 .contact-form-wrap {
-  background: var(--color-ivory, #fffdf0);
+  background: var(--color-parchment);
   border-radius: var(--radius, 14px);
-  box-shadow: var(--shadow-md, 0 14px 40px rgba(26, 26, 26, 0.1));
+  box-shadow: var(--shadow-md);
   padding: 1.5rem;
 }
 
@@ -168,5 +177,11 @@
 
   .contact-form-intro {
     position: static;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-card {
+    transition: none;
   }
 }

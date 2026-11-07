@@ -42,7 +42,7 @@ const TravelStyles = () => {
   const columnParallaxes = [col0Parallax, col1Parallax, col2Parallax];
 
   return (
-    <section className="section travel-styles bg-light" ref={sectionRef}>
+    <section id="travel-styles" className="section travel-styles bg-light" ref={sectionRef}>
       <div className="container">
         {/* Staggered Section Header */}
         <div className="section-header text-center">

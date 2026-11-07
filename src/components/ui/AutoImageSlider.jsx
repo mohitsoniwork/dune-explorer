@@ -6,6 +6,13 @@ const AutoImageSlider = ({ images, alt, className = '' }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
+    if (!images || images.length === 0) return;
+    if (currentIndex >= images.length) {
+      setCurrentIndex(0);
+    }
+  }, [images, currentIndex]);
+
+  useEffect(() => {
     if (!images || images.length <= 1) return;
     
     let intervalTimer;
@@ -31,12 +38,15 @@ const AutoImageSlider = ({ images, alt, className = '' }) => {
 
   if (!images || images.length === 0) return null;
 
+  const currentSrc = images[currentIndex] || images[0];
+  if (!currentSrc) return null;
+
   return (
     <div className={`auto-slider-container ${className}`}>
       <AnimatePresence>
         <motion.img
           key={currentIndex}
-          src={images[currentIndex]}
+          src={currentSrc}
           alt={`${alt} - view ${currentIndex + 1}`}
           className="auto-slider-image"
           initial={{ opacity: 0 }}
@@ -44,6 +54,11 @@ const AutoImageSlider = ({ images, alt, className = '' }) => {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.8, ease: "easeInOut" }}
           loading="lazy"
+          onError={() => {
+            if (images && images.length > 1) {
+              setCurrentIndex((prev) => (prev + 1) % images.length);
+            }
+          }}
         />
       </AnimatePresence>
     </div>

@@ -1,6 +1,7 @@
 import { lazy, Suspense, useState, useEffect, useRef } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
+import { ReactLenis } from 'lenis/react';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import ScrollToTop from './components/ui/ScrollToTop';
@@ -14,9 +15,11 @@ import './App.css';
 const Home = lazy(() => import('./pages/Home'));
 const PlanJourney = lazy(() => import('./pages/PlanJourney'));
 const Destinations = lazy(() => import('./pages/Destinations'));
+const DestinationDetail = lazy(() => import('./pages/DestinationDetail'));
 const StyleDetail = lazy(() => import('./pages/StyleDetail'));
 const ExperienceDetail = lazy(() => import('./pages/ExperienceDetail'));
 const About = lazy(() => import('./pages/About'));
+const Gallery = lazy(() => import('./pages/Gallery'));
 const Stories = lazy(() => import('./pages/Stories'));
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
@@ -48,6 +51,8 @@ function AnimatedRoutes() {
         <Route path="/" element={<Home />} />
         <Route path="/plan-journey" element={<PlanJourney />} />
         <Route path="/destinations" element={<Destinations />} />
+        <Route path="/destination/:id" element={<DestinationDetail />} />
+        <Route path="/destinations/:id" element={<DestinationDetail />} />
         <Route path="/styles/:styleId" element={<StyleDetail />} />
         <Route path="/experience/:id" element={<ExperienceDetail />} />
         <Route path="/about" element={<About />} />
@@ -71,6 +76,7 @@ function AnimatedRoutes() {
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/payment-policy" element={<PaymentPolicy />} />
         <Route path="/experiences" element={<Experiences />} />
+        <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/faq" element={<Faq />} />
         <Route path="*" element={<NotFound />} />
@@ -146,25 +152,37 @@ function App() {
     };
   }, [isLoading]);
 
+  const reducedMotion = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   return (
-    <Router>
-      <Preloader isLoading={isLoading} onComplete={handlePreloaderComplete} />
-      <SkipLink />
-      <ScrollToTop />
-      <ErrorBoundary>
-        <div className="app">
-          <Navbar />
-          <main id="main-content">
-            <Suspense fallback={<div className="route-fallback" />}>
-              <AnimatedRoutes />
-            </Suspense>
-          </main>
-          <Footer />
-          <FloatingWhatsApp />
-          <StickyMobileCta />
-        </div>
-      </ErrorBoundary>
-    </Router>
+    <ReactLenis
+      root
+      options={{
+        duration: reducedMotion ? 0 : 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        smoothWheel: !reducedMotion,
+        touchMultiplier: 1.2,
+      }}
+    >
+      <Router>
+        <Preloader isLoading={isLoading} onComplete={handlePreloaderComplete} />
+        <SkipLink />
+        <ScrollToTop />
+        <ErrorBoundary>
+          <div className="app">
+            <Navbar />
+            <main id="main-content">
+              <Suspense fallback={<div className="route-fallback" />}>
+                <AnimatedRoutes />
+              </Suspense>
+            </main>
+            <Footer />
+            <FloatingWhatsApp />
+            <StickyMobileCta />
+          </div>
+        </ErrorBoundary>
+      </Router>
+    </ReactLenis>
   );
 }
 

@@ -124,7 +124,7 @@ const TenDayItinerary = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_8425-01-02.jpeg"
+          src="/images/jaipur/DSC_5623-01.jpeg"
           alt="10 Day Luxury Rajasthan Itinerary"
           className="guide-hero-img"
         />
@@ -350,7 +350,7 @@ const TenDayItinerary = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">How Much Does a Luxury Rajasthan Tour Cost?</h3>
                 <span className="related-card-tag">Cost Breakdown</span>

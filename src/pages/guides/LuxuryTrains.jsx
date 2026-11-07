@@ -83,7 +83,7 @@ const LuxuryTrains = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_0449.jpg"
+          src="/images/Jaisalmer/pexels-axp-photography-500641970-19160088.jpg"
           alt="Palace on Wheels vs Royal Rajasthan on Wheels"
           className="guide-hero-img"
         />
@@ -301,7 +301,7 @@ const LuxuryTrains = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/rajasthan-palace-hotel-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Palace Hotels Rajasthan" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Palace Hotels Rajasthan" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Stay Like Royalty: The Best Palace Hotels</h3>
                 <span className="related-card-tag">Palace Stays</span>
@@ -311,7 +311,7 @@ const LuxuryTrains = () => {
             </Link>
 
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_8425-01-02.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10 Day Luxury Rajasthan Itinerary</h3>
                 <span className="related-card-tag">Itineraries</span>

@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { NavLink } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import './Policy.css';
 
@@ -14,10 +15,31 @@ const PaymentPolicy = () => {
 
   return (
     <div className="policy-page">
-      <div className="container policy-container">
+      <header className="policy-header">
         <h1>Booking &amp; Cancellation Policy</h1>
+        <p>Clear, dependable guidelines for payments, advance deposits, and cancellation terms.</p>
+
+        <nav className="policy-tabs" aria-label="Legal and policy documents">
+          <NavLink to="/payment-policy" className={({ isActive }) => isActive ? 'policy-tab active' : 'policy-tab'}>
+            Booking &amp; Cancellation
+          </NavLink>
+          <NavLink to="/terms-and-conditions" className={({ isActive }) => isActive ? 'policy-tab active' : 'policy-tab'}>
+            Terms &amp; Conditions
+          </NavLink>
+          <NavLink to="/privacy-policy" className={({ isActive }) => isActive ? 'policy-tab active' : 'policy-tab'}>
+            Privacy Policy
+          </NavLink>
+        </nav>
+      </header>
+
+      <div className="container policy-container">
+        <div className="policy-meta-bar">
+          <span>Official Guest Policy · Dune Explorer Luxury Journeys</span>
+          <span>Last Updated: October 2026</span>
+        </div>
+
         <div className="policy-content">
-          <p>
+          <p className="policy-lead">
             At Dune Explorer, we believe in providing a clear, transparent, and dependable booking experience. Please read our booking and cancellation policy carefully before confirming your journey.
           </p>
 
@@ -45,36 +67,38 @@ const PaymentPolicy = () => {
 
           <h2>Cancellation &amp; Refund Policy</h2>
           <p>
-            If you need to cancel your booking, please notify us in writing by emailing info@duneexplorer.com.
+            If you need to cancel your booking, please notify us in writing by emailing <strong>info@duneexplorer.com</strong>.
           </p>
           <p>Refunds will be processed according to the following schedule:</p>
 
-          <table className="policy-table">
-            <thead>
-              <tr>
-                <th>Cancellation Period</th>
-                <th>Refund</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>30 days or more before arrival</td>
-                <td>95% refund (5% cancellation fee applies)</td>
-              </tr>
-              <tr>
-                <td>15 to 29 days before arrival</td>
-                <td>70% refund</td>
-              </tr>
-              <tr>
-                <td>7 to 14 days before arrival</td>
-                <td>40% refund</td>
-              </tr>
-              <tr>
-                <td>Less than 7 days before arrival or No Show</td>
-                <td>No Refund</td>
-              </tr>
-            </tbody>
-          </table>
+          <div className="policy-table-wrapper">
+            <table className="policy-table">
+              <thead>
+                <tr>
+                  <th>Cancellation Period</th>
+                  <th>Eligible Refund</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>30 days or more before arrival</td>
+                  <td><strong>95% refund</strong> (5% cancellation fee applies)</td>
+                </tr>
+                <tr>
+                  <td>15 to 29 days before arrival</td>
+                  <td><strong>70% refund</strong></td>
+                </tr>
+                <tr>
+                  <td>7 to 14 days before arrival</td>
+                  <td><strong>40% refund</strong></td>
+                </tr>
+                <tr>
+                  <td>Less than 7 days before arrival or No Show</td>
+                  <td><strong>No Refund</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <p>
             Where applicable, approved refunds will be processed within 20 business days from the date of cancellation confirmation.
@@ -88,32 +112,34 @@ const PaymentPolicy = () => {
           </p>
           <p>Where Dune Explorer’s policy is applicable, the following refund schedule will be followed:</p>
 
-          <table className="policy-table">
-            <thead>
-              <tr>
-                <th>Cancellation Period</th>
-                <th>Refund</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>60 days or more before arrival</td>
-                <td>80% refund</td>
-              </tr>
-              <tr>
-                <td>59 to 28 days before arrival</td>
-                <td>60% refund</td>
-              </tr>
-              <tr>
-                <td>27 to 15 days before arrival</td>
-                <td>30% refund</td>
-              </tr>
-              <tr>
-                <td>Within 14 days before arrival or No Show</td>
-                <td>No Refund</td>
-              </tr>
-            </tbody>
-          </table>
+          <div className="policy-table-wrapper">
+            <table className="policy-table">
+              <thead>
+                <tr>
+                  <th>Cancellation Period</th>
+                  <th>Eligible Refund</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>60 days or more before arrival</td>
+                  <td><strong>80% refund</strong></td>
+                </tr>
+                <tr>
+                  <td>59 to 28 days before arrival</td>
+                  <td><strong>60% refund</strong></td>
+                </tr>
+                <tr>
+                  <td>27 to 15 days before arrival</td>
+                  <td><strong>30% refund</strong></td>
+                </tr>
+                <tr>
+                  <td>Within 14 days before arrival or No Show</td>
+                  <td><strong>No Refund</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <p>
             Refunds for third-party bookings are subject to the respective booking partner’s processing timelines and terms. Dune Explorer cannot guarantee refund timelines where payments have been collected by a third-party platform.
@@ -123,23 +149,24 @@ const PaymentPolicy = () => {
 
           <h2>Important Information</h2>
           <ul>
-            <li>Wildlife safari permits, including those for Ranthambore, Jawai, and other national parks, are non-refundable once confirmed, as they are governed by government regulations.</li>
-            <li>Bookings made during Christmas, New Year, festival periods, or other designated peak travel dates may be non-refundable or subject to special cancellation terms communicated at the time of booking.</li>
-            <li>Domestic flight tickets, train tickets, and certain hotel reservations are subject to the cancellation policies of the respective airline, railway, hotel, or service provider. Applicable supplier charges will be deducted from any eligible refund.</li>
-            <li>Any amendment to a confirmed itinerary, including changes to travel dates, destinations, accommodation, or services, will be subject to availability and may incur additional charges.</li>
-            <li>In the event of unforeseen circumstances such as extreme weather, natural disasters, government restrictions, political unrest, or other force majeure events, Dune Explorer will make every reasonable effort to offer suitable alternatives; however, additional costs incurred due to such events may be the responsibility of the traveler.</li>
+            <li><strong>Wildlife Safaris:</strong> Safari permits, including those for Ranthambore, Jawai, and other national parks, are non-refundable once confirmed, as they are governed by government regulations.</li>
+            <li><strong>Peak Season:</strong> Bookings made during Christmas, New Year, festival periods, or other designated peak travel dates may be non-refundable or subject to special cancellation terms communicated at the time of booking.</li>
+            <li><strong>Flight &amp; Train Tickets:</strong> Domestic flight tickets, train tickets, and certain hotel reservations are subject to the cancellation policies of the respective airline, railway, hotel, or service provider. Applicable supplier charges will be deducted from any eligible refund.</li>
+            <li><strong>Amendments:</strong> Any amendment to a confirmed itinerary, including changes to travel dates, destinations, accommodation, or services, will be subject to availability and may incur additional charges.</li>
+            <li><strong>Force Majeure:</strong> In the event of unforeseen circumstances such as extreme weather, natural disasters, government restrictions, political unrest, or other force majeure events, Dune Explorer will make every reasonable effort to offer suitable alternatives; however, additional costs incurred due to such events may be the responsibility of the traveler.</li>
           </ul>
 
           <hr className="policy-divider" />
 
           <h2>Need Assistance?</h2>
           <p>
-            If you have any questions regarding your booking or cancellation, our team will be happy to assist you.
+            If you have any questions regarding your booking or cancellation, our dedicated concierge team is at your service.
           </p>
           <div className="policy-contact">
-            <p><strong>Dune Explorer</strong></p>
+            <h3>Dune Explorer Concierge</h3>
             <p><strong>Email:</strong> info@duneexplorer.com</p>
-            <p><strong>Direct:</strong> +91 63750 60566</p>
+            <p><strong>Direct &amp; WhatsApp:</strong> +91 63750 60566</p>
+            <p><strong>Address:</strong> Khatipura, Jaipur, Rajasthan, India</p>
           </div>
         </div>
       </div>

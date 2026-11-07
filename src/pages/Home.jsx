@@ -4,14 +4,13 @@ import WhyChooseUs from '../components/home/WhyChooseUs';
 import FeaturedExperiences from '../components/home/FeaturedExperiences';
 import ItineraryTimeline from '../components/home/ItineraryTimeline';
 import Testimonials from '../components/home/Testimonials';
-import Gallery from '../components/home/Gallery';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 const Home = () => {
   usePageMeta({
     title: 'Luxury Rajasthan Tours & Tailored Holidays | Dune Explorer',
     description:
-      'Bespoke luxury Rajasthan tours for discerning UK & European travellers. Private palace stays, royal desert camps, and chauffeured itineraries. Plan your journey today.',
+      'Bespoke luxury Rajasthan tours. Private palace stays, royal desert camps, and chauffeured itineraries curated for discerning travellers. Enquire today.',
   });
 
   return (
@@ -22,7 +21,6 @@ const Home = () => {
       <FeaturedExperiences />
       <ItineraryTimeline />
       <Testimonials />
-      <Gallery />
     </div>
   );
 };

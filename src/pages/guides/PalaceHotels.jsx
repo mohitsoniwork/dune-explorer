@@ -106,7 +106,7 @@ const PalaceHotels = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_0038-01.jpeg"
+          src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg"
           alt="Luxury Rajasthan Palace Hotels"
           className="guide-hero-img"
         />
@@ -347,7 +347,7 @@ const PalaceHotels = () => {
             </Link>
 
             <Link to="/palace-on-wheels-vs-royal-rajasthan" className="related-card">
-              <img src="/images/jaipur/DSC_0449.jpg" alt="Luxury Trains Rajasthan" className="related-card-img" />
+              <img src="/images/Jaisalmer/pexels-axp-photography-500641970-19160088.jpg" alt="Luxury Trains Rajasthan" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Palace on Wheels vs Royal Rajasthan</h3>
                 <span className="related-card-tag">Luxury Rail</span>
@@ -357,7 +357,7 @@ const PalaceHotels = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">How Much Does a Luxury Rajasthan Tour Cost?</h3>
                 <span className="related-card-tag">Pricing Guide</span>

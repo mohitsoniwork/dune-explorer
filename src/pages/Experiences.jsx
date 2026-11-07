@@ -17,17 +17,15 @@ const Experiences = () => {
     window.scrollTo(0, 0);
   }, []);
 
+  const heroSliderImages = experiencesData
+    .map((exp) => (exp.images && exp.images[0]) || exp.heroImage)
+    .filter(Boolean);
+
   return (
     <div className="experiences-page">
       <header className="experiences-hero">
         <AutoImageSlider
-          images={[
-            '/images/jaisalmer-dunes.jpg',
-            '/images/jaipur/DSC_0449.jpg',
-            '/images/Jodhpur/jodhpur-fort.jpg',
-            '/images/Udaipur/pexels-shutterbugmini-36588398.jpg',
-            '/images/Pushkar/pexels-mrpixelwala-35457712.jpg'
-          ]}
+          images={heroSliderImages}
           alt="Rajasthan Experiences"
           className="experiences-hero-img"
         />
@@ -40,7 +38,7 @@ const Experiences = () => {
         >
           <h1>Private Desert Safaris & Authentic Experiences</h1>
           <p className="experiences-tagline">
-            Every journey is an immersive story, crafted around your pace, passions, and sense of wonder.
+            Bespoke journeys crafted around your pace, passions, and sense of wonder.
           </p>
         </motion.div>
       </header>
@@ -57,7 +55,7 @@ const Experiences = () => {
                 viewport={{ once: true, margin: '-50px' }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                <Link to={`/experience/${exp.id}`} className="experience-card-link">
+                <Link to={exp.link || `/experience/${exp.id}`} className="experience-card-link">
                   <div className="experience-img-wrapper">
                     <AutoImageSlider images={exp.images} alt={exp.title} />
                     <span className="experience-badge">{exp.duration}</span>

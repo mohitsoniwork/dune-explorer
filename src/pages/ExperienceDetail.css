@@ -5,8 +5,8 @@
 /* Hero */
 .exp-detail-hero {
   position: relative;
-  height: 65vh;
-  min-height: 420px;
+  height: 68vh;
+  min-height: 520px;
   overflow: hidden;
 }
 
@@ -23,12 +23,12 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.75) 100%);
+  background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.78) 100%);
 }
 
 .exp-detail-hero-content {
   position: absolute;
-  bottom: 4rem;
+  bottom: clamp(9.5rem, 16vh, 13rem);
   left: 0;
   right: 0;
   text-align: center;
@@ -83,7 +83,7 @@
 
 /* Content */
 .exp-detail-content {
-  padding: 5rem 1rem;
+  padding: 3rem 1rem 5rem;
 }
 
 .exp-detail-body {
@@ -164,16 +164,16 @@
 /* Responsive */
 @media (max-width: 768px) {
   .exp-detail-hero {
-    height: 50vh;
-    min-height: 320px;
+    height: 58vh;
+    min-height: 440px;
   }
 
   .exp-detail-hero-content {
-    bottom: 2.5rem;
+    bottom: clamp(7.5rem, 15vh, 9.5rem);
   }
 
   .exp-detail-content {
-    padding: 3rem 1rem;
+    padding: 2.5rem 1rem 4rem;
   }
 
   .exp-detail-body p {

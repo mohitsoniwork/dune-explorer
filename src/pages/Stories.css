@@ -254,6 +254,7 @@
 }
 
 .story-card-date {
-  color: var(--color-text-secondary, #4a4a4a);
-  opacity: 0.8;
+  color: #555146;
+  font-weight: 500;
+  opacity: 0.95;
 }

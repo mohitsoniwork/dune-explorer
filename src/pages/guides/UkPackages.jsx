@@ -117,7 +117,7 @@ const UkPackages = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_8425-01-02.jpeg"
+          src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Tour Packages from UK and Europe"
           className="guide-hero-img"
         />
@@ -358,7 +358,7 @@ const UkPackages = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_8425-01-02.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10 Day Luxury Rajasthan Itinerary</h3>
                 <span className="related-card-tag">Itineraries</span>
@@ -378,7 +378,7 @@ const UkPackages = () => {
             </Link>
 
             <Link to="/rajasthan-luxury-honeymoon" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Rajasthan Honeymoon Tour" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-chetan-jha-624961868-17397822.jpg" alt="Rajasthan Honeymoon Tour" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Rajasthan Honeymoon Luxury Tour</h3>
                 <span className="related-card-tag">Honeymoons</span>

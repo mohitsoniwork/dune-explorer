@@ -117,7 +117,7 @@ const AustraliaPackages = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_0038-01.jpeg"
+          src="/images/jaipur/_DSC0038.jpg"
           alt="Luxury Rajasthan Tour Packages for Australian Travelers"
           className="guide-hero-img"
         />
@@ -366,7 +366,7 @@ const AustraliaPackages = () => {
             </Link>
 
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="10-Day Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10-Day Rajasthan Itinerary" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10-Day Classic Luxury Rajasthan Route</h3>
                 <span className="related-card-tag">Flagship</span>

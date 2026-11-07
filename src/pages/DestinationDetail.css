@@ -1,0 +1,503 @@
+/* Destination Detail Page Styles · Editorial Luxury Theme */
+
+.dest-detail-page {
+  min-height: 100vh;
+  background-color: var(--color-light, #4F0E0E);
+  color: var(--color-ivory, #FFF1F1);
+}
+
+/* Hero Header */
+.dest-detail-hero {
+  position: relative;
+  height: 68vh;
+  min-height: 520px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.dest-detail-hero-slider {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dest-detail-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(23, 20, 16, 0.35) 0%,
+    rgba(23, 20, 16, 0.72) 65%,
+    rgba(79, 14, 14, 0.95) 100%
+  );
+  z-index: 1;
+}
+
+.dest-detail-hero-content {
+  position: absolute;
+  bottom: clamp(9.5rem, 16vh, 13rem);
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: var(--color-ivory, #fffdf0);
+  padding: 0 1.5rem;
+  z-index: 2;
+}
+
+.dest-detail-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-sand, #bb8760);
+  margin-bottom: 0.75rem;
+  padding: 0.35rem 1.1rem;
+  border: 1px solid rgba(187, 135, 96, 0.5);
+  border-radius: 999px;
+  background: rgba(23, 20, 16, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.dest-detail-hero-content h1 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
+  font-weight: 700;
+  margin: 0.5rem 0 0.75rem;
+  line-height: 1.1;
+  color: var(--color-ivory, #fffdf0);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+
+.dest-detail-tagline {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  opacity: 0.95;
+  max-width: 780px;
+  margin: 0 auto 1.25rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--color-ivory, #fffdf0);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
+}
+
+.dest-detail-meta {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.dest-detail-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  padding: 0.4rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--color-ivory, #fffdf0);
+}
+
+/* Main Content Area */
+.dest-detail-main {
+  padding: 3.5rem 0 6rem;
+}
+
+.dest-section {
+  margin-bottom: 5.5rem;
+}
+
+/* Refined Editorial Header (No Bulky Pills) */
+.dest-section-header {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 2.75rem;
+}
+
+.dest-section-eyebrow {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-sand, #bb8760);
+  margin-bottom: 0.6rem;
+}
+
+.dest-section-header h2 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  color: var(--color-ivory, #FFF1F1);
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.dest-section-sub {
+  font-size: 1.05rem;
+  color: rgba(255, 241, 241, 0.82);
+  line-height: 1.6;
+}
+
+/* UNIFIED CARD COLOR & STYLING (All Cards Match Across All Sections) */
+.dest-card {
+  background: var(--exp-paper, #FFFDF0);
+  color: var(--color-dark, #1A1A1A);
+  border: 1.5px solid var(--color-sand, #BB8760);
+  border-radius: var(--radius, 14px);
+  padding: 2.25rem 2rem;
+  box-shadow: 0 14px 40px rgba(26, 26, 26, 0.12);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dest-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px rgba(26, 26, 26, 0.2);
+}
+
+.dest-card h3 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: 1.45rem;
+  color: var(--color-dark, #1A1A1A);
+  margin-bottom: 0.85rem;
+  line-height: 1.25;
+}
+
+.dest-card p {
+  color: #4A453E;
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+/* Flexible Self-Centering Cards Grid */
+.dest-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2.25rem 2rem;
+}
+
+.dest-cards-grid > .dest-card {
+  flex: 0 1 calc((100% - 4rem) / 3);
+  width: calc((100% - 4rem) / 3);
+  min-width: 320px;
+  max-width: 410px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Section 1: History Card */
+.dest-history-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2.75rem;
+}
+
+.dest-history-card p {
+  font-size: 1.1rem;
+  line-height: 1.95;
+  color: #38332D;
+  margin-bottom: 1.5rem;
+}
+
+.dest-history-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Section 2: Itinerary Card Specifics */
+.dest-itinerary-card-header {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(187, 135, 96, 0.3);
+  padding-bottom: 1rem;
+}
+
+.dest-itinerary-day-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #8C5A10;
+  margin-bottom: 0.35rem;
+}
+
+.dest-itinerary-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.timeline-segment {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.timeline-time {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #8C5A10;
+}
+
+.timeline-segment p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #4A453E;
+  margin: 0;
+}
+
+/* Section 3: Hotels Card Specifics */
+.dest-hotel-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #8C5A10;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.dest-hotel-desc {
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.dest-hotel-highlights-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid rgba(187, 135, 96, 0.25);
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.dest-hotel-highlights-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  color: #38332D;
+  line-height: 1.5;
+}
+
+.dest-bullet {
+  color: var(--color-sand, #BB8760);
+  font-size: 0.78rem;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+/* Section 4: Transportation Grid */
+.dest-transport-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+}
+
+.dest-transport-card {
+  flex: 0 1 calc((100% - 6rem) / 4);
+  width: calc((100% - 6rem) / 4);
+  min-width: 250px;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dest-transport-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(187, 135, 96, 0.16);
+  color: #8C5A10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+/* Section 5: Bespoke Privileges */
+.dest-bullet-gold {
+  color: var(--color-sand, #BB8760);
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Section 6: Uniqueness & Favorites */
+.dest-unique-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+}
+
+.dest-unique-card,
+.dest-favs-card {
+  flex: 1 1 450px;
+  max-width: 620px;
+}
+
+.dest-favs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.dest-favs-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #38332D;
+}
+
+/* Section 7: Call to Action Box */
+.dest-cta-section {
+  margin-top: 5rem;
+}
+
+.dest-cta-box {
+  background: linear-gradient(135deg, rgba(23, 20, 16, 0.95) 0%, rgba(79, 14, 14, 0.95) 100%);
+  border: 1.5px solid var(--color-sand, #bb8760);
+  border-radius: 20px;
+  padding: 4rem 2rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.dest-cta-box h2 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--color-ivory, #FFF1F1);
+  margin-bottom: 1rem;
+}
+
+.dest-cta-box p {
+  font-size: 1.1rem;
+  color: rgba(255, 241, 241, 0.88);
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.7;
+}
+
+.dest-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.dest-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--color-ivory, #FFF1F1);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.dest-whatsapp-btn:hover {
+  background: rgba(30, 107, 71, 0.85);
+  border-color: #1e6b47;
+  color: #ffffff;
+}
+
+.dest-back-link {
+  width: 100%;
+  display: block;
+  margin-top: 1.5rem;
+  font-size: 0.92rem;
+  color: var(--color-sand, #bb8760);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.dest-back-link:hover {
+  opacity: 1;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1080px) and (min-width: 769px) {
+  .dest-cards-grid > .dest-card {
+    flex: 0 1 calc((100% - 2rem) / 2);
+    width: calc((100% - 2rem) / 2);
+    max-width: 460px;
+    min-width: 300px;
+  }
+
+  .dest-transport-card {
+    flex: 0 1 calc((100% - 2rem) / 2);
+    width: calc((100% - 2rem) / 2);
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dest-detail-hero {
+    height: 58vh;
+    min-height: 440px;
+  }
+
+  .dest-detail-hero-content {
+    bottom: clamp(7.5rem, 15vh, 9.5rem);
+  }
+
+  .dest-detail-hero-content h1 {
+    font-size: 2.25rem;
+  }
+
+  .dest-detail-tagline {
+    font-size: 0.95rem;
+  }
+
+  .dest-history-card {
+    padding: 2rem 1.25rem;
+  }
+
+  .dest-history-card p {
+    font-size: 1rem;
+  }
+
+  .dest-cards-grid > .dest-card,
+  .dest-transport-card,
+  .dest-unique-card,
+  .dest-favs-card {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+    max-width: 480px;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .dest-cta-box {
+    padding: 2.75rem 1.25rem;
+  }
+
+  .dest-cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .dest-cta-actions .btn {
+    width: 100%;
+  }
+}

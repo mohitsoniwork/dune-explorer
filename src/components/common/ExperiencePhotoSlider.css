@@ -1,0 +1,310 @@
+/* Experience Photo Slider · Hallmark Gallery Style */
+
+.exp-slider-wrapper {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  margin-top: calc(-1 * clamp(115px, 14vh, 155px));
+  margin-bottom: 1.5rem;
+  padding: 0.5rem 0;
+  overflow: visible;
+  user-select: none;
+}
+
+/* Horizontal Track (Infinite & Smooth Drag) */
+.exp-slider-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.75rem 2rem 1.5rem;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: auto;
+}
+
+.exp-slider-track:active {
+  cursor: grabbing;
+}
+
+.exp-slider-track::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Floating Left & Right Arrows */
+.exp-slider-arrow {
+  position: absolute;
+  top: calc(50% - 10px);
+  transform: translateY(-50%);
+  z-index: 8;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(23, 20, 16, 0.85);
+  border: 1px solid rgba(187, 135, 96, 0.45);
+  color: var(--color-ivory, #fff1f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  opacity: 0.6;
+}
+
+.exp-slider-wrapper:hover .exp-slider-arrow {
+  opacity: 1;
+}
+
+.exp-slider-arrow:hover {
+  background: var(--color-sand, #bb8760);
+  border-color: var(--color-sand, #bb8760);
+  color: #171410;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.exp-slider-arrow-left {
+  left: 1rem;
+}
+
+.exp-slider-arrow-right {
+  right: 1rem;
+}
+
+/* Gallery Photo Cards */
+.exp-photo-card {
+  flex: 0 0 clamp(240px, 20vw, 300px);
+  height: clamp(230px, 28vh, 310px);
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(187, 135, 96, 0.4);
+  background: #1a1714;
+  cursor: pointer;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6), 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.exp-photo-card.is-landscape {
+  flex: 0 0 clamp(340px, 30vw, 450px);
+}
+
+.exp-photo-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(187, 135, 96, 0.85);
+  box-shadow: 0 12px 30px rgba(187, 135, 96, 0.25);
+}
+
+.exp-photo-card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.exp-photo-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 24px;
+  pointer-events: none;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.exp-photo-card:hover .exp-photo-card-img {
+  transform: scale(1.05);
+}
+
+/* Hover Zoom Pill */
+.exp-photo-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(10, 8, 7, 0.65) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.exp-photo-card:hover .exp-photo-card-overlay {
+  opacity: 1;
+}
+
+.exp-photo-zoom-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  background: rgba(23, 20, 16, 0.85);
+  border: 1px solid rgba(187, 135, 96, 0.4);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--color-ivory, #fff1f1);
+  backdrop-filter: blur(8px);
+}
+
+/* Fullscreen Lightbox Modal */
+.exp-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(10, 8, 7, 0.88);
+  backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+/* Lightbox Top Bar */
+.exp-lightbox-top-bar {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.exp-lightbox-counter {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  color: var(--color-sand, #bb8760);
+  background: rgba(23, 20, 16, 0.8);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(187, 135, 96, 0.3);
+  font-weight: 600;
+}
+
+.exp-lightbox-tool-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(23, 20, 16, 0.85);
+  border: 1px solid rgba(187, 135, 96, 0.35);
+  color: var(--color-ivory, #fff1f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.exp-lightbox-tool-btn:hover {
+  background: var(--color-sand, #bb8760);
+  border-color: var(--color-sand, #bb8760);
+  color: #171410;
+  transform: scale(1.08);
+}
+
+/* Lightbox Stage */
+.exp-lightbox-stage {
+  max-width: 90vw;
+  max-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.exp-lightbox-img-wrapper {
+  max-width: 100%;
+  max-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exp-lightbox-img {
+  max-width: 88vw;
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(187, 135, 96, 0.3);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Lightbox Nav Arrows */
+.exp-lightbox-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(23, 20, 16, 0.85);
+  border: 1px solid rgba(187, 135, 96, 0.4);
+  color: var(--color-ivory, #fff1f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  z-index: 20;
+}
+
+.exp-lightbox-nav-btn:hover {
+  background: var(--color-sand, #bb8760);
+  border-color: var(--color-sand, #bb8760);
+  color: #171410;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.exp-lightbox-nav-left {
+  left: 2rem;
+}
+
+.exp-lightbox-nav-right {
+  right: 2rem;
+}
+
+@media (max-width: 768px) {
+  .exp-slider-wrapper {
+    margin-top: -100px;
+    margin-bottom: 0.75rem;
+  }
+
+  .exp-slider-track {
+    gap: 0.85rem;
+    padding: 0.5rem 1rem 1rem;
+  }
+
+  .exp-photo-card {
+    flex: 0 0 220px;
+    height: 200px;
+    border-radius: 18px;
+  }
+
+  .exp-photo-card.is-landscape {
+    flex: 0 0 280px;
+  }
+
+  .exp-slider-arrow {
+    display: none;
+  }
+
+  .exp-lightbox-nav-left {
+    left: 0.75rem;
+  }
+
+  .exp-lightbox-nav-right {
+    right: 0.75rem;
+  }
+}

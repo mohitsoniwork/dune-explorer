@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { motion, useScroll, useTransform, useInView, AnimatePresence } from 'framer-motion';
+import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { useLenis } from 'lenis/react';
 import { imageManifest } from '../../data/imageManifest';
 import DestinationMarquee from './DestinationMarquee';
 import './HeroSection.css';
@@ -21,6 +22,7 @@ const headline = ['Luxury', 'Tours'];
 
 const HeroSection = () => {
   const ref = useRef(null);
+  const lenis = useLenis();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
 
   const [heroImages] = useState(pickShuffledHeroImages);
@@ -108,9 +110,22 @@ const HeroSection = () => {
 
 
       <motion.a
-        href="#main-content"
+        href="#travel-styles"
+        onClick={(e) => {
+          e.preventDefault();
+          if (lenis) {
+            lenis.scrollTo('#travel-styles', {
+              offset: -70,
+              duration: 1.4,
+              easing: (t) => 1 - Math.pow(1 - t, 4),
+            });
+          } else {
+            const el = document.getElementById('travel-styles') || document.getElementById('main-content');
+            el?.scrollIntoView({ behavior: 'smooth' });
+          }
+        }}
         className="scroll-indicator"
-        aria-label="Scroll down"
+        aria-label="Scroll down to travel styles"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.6, duration: 0.8 }}

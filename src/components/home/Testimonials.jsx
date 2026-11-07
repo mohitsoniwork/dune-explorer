@@ -33,15 +33,17 @@ const Testimonials = () => {
 
   const paginate = useCallback(
     (dir) => {
+      if (testimonialList.length === 0) return;
       setIndex(([i]) => [(i + dir + testimonialList.length) % testimonialList.length, dir]);
     },
     [testimonialList.length]
   );
 
   useEffect(() => {
+    if (testimonialList.length <= 1) return;
     const id = setInterval(() => paginate(1), 6000);
     return () => clearInterval(id);
-  }, [paginate]);
+  }, [paginate, testimonialList.length]);
 
   const t = testimonialList[index];
 
@@ -80,64 +82,58 @@ const Testimonials = () => {
           <h2>Stories From Our Explorers</h2>
         </div>
 
-        <div className="testimonials-carousel">
-          <Quote className="testimonial-quote-mark" size={64} aria-hidden="true" />
-          {testimonialList.length > 0 ? (
-            <>
-              <AnimatePresence mode="wait" custom={direction}>
-                <motion.figure
-                  key={index}
-                  className="testimonial-slide"
-                  custom={direction}
-                  variants={variants}
-                  initial="enter"
-                  animate="center"
-                  exit="exit"
-                  transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                >
-                  <div className="testimonial-stars" aria-label={`${t.rating} out of 5 stars`}>
-                    {Array.from({ length: t.rating }).map((_, i) => (
-                      <Star key={i} size={18} fill="currentColor" aria-hidden="true" />
-                    ))}
-                  </div>
-                  <blockquote className="testimonial-quote">{t.quote}</blockquote>
-                  <figcaption className="testimonial-author">
-                    <strong>{t.name}</strong>
-                    <span>{t.from}</span>
-                  </figcaption>
-                </motion.figure>
-              </AnimatePresence>
-
-              <div className="testimonial-controls">
-                <button className="testimonial-nav" onClick={() => paginate(-1)} aria-label="Previous testimonial">
-                  <ChevronLeft size={22} aria-hidden="true" />
-                </button>
-                <div className="testimonial-dots" role="tablist" aria-label="Testimonials">
-                  {testimonialList.map((item, i) => (
-                    <button
-                      key={i}
-                      role="tab"
-                      aria-selected={i === index}
-                      aria-label={`Show testimonial ${i + 1}`}
-                      className={`testimonial-dot ${i === index ? 'active' : ''}`}
-                      onClick={() => setIndex([i, i > index ? 1 : -1])}
-                    />
+        {testimonialList.length > 0 && (
+          <div className="testimonials-carousel">
+            <Quote className="testimonial-quote-mark" size={64} aria-hidden="true" />
+            <AnimatePresence mode="wait" custom={direction}>
+              <motion.figure
+                key={index}
+                className="testimonial-slide"
+                custom={direction}
+                variants={variants}
+                initial="enter"
+                animate="center"
+                exit="exit"
+                transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+              >
+                <div className="testimonial-stars" aria-label={`${t.rating} out of 5 stars`}>
+                  {Array.from({ length: t.rating }).map((_, i) => (
+                    <Star key={i} size={18} fill="currentColor" aria-hidden="true" />
                   ))}
                 </div>
-                <button className="testimonial-nav" onClick={() => paginate(1)} aria-label="Next testimonial">
-                  <ChevronRight size={22} aria-hidden="true" />
-                </button>
+                <blockquote className="testimonial-quote">{t.quote}</blockquote>
+                <figcaption className="testimonial-author">
+                  <strong>{t.name}</strong>
+                  <span>{t.from}</span>
+                </figcaption>
+              </motion.figure>
+            </AnimatePresence>
+
+            <div className="testimonial-controls">
+              <button className="testimonial-nav" onClick={() => paginate(-1)} aria-label="Previous testimonial">
+                <ChevronLeft size={22} aria-hidden="true" />
+              </button>
+              <div className="testimonial-dots" role="tablist" aria-label="Testimonials">
+                {testimonialList.map((item, i) => (
+                  <button
+                    key={i}
+                    role="tab"
+                    aria-selected={i === index}
+                    aria-label={`Show testimonial ${i + 1}`}
+                    className={`testimonial-dot ${i === index ? 'active' : ''}`}
+                    onClick={() => setIndex([i, i > index ? 1 : -1])}
+                  />
+                ))}
               </div>
-            </>
-          ) : (
-            <div className="empty-testimonials" style={{ padding: '3rem 0', opacity: 0.7 }}>
-              <p>Your story could be the first! Add it below.</p>
+              <button className="testimonial-nav" onClick={() => paginate(1)} aria-label="Next testimonial">
+                <ChevronRight size={22} aria-hidden="true" />
+              </button>
             </div>
-          )}
-        </div>
+          </div>
+        )}
 
         {/* Minimal Add Story Form */}
-        <div className="testimonial-form-wrapper">
+        <div className={`testimonial-form-wrapper ${testimonialList.length === 0 ? 'no-testimonials' : ''}`}>
           <form className="testimonial-inline-form" onSubmit={handlePost}>
             <div className="form-header">
               <h3>Add Your Story</h3>

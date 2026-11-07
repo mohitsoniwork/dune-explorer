@@ -90,7 +90,7 @@ const HoneymoonTour = () => {
       {/* Hero Banner */}
       <header className="guide-hero">
         <img
-          src="/images/jaipur/DSC_0038-01.jpeg"
+          src="/images/Udaipur/pexels-chetan-jha-624961868-17397822.jpg"
           alt="Rajasthan Honeymoon Luxury Tour"
           className="guide-hero-img"
         />
@@ -278,7 +278,7 @@ const HoneymoonTour = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/rajasthan-palace-hotel-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Palace Hotels Rajasthan" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Palace Hotels Rajasthan" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Stay Like Royalty: Best Palace Hotels</h3>
                 <span className="related-card-tag">Palace Stays</span>

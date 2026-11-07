@@ -322,7 +322,7 @@ const PrivateDriverGuide = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_8425-01-02.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10 Day Luxury Rajasthan Itinerary</h3>
                 <span className="related-card-tag">Itineraries</span>
@@ -342,7 +342,7 @@ const PrivateDriverGuide = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Tour Cost Breakdown" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Tour Cost Breakdown" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Rajasthan Tour Cost Per Person</h3>
                 <span className="related-card-tag">Pricing Guide</span>

@@ -1,0 +1,397 @@
+/* Hallmark · v2.0.0 · theme: editorial · genre: editorial */
+
+:root {
+  --gallery-bg: #12100d;
+  --gallery-bg-hero: #171410;
+  --gallery-bg-dialog: #1a1714;
+  --gallery-bg-overlay: rgba(10, 8, 7, 0.74);
+  --gallery-ctrl-bg: rgba(20, 18, 15, 0.75);
+  --gallery-ctrl-hover: #bb8760;
+  --gallery-text: #fff1f1;
+  --gallery-text-muted: #d9bebe;
+  --gallery-gold: #bb8760;
+  --gallery-dark: #171410;
+  --gallery-border: rgba(187, 135, 96, 0.28);
+  --gallery-border-subtle: rgba(255, 241, 241, 0.12);
+  --gallery-border-glow: rgba(187, 135, 96, 0.65);
+  --gallery-pill-bg: rgba(255, 241, 241, 0.06);
+  --gallery-pill-hover: rgba(187, 135, 96, 0.16);
+  --gallery-hero-radial: rgba(187, 135, 96, 0.12);
+  --gallery-hero-grad: rgba(23, 20, 16, 0.96);
+}
+
+.gallery-page {
+  background-color: var(--gallery-bg);
+  color: var(--gallery-text);
+  min-height: 100vh;
+  padding-bottom: 5rem;
+}
+
+/* Hero Section */
+.gallery-hero {
+  padding: clamp(10rem, 16vh, 13.5rem) 2rem clamp(4.5rem, 8vh, 6.5rem);
+  background: radial-gradient(circle at 50% 25%, var(--gallery-hero-radial) 0%, transparent 70%),
+              linear-gradient(180deg, var(--gallery-hero-grad) 0%, var(--gallery-bg) 100%);
+  border-bottom: 1px solid var(--gallery-border-subtle);
+  text-align: center;
+}
+
+.gallery-hero-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.gallery-hero h1 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: var(--gallery-text);
+  margin-bottom: 0;
+  text-wrap: balance;
+}
+
+/* Gallery Tracks Wrapper */
+.gallery-tracks-wrapper {
+  padding: clamp(3.5rem, 6vh, 5.5rem) 0 1.5rem;
+}
+
+/* Individual City Section */
+.city-gallery-section {
+  margin-bottom: 4.5rem;
+}
+
+.city-gallery-header {
+  padding: 0 2.5rem 1.25rem;
+  border-bottom: 1px solid var(--gallery-border-subtle);
+  margin-bottom: 1.5rem;
+}
+
+.city-gallery-title-group h2 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+  font-weight: 500;
+  color: var(--gallery-text);
+  margin-bottom: 0.35rem;
+  text-wrap: balance;
+}
+
+.city-gallery-tagline {
+  font-size: 0.95rem;
+  color: var(--gallery-text-muted);
+  margin: 0;
+}
+
+/* Horizontal Infinite Slider Track (Scrollbar Removed & Smooth Real-time Drag) */
+.horizontal-slider-track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 2.5rem 1.75rem;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.horizontal-slider-track:active {
+  cursor: grabbing;
+}
+
+.horizontal-slider-track::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Clean Large Rounded Photo Card (Matching Competitor Layout) */
+/* Portrait Photo Card (narrow / short width) */
+.photo-card {
+  flex: 0 0 clamp(290px, 24vw, 370px);
+  height: clamp(480px, 64vh, 590px);
+  user-select: none;
+  border-radius: 28px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--gallery-border);
+  background-color: var(--gallery-bg-dialog);
+  color: var(--gallery-text);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+/* Landscape Photo Card (wider width to showcase the landscape panorama) */
+.photo-card.is-landscape {
+  flex: 0 0 clamp(540px, 46vw, 760px);
+}
+
+.photo-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gallery-border-glow);
+}
+
+.photo-card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.photo-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 28px;
+  pointer-events: none;
+}
+
+/* Call to Action Section */
+.gallery-cta-section {
+  padding: 5rem 1.5rem;
+  margin-top: 2rem;
+  background: var(--gallery-bg);
+  color: var(--gallery-text);
+  border-top: 1px solid var(--gallery-border-subtle);
+}
+
+.gallery-cta-section h2 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 500;
+  color: var(--gallery-text);
+  margin-bottom: 0.85rem;
+  text-wrap: balance;
+}
+
+.gallery-cta-desc {
+  max-width: 600px;
+  margin: 0 auto 2.25rem;
+  color: var(--gallery-text-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.gallery-cta-actions {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.85rem;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--gallery-text);
+  border: 1px solid var(--gallery-border-subtle);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-outline-light:hover {
+  background: var(--gallery-pill-hover);
+  border-color: var(--gallery-gold);
+  color: var(--gallery-gold);
+  transform: translateY(-2px);
+}
+
+.btn-outline-light:focus-visible {
+  outline: 2px solid var(--gallery-gold);
+  outline-offset: 2px;
+}
+
+/* Fullscreen Translucent Lightbox Modal (Text-Free & Zoomable) */
+.gallery-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--gallery-bg-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+/* Floating Top Controls */
+.lightbox-top-bar {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.lightbox-tool-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--gallery-ctrl-bg);
+  border: 1px solid var(--gallery-border-subtle);
+  color: var(--gallery-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.lightbox-tool-btn:hover {
+  background: var(--gallery-ctrl-hover);
+  color: var(--gallery-dark);
+  border-color: var(--gallery-ctrl-hover);
+  transform: scale(1.05);
+}
+
+.lightbox-tool-btn:disabled,
+.lightbox-side-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.lightbox-tool-btn:focus-visible {
+  outline: 2px solid var(--gallery-gold);
+  outline-offset: 2px;
+}
+
+/* Floating Side Navigation Arrows */
+.lightbox-side-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--gallery-ctrl-bg);
+  border: 1px solid var(--gallery-border-subtle);
+  color: var(--gallery-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.lightbox-prev-btn {
+  left: 2rem;
+}
+
+.lightbox-next-btn {
+  right: 2rem;
+}
+
+.lightbox-side-btn:hover {
+  background: var(--gallery-ctrl-hover);
+  color: var(--gallery-dark);
+  border-color: var(--gallery-ctrl-hover);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.lightbox-side-btn:focus-visible {
+  outline: 2px solid var(--gallery-gold);
+  outline-offset: 2px;
+}
+
+/* Zoomable Image Viewport */
+.lightbox-viewport {
+  position: relative;
+  max-width: 90vw;
+  max-height: 88vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.lightbox-viewport.is-zoomed {
+  cursor: grab;
+}
+
+.lightbox-viewport.is-zoomed:active {
+  cursor: grabbing;
+}
+
+.lightbox-zoom-img {
+  max-width: 90vw;
+  max-height: 88vh;
+  object-fit: contain;
+  display: block;
+  user-select: none;
+  border-radius: 18px;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lightbox-viewport.is-zoomed .lightbox-zoom-img {
+  transition: none;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  .photo-card,
+  .photo-card-img,
+  .lightbox-tool-btn,
+  .lightbox-side-btn,
+  .lightbox-zoom-img {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Mobile & Tablet Responsiveness */
+@media (max-width: 768px) {
+  .city-gallery-header {
+    padding: 0 1.25rem 1rem;
+  }
+
+  .horizontal-slider-track {
+    padding: 0.5rem 1.25rem 1.5rem;
+    gap: 1rem;
+  }
+
+  .photo-card {
+    flex: 0 0 260px;
+    height: 420px;
+    border-radius: 22px;
+  }
+
+  .photo-card.is-landscape {
+    flex: 0 0 350px;
+  }
+
+  .photo-card-inner,
+  .photo-card-img {
+    border-radius: 22px;
+  }
+
+  .gallery-lightbox-overlay {
+    padding: 1rem;
+  }
+
+  .lightbox-prev-btn {
+    left: 0.75rem;
+  }
+
+  .lightbox-next-btn {
+    right: 0.75rem;
+  }
+
+  .lightbox-zoom-img {
+    max-width: 95vw;
+    max-height: 82vh;
+    border-radius: 12px;
+  }
+}

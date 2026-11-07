@@ -14,7 +14,7 @@ export const guidesData = [
     readTime: '8 min read',
     summary: 'The definitive circuit: Delhi, Agra (Taj Mahal), Jaipur (Pink City), Jodhpur (Blue City), and Udaipur (City of Lakes) with handpicked 5-star palace accommodations.',
     highlights: ['Oberoi Amarvilas Agra view', 'Private Amber Fort guided exploration', 'Udaipur Lake Pichola sunset boat'],
-    image: '/images/jaipur/DSC_0038-01.jpeg',
+    image: '/images/jaipur/DSC_5623-01.jpeg',
   },
   {
     slug: 'rajasthan-palace-hotel-itinerary',
@@ -124,7 +124,7 @@ export const guidesData = [
     readTime: '9 min read',
     summary: 'Curated royal escapes for guests from Sydney, Melbourne, and Brisbane: direct non-stop flights, desert glamping in Jaisalmer, and private tiger safaris.',
     highlights: ['Direct flights from Sydney & Melbourne', 'Luxury desert glamping & private dunes', 'Ranthambore private tiger safaris'],
-    image: '/images/jaipur/DSC_0038-01.jpeg',
+    image: '/images/jaipur/_DSC0038.jpg',
   },
   {
     slug: 'luxury-rajasthan-tour-packages-japan',
@@ -146,7 +146,7 @@ const GuidesHub = () => {
   usePageMeta({
     title: 'Luxury Rajasthan Travel Guides | Expert Insights & Itineraries | Dune Explorer',
     description:
-      'Explore expert Rajasthan luxury travel guides by Dune Explorer. Unpack palace hotel itineraries, tour costs, best times to visit, desert glamping, and private chauffeur tips.',
+      'Expert Rajasthan luxury travel guides. Explore palace hotel itineraries, seasonal tour costs, desert glamping, and private chauffeur guidance by Dune Explorer.',
   });
 
   useEffect(() => {
@@ -162,7 +162,7 @@ const GuidesHub = () => {
       {/* Hero Header */}
       <header className="guides-hub-hero">
         <img
-          src="/images/jaipur/DSC_0038-01.jpeg"
+          src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Travel Guides"
           className="guides-hub-hero-img"
         />
@@ -185,7 +185,7 @@ const GuidesHub = () => {
       {/* Filter Tabs */}
       <section className="guides-hub-filters-section">
         <div className="container">
-          <div className="guides-hub-filters" role="tablist" aria-label="Guides categories">
+          <div className="guides-hub-filters" data-lenis-prevent role="tablist" aria-label="Guides categories">
             {categories.map((cat) => (
               <button
                 key={cat}
@@ -221,7 +221,8 @@ const GuidesHub = () => {
                     className="guide-card-image"
                     loading="lazy"
                     onError={(e) => {
-                      e.currentTarget.src = '/images/jaipur/DSC_0038-01.jpeg';
+                      e.currentTarget.onerror = null;
+                      e.currentTarget.src = '/images/jaipur/DSC_5623-01.jpeg';
                     }}
                   />
                   <span className="guide-card-badge">{guide.badge}</span>

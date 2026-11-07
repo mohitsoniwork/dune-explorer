@@ -348,7 +348,7 @@ const BestTimeToVisit = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_0038-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">How Much Does a Luxury Rajasthan Tour Cost?</h3>
                 <span className="related-card-tag">Pricing Guide</span>

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
+import { useLenis } from 'lenis/react';
 import './Navbar.css';
 
 const destinationsList = [
@@ -38,10 +39,17 @@ const guidesList = [
   { to: '/guides', label: 'All Travel Guides', isAll: true },
 ];
 
+const aboutList = [
+  { to: '/about', label: 'About Dune Explorer' },
+  { to: '/gallery', label: 'Photo Gallery' },
+  { to: '/contact', label: 'Contact Us' },
+];
+
 const transparentHeroRoutes = [
   '/',
   '/destinations',
   '/experiences',
+  '/gallery',
   '/stories',
   '/blog',
   '/about',
@@ -62,7 +70,9 @@ const transparentHeroRoutes = [
 ];
 
 const Navbar = () => {
-  const [isScrolled, setIsScrolled] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(() =>
+    typeof window !== 'undefined' ? window.scrollY > 40 : false
+  );
   const [isOpen, setIsOpen] = useState(false);
 
   const [isDestinationsOpen, setIsDestinationsOpen] = useState(false);
@@ -77,8 +87,15 @@ const Navbar = () => {
   const [mobileGuidesOpen, setMobileGuidesOpen] = useState(false);
   const guidesTimeoutRef = useRef(null);
 
+  const [isAboutOpen, setIsAboutOpen] = useState(false);
+  const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
+  const aboutTimeoutRef = useRef(null);
+
   const location = useLocation();
   const [prevPath, setPrevPath] = useState(location.pathname);
+  const lenis = useLenis((l) => {
+    setIsScrolled(l.scroll > 40);
+  });
 
   // Close menus on route change
   if (location.pathname !== prevPath) {
@@ -90,11 +107,12 @@ const Navbar = () => {
     setMobileExperiencesOpen(false);
     setIsGuidesOpen(false);
     setMobileGuidesOpen(false);
+    setIsAboutOpen(false);
+    setMobileAboutOpen(false);
   }
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > 40);
-    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -102,15 +120,18 @@ const Navbar = () => {
   useEffect(() => {
     document.body.style.overflow = isOpen ? 'hidden' : '';
     if (isOpen) {
+      lenis?.stop();
       document.body.classList.add('mobile-nav-open');
     } else {
+      lenis?.start();
       document.body.classList.remove('mobile-nav-open');
     }
     return () => {
       document.body.style.overflow = '';
+      lenis?.start();
       document.body.classList.remove('mobile-nav-open');
     };
-  }, [isOpen]);
+  }, [isOpen, lenis]);
 
   const handleDestinationsMouseEnter = () => {
     if (destinationsTimeoutRef.current) clearTimeout(destinationsTimeoutRef.current);
@@ -151,6 +172,20 @@ const Navbar = () => {
     }, 180);
   };
 
+  const handleAboutMouseEnter = () => {
+    if (aboutTimeoutRef.current) clearTimeout(aboutTimeoutRef.current);
+    setIsAboutOpen(true);
+    setIsDestinationsOpen(false);
+    setIsExperiencesOpen(false);
+    setIsGuidesOpen(false);
+  };
+
+  const handleAboutMouseLeave = () => {
+    aboutTimeoutRef.current = setTimeout(() => {
+      setIsAboutOpen(false);
+    }, 180);
+  };
+
   const hasHero =
     transparentHeroRoutes.includes(location.pathname) ||
     location.pathname.startsWith('/styles/') ||
@@ -166,6 +201,9 @@ const Navbar = () => {
   const isGuidesActive =
     location.pathname === '/guides' ||
     guidesList.some((g) => location.pathname === g.to);
+  const isAboutActive =
+    location.pathname === '/about' ||
+    location.pathname === '/gallery';
 
   return (
     <header
@@ -391,14 +429,69 @@ const Navbar = () => {
               </div>
             </div>
 
-            {/* About (Last Nav Tab) */}
-            <NavLink
-              to="/about"
-              className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
-              onClick={() => setIsOpen(false)}
+            {/* About (Last Nav Tab) with Dropdown */}
+            <div
+              className={`nav-dropdown-item dropdown-about ${isAboutOpen ? 'dropdown-open' : ''} ${isAboutActive ? 'active' : ''}`}
+              onMouseEnter={handleAboutMouseEnter}
+              onMouseLeave={handleAboutMouseLeave}
             >
-              About
-            </NavLink>
+              <div className="nav-dropdown-trigger-row">
+                <NavLink
+                  to="/about"
+                  className={({ isActive }) => `nav-link nav-link-dropdown ${isActive || isAboutActive ? 'active' : ''}`}
+                  onClick={() => {
+                    setIsOpen(false);
+                    setIsAboutOpen(false);
+                  }}
+                >
+                  About
+                  <ChevronDown size={14} className={`dropdown-chevron ${isAboutOpen || mobileAboutOpen ? 'rotated' : ''}`} />
+                </NavLink>
+
+                {/* Mobile accordion toggle button */}
+                <button
+                  type="button"
+                  className="mobile-dropdown-toggle-btn"
+                  aria-label="Toggle about menu"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setMobileAboutOpen(!mobileAboutOpen);
+                  }}
+                >
+                  <ChevronDown size={18} className={`chevron-mobile ${mobileAboutOpen ? 'rotated' : ''}`} />
+                </button>
+              </div>
+
+              {/* Desktop Sleek Dropdown */}
+              <div className={`nav-simple-dropdown ${isAboutOpen ? 'visible' : ''}`}>
+                <div className="nav-simple-menu-inner">
+                  {aboutList.map((item) => (
+                    <Link
+                      key={item.to}
+                      to={item.to}
+                      className="nav-simple-item"
+                      onClick={() => setIsAboutOpen(false)}
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              {/* Mobile Drawer Submenu */}
+              <div className={`mobile-submenu ${mobileAboutOpen ? 'open' : ''}`}>
+                {aboutList.map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    className="mobile-submenu-item"
+                    onClick={() => setIsOpen(false)}
+                  >
+                    <span>{item.label}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
 
             {/* Mobile Drawer Bottom CTA */}
             <div className="mobile-drawer-cta">

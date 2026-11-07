@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { NavLink } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import './Policy.css';
 
@@ -14,11 +15,32 @@ const TermsAndConditions = () => {
 
   return (
     <div className="policy-page">
-      <div className="container policy-container">
+      <header className="policy-header">
         <h1>Terms &amp; Conditions</h1>
+        <p>The standard operational terms and guest protections governing your luxury journey.</p>
+
+        <nav className="policy-tabs" aria-label="Legal and policy documents">
+          <NavLink to="/payment-policy" className={({ isActive }) => isActive ? 'policy-tab active' : 'policy-tab'}>
+            Booking &amp; Cancellation
+          </NavLink>
+          <NavLink to="/terms-and-conditions" className={({ isActive }) => isActive ? 'policy-tab active' : 'policy-tab'}>
+            Terms &amp; Conditions
+          </NavLink>
+          <NavLink to="/privacy-policy" className={({ isActive }) => isActive ? 'policy-tab active' : 'policy-tab'}>
+            Privacy Policy
+          </NavLink>
+        </nav>
+      </header>
+
+      <div className="container policy-container">
+        <div className="policy-meta-bar">
+          <span>Official Agreement · Dune Explorer Luxury Journeys</span>
+          <span>Last Updated: October 2026</span>
+        </div>
+
         <div className="policy-content">
-          <p>
-            Welcome to Dune Explorer. By accessing our website, requesting a quotation, making a booking, or using any of our services, you acknowledge that you have read, understood, and agreed to these Terms &amp; Conditions. These terms govern the relationship between Dune Explorer ("we," "our," or "us") and every customer ("you" or "traveler") using our website or travel services.
+          <p className="policy-lead">
+            Welcome to Dune Explorer. By accessing our website, requesting a quotation, making a booking, or using any of our services, you acknowledge that you have read, understood, and agreed to these Terms &amp; Conditions. These terms govern the relationship between Dune Explorer (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) and every customer (&ldquo;you&rdquo; or &ldquo;traveler&rdquo;) using our website or travel services.
           </p>
 
           <h2>1. Our Services</h2>
@@ -36,7 +58,7 @@ const TermsAndConditions = () => {
 
           <h2>3. Payment Policy</h2>
           <p>
-            To confirm a booking, an advance payment of 20% of the total tour cost is required unless otherwise agreed in writing.
+            To confirm a booking, an advance payment of 30% of the total tour cost is required unless otherwise agreed in writing.
           </p>
           <p>
             The remaining balance must be paid at least 30 days before the commencement of the tour. Failure to complete payment within the specified period may result in cancellation of the booking, and the advance payment may be forfeited.
@@ -47,7 +69,7 @@ const TermsAndConditions = () => {
 
           <h2>4. Cancellation &amp; Refund Policy</h2>
           <p>
-            Cancellation requests must be submitted in writing by email to info@duneexplorer.com.
+            Cancellation requests must be submitted in writing by email to <strong>info@duneexplorer.com</strong>.
           </p>
           <p>Refunds will be processed according to the following schedule:</p>
           <ul>
@@ -100,7 +122,7 @@ const TermsAndConditions = () => {
 
           <h2>9. Limitation of Liability</h2>
           <p>
-            Dune Explorer acts as a travel planner and facilitator. Our liability is limited to the travel arrangements directly organized by us.
+            Dune Explorer acts as a bespoke travel planner and facilitator. Our liability is limited to the travel arrangements directly organized by us.
           </p>
           <p>
             We shall not be liable for any indirect, incidental, consequential, or special loss, including loss of enjoyment, missed flights, delays, personal injury, illness, theft, loss of baggage, or damage arising from the actions of third-party suppliers or events beyond our control.
@@ -124,14 +146,16 @@ const TermsAndConditions = () => {
             These Terms &amp; Conditions shall be governed by the laws of India. Any dispute arising from the use of our website or services shall be subject to the exclusive jurisdiction of the competent courts in Jaipur, Rajasthan, India.
           </p>
 
-          <h2>13. Contact Us</h2>
+          <hr className="policy-divider" />
+
+          <h2>13. Contact &amp; Legal Notices</h2>
           <div className="policy-contact">
-            <p><strong>Dune Explorer</strong></p>
-            <p>Aditya Vikram Singh</p>
-            <p><strong>Address:</strong> Khatipura, Jaipur, Rajasthan, India</p>
-            <p><strong>Direct:</strong> +91 63750 60566</p>
-            <p><strong>Email:</strong> info@duneexplorer.com</p>
-            <p><strong>Website:</strong> www.duneexplorer.com</p>
+            <h3>Dune Explorer Legal Desk</h3>
+            <p><strong>Managing Partner:</strong> Aditya Vikram Singh</p>
+            <p><strong>Registered Office:</strong> Khatipura, Jaipur, Rajasthan, India</p>
+            <p><strong>Direct Inquiries:</strong> +91 63750 60566</p>
+            <p><strong>Legal &amp; Booking Email:</strong> info@duneexplorer.com</p>
+            <p><strong>Official Portal:</strong> www.duneexplorer.com</p>
           </div>
         </div>
       </div>

@@ -23,7 +23,7 @@ const StyleDetail = () => {
       <div className="style-detail-page">
         <div className="container" style={{ padding: '8rem 1rem', textAlign: 'center' }}>
           <h1>Experience Not Found</h1>
-          <p>The travel style you're looking for doesn't exist.</p>
+          <p>The travel style you’re looking for doesn’t exist.</p>
           <Link to="/" className="btn btn-primary" style={{ marginTop: '2rem' }}>Back to Home</Link>
         </div>
       </div>
@@ -33,7 +33,15 @@ const StyleDetail = () => {
   return (
     <div className="style-detail-page">
       <header className="style-detail-hero">
-        <img src={style.heroImage} alt={style.title} className="style-detail-hero-img" />
+        <img
+          src={style.heroImage}
+          alt={style.title}
+          className="style-detail-hero-img"
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = '/images/jaipur.webp';
+          }}
+        />
         <div className="style-detail-hero-overlay"></div>
         <motion.div
           className="style-detail-hero-content"

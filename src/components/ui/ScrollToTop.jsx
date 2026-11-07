@@ -1,15 +1,21 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { useLenis } from 'lenis/react';
 
 const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
+  const lenis = useLenis();
 
   useEffect(() => {
-    if (window.__lenis) {
-      window.__lenis.scrollTo(0, { immediate: true, force: true });
+    // Only scroll to top if not targeting an anchor hash
+    if (!hash) {
+      if (lenis) {
+        lenis.scrollTo(0, { immediate: true, force: true });
+      } else {
+        window.scrollTo(0, 0);
+      }
     }
-    window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, hash, lenis]);
 
   return null;
 };

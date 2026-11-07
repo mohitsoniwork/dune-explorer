@@ -1,3 +1,13 @@
+/* Hallmark · v2.0.0 · theme: editorial · genre: editorial */
+
+:root {
+  --style-hero-overlay-top: rgba(0, 0, 0, 0.35);
+  --style-hero-overlay-bottom: rgba(0, 0, 0, 0.7);
+  --style-hero-text: #fffdf0;
+  --style-hero-shadow: rgba(0, 0, 0, 0.55);
+  --style-accent: #d4a853;
+}
+
 .style-detail-page {
   min-height: 100vh;
 }
@@ -5,7 +15,7 @@
 /* Hero */
 .style-detail-hero {
   position: relative;
-  height: 65vh;
+  height: 65dvh;
   min-height: 420px;
   overflow: hidden;
 }
@@ -22,7 +32,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.7) 100%);
+  background: linear-gradient(180deg, var(--style-hero-overlay-top) 0%, var(--style-hero-overlay-bottom) 100%);
 }
 
 .style-detail-hero-content {
@@ -31,7 +41,7 @@
   left: 0;
   right: 0;
   text-align: center;
-  color: white;
+  color: var(--style-hero-text);
   padding: 0 1.5rem;
   z-index: 2;
 }
@@ -40,9 +50,7 @@
   display: inline-block;
   font-size: 0.85rem;
   font-weight: 600;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--color-accent, #d4a853);
+  color: var(--style-accent);
   margin-bottom: 0.75rem;
 }
 
@@ -51,8 +59,9 @@
   font-weight: 700;
   margin-bottom: 0.75rem;
   line-height: 1.15;
-  color: var(--color-ivory, #fffdf0);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+  color: var(--style-hero-text);
+  text-shadow: 0 2px 12px var(--style-hero-shadow);
+  text-wrap: balance;
 }
 
 .style-detail-subtitle {
@@ -61,8 +70,9 @@
   max-width: 700px;
   margin: 0 auto;
   line-height: 1.6;
-  color: var(--color-ivory, #fffdf0);
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
+  color: var(--style-hero-text);
+  text-shadow: 0 1px 8px var(--style-hero-shadow);
+  text-wrap: balance;
 }
 
 /* Content */
@@ -100,7 +110,7 @@
 /* Responsive */
 @media (max-width: 768px) {
   .style-detail-hero {
-    height: 50vh;
+    height: 50dvh;
     min-height: 320px;
   }
 

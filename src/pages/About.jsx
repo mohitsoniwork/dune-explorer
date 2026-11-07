@@ -1,135 +1,191 @@
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { CheckCircle } from 'lucide-react';
+import { ArrowRight, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
-import { imageManifest } from '../data/imageManifest';
 import './About.css';
 
-const jaipurImages = imageManifest['jaipur'];
-
-const whyChooseItems = [
-  'Curated luxury journeys tailored to your travel style',
-  'Handpicked heritage hotels and premium accommodations',
-  'Authentic cultural and local experiences',
-  'Private chauffeur-driven transportation',
-  'Expert local guides and destination specialists',
-  'Dedicated concierge support throughout your journey',
-  'Responsible and sustainable travel practices',
-  'Transparent planning with exceptional attention to detail'
+const aboutHeroImages = [
+  '/images/about/about-hero-2.jpg',
+  '/images/about/about-hero-3.jpg',
+  '/images/about/about-hero-4.jpg',
+  '/images/about/about-hero-5.jpg'
 ];
 
 const About = () => {
   usePageMeta({
-    title: 'About Dune Explorer | Luxury Rajasthan Tour Operator',
+    title: 'About Us | Dune Explorer: 20 Years of Bespoke Rajasthan Journeys',
     description:
-      'Learn about Dune Explorer, a premier luxury travel agency specializing in custom Golden Triangle tours, desert safaris, and heritage palace stays across Rajasthan.',
+      'Our family has been showing visitors around Rajasthan for two decades. Discover the story of Dune Explorer: private palace stays, desert camps, and custom journeys.',
   });
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
+  const whatsappMessage = encodeURIComponent(
+    "Hello Dune Explorer! I read your family's story and would love to plan a personal luxury journey through Rajasthan."
+  );
+
   return (
     <div className="about-page">
+      {/* Hero Header */}
       <header className="about-hero">
         <AutoImageSlider 
-          images={jaipurImages} 
-          alt="Rajasthan Heritage" 
+          images={aboutHeroImages} 
+          alt="Rajasthan landscape at dusk" 
           className="about-hero-img-slider" 
         />
         <div className="about-hero-overlay"></div>
         <motion.div
           className="about-hero-content"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
+          transition={{ duration: 0.8 }}
         >
-          <h1 className="about-hero-title">Dune Explorer</h1>
-          <p className="about-hero-tagline">Beyond Travel, Into Experience</p>
+          <h1 className="about-hero-title">About Us</h1>
         </motion.div>
       </header>
 
+      {/* Main Family Story */}
       <section className="about-content">
         <div className="container">
-          <motion.div
-            className="about-body"
-            initial={{ opacity: 0, y: 30 }}
+          <motion.article
+            className="about-story-card"
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.7 }}
           >
-            <p>
-              At Dune Explorer, we believe that the most memorable journeys are not measured by the miles traveled, but by the experiences that stay with you long after you return home. We are a luxury travel company dedicated to curating extraordinary journeys across Rajasthan and India, where every itinerary is thoughtfully designed to reflect your unique interests, pace, and travel aspirations.
-            </p>
-            <p>
-              With extensive experience in the travel industry, our team is passionate about creating dependable, thoughtful, and immersive travel experiences. From the moment you arrive until your journey comes to an end, every detail is carefully planned to ensure exceptional comfort, authenticity, and peace of mind.
-            </p>
-            <p>
-              Our expertise lies in crafting bespoke itineraries that go beyond traditional sightseeing. Whether it’s waking up in a centuries-old palace, enjoying a private sunset over the Thar Desert, exploring vibrant local markets with expert guides, tracking wildlife in Ranthambore and Jawai, or sharing a home-cooked meal in a traditional village, every experience is designed to connect you with the true spirit of India.
-            </p>
-            <p>
-              At Dune Explorer, luxury is found in the details. We carefully select premium heritage hotels, boutique resorts, luxury camps, and trusted local partners to deliver genuine regional hospitality throughout your journey. From chauffeur-driven transportation and knowledgeable local guides to exclusive cultural experiences and personalized concierge services, we ensure that every moment is relaxed, comfortable, and unforgettable.
-            </p>
-            <p>
-              We are equally committed to responsible and sustainable tourism. By working closely with local communities, artisans, guides, and conservation initiatives, we strive to preserve India’s rich cultural heritage while creating meaningful experiences that benefit both our guests and the destinations they visit.
-            </p>
-            <p>
-              Whether you are discovering Rajasthan’s magnificent forts and royal palaces, sailing across the tranquil lakes of Udaipur, wandering through the colourful streets of Jaipur, experiencing the magic of the Thar Desert, or embarking on an unforgettable wildlife safari, Dune Explorer transforms every destination into a story worth remembering.
-            </p>
-            <p className="about-mission">
-              Our mission is simple: to create exceptional travel experiences that inspire exploration, celebrate culture, and create memories that last a lifetime.
-            </p>
-          </motion.div>
+            <h2 className="about-story-heading">
+              Twenty years of Rajasthan, now with our own name on the door
+            </h2>
+            <div className="about-narrative-block">
+              <p className="about-lead">
+                Our family has been showing visitors around Rajasthan for about two decades. For most of that time we did it under other people’s logos, including some very grand ones like Banyan Tree. We loved it, we learned a lot, and we met thousands of travellers from all over the world.
+              </p>
+              <p>
+                But at some point the whole family looked at each other and said, <span className="about-dialogue">“We are doing all of this already. Why not do it for ourselves?”</span>
+              </p>
+              <p>
+                So here we are. My father, my uncles and I decided to pool our decades of experience, our phone books (which are legendary) and our opinions on where to find the best chai (also legendary), and start Dune Explorer.
+              </p>
+            </div>
+
+            <div className="about-chapter">
+              <h2>What we actually do</h2>
+              <p>
+                We design private, luxury journeys through Rajasthan and the rest of India for travellers from abroad. That means palace stays, desert camps under a ridiculous number of stars, a driver and guide who are yours for the whole trip, and itineraries built around you, not copied from a brochure.
+              </p>
+              <p>
+                Our uncles know which palace has the best sunset terrace, which fort is best visited before the tour buses arrive, and which dusty roadside stop is worth pulling over for. We have many opinions, and we promise to share them politely.
+              </p>
+            </div>
+
+            <div className="about-chapter">
+              <h2>A family business, in the best and most chaotic way</h2>
+              <p>
+                Running a business with your father and uncles means every decision is discussed at length. Sometimes loudly. Always with tea. It also means that when you travel with us, you aren’t a booking number. You’re a guest, and we’ll treat you the way we’d treat someone arriving at our own front door.
+              </p>
+              <p>
+                And if something goes wrong on the road (it’s India, something occasionally does), there are several of us, each with a cousin who knows someone. Problem solved, usually before the tea gets cold.
+              </p>
+            </div>
+          </motion.article>
         </div>
       </section>
 
-      <section className="about-why-section">
+      {/* From Our Travel Diary */}
+      <section className="about-diary-section">
         <div className="container">
           <motion.div
-            className="about-why-wrapper"
-            initial={{ opacity: 0, y: 30 }}
+            className="about-diary-wrapper"
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.7 }}
           >
-            <h2>Why Choose Dune Explorer?</h2>
-            <ul className="about-why-list">
-              {whyChooseItems.map((item, index) => (
-                <motion.li
-                  key={index}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: index * 0.08 }}
-                >
-                  <CheckCircle size={20} className="about-check-icon" />
-                  {item}
-                </motion.li>
-              ))}
-            </ul>
+            <div className="about-diary-intro">
+              <h2>From our travel diary</h2>
+              <p className="about-diary-lead">
+                Every journey leaves us with a few photos we never get tired of. These two are from our travel diaries, with guests who came to Rajasthan all the way from Europe.
+              </p>
+            </div>
+
+            <div className="about-diary-layout">
+              <figure className="about-diary-figure">
+                <img
+                  src="/images/about/about-travel-diary.jpg"
+                  alt="Dune Explorer travel diary: guests on a jeep safari and laughing beside a local gentleman holding his moustache"
+                  className="about-diary-img"
+                  loading="lazy"
+                />
+                <figcaption className="about-diary-caption">
+                  From our travel diaries across rural Rajasthan
+                </figcaption>
+              </figure>
+
+              <div className="about-diary-stories">
+                <div className="diary-entry">
+                  <h3>The open safari afternoon</h3>
+                  <p>
+                    In the top photo, a guest in dark sunglasses and a red striped top sits in the back of an open safari jeep next to my father in a crisp white shirt, with Rajasthan’s dry, golden farmland rolling by behind them. Nobody is quite sure who was more relaxed. It was one of those long, easy afternoons on the road that we love most.
+                  </p>
+                </div>
+
+                <div className="diary-entry">
+                  <h3>The magnificent moustache</h3>
+                  <p>
+                    The bottom photo is our favourite. Against a sandstone wall in the golden light, two guests stand either side of a gentleman in a bright orange turban topped with a peacock feather, aviator sunglasses perched on his nose. Between them they are holding out his magnificent moustache like a prized piece of rope. He didn’t flinch, and they were delighted. It’s a very Rajasthani moment, and we have never once been able to look at it without smiling.
+                  </p>
+                </div>
+
+                <blockquote className="diary-takeaway">
+                  <p>
+                    That is what we want from every trip: real people, real laughter, and memories your guests bring home that no hotel brochure could ever offer.
+                  </p>
+                </blockquote>
+              </div>
+            </div>
           </motion.div>
         </div>
       </section>
 
+      {/* Come Travel With Us CTA */}
       <section className="about-closing">
         <div className="container">
           <motion.div
-            className="about-closing-content"
+            className="about-closing-card"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.7 }}
           >
+            <h2>Come travel with us</h2>
             <p className="about-closing-text">
-              At Dune Explorer, we don’t simply plan holidays: we craft unforgettable journeys that celebrate the beauty, heritage, and soul of India.
+              After twenty years, we still love this land and the people who come to see it. If you’d like a Rajasthan journey that’s luxurious, personal, and maybe a little funny, we’d love to plan it with you.
             </p>
-            <div className="about-closing-brand">
-              <strong>Dune Explorer</strong>
-              <span>Beyond Travel, Into Experience.</span>
+
+            <div className="about-closing-actions">
+              <Link to="/plan-journey" className="btn btn-primary">
+                <span>Plan Your Journey</span>
+                <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+              <a
+                href={`https://wa.me/916375060566?text=${whatsappMessage}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline about-whatsapp-btn"
+              >
+                <MessageCircle size={18} aria-hidden="true" />
+                <span>Chat with Us on WhatsApp</span>
+              </a>
             </div>
-            <Link to="/plan-journey" className="btn btn-primary">Start Your Journey</Link>
+
+            <p className="about-closing-colophon">
+              Dune Explorer: twenty years of Rajasthan, curated by family.
+            </p>
           </motion.div>
         </div>
       </section>

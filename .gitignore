@@ -30,3 +30,4 @@ dist-ssr
 *.zip
 .agents/
 sloplint-report.json
+brag-output/

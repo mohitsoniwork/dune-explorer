@@ -1,16 +1,51 @@
+/* Hallmark · v2.0.0 · theme: editorial · genre: editorial */
+/* critique: An authentic twenty-year family story told in full editorial warmth, pairing a real travel diary keepsake with personal Rajasthan memories. */
+
+:root {
+  --about-hero-overlay-top: rgba(23, 20, 16, 0.35);
+  --about-hero-overlay-mid: rgba(23, 20, 16, 0.72);
+  --about-hero-overlay-bottom: rgba(79, 14, 14, 0.95);
+  --about-shadow-hero: rgba(0, 0, 0, 0.6);
+  --about-shadow-sub: rgba(0, 0, 0, 0.55);
+  --about-paper: #FFFDF0;
+  --about-text-ink: #1A1A1A;
+  --about-text-body: #38332D;
+  --about-text-muted: #635B4F;
+  --about-sand: #BB8760;
+  --about-oxblood: #4F0E0E;
+  --about-ivory: #FFF1F1;
+  --about-camel: #8C5A10;
+  --about-card-shadow: 0 16px 45px rgba(26, 26, 26, 0.14);
+  --about-card-shadow-hover: 0 24px 60px rgba(26, 26, 26, 0.22);
+  --about-photo-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --about-photo-shadow-hover: 0 28px 65px rgba(0, 0, 0, 0.55);
+  --about-border: rgba(187, 135, 96, 0.4);
+  --about-border-subtle: rgba(187, 135, 96, 0.25);
+  --about-cta-bg-start: rgba(23, 20, 16, 0.95);
+  --about-cta-bg-end: rgba(79, 14, 14, 0.95);
+  --about-cta-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+  --about-whatsapp-border: rgba(255, 241, 241, 0.35);
+  --about-whatsapp-bg-hover: rgba(30, 107, 71, 0.9);
+  --about-takeaway-bg: rgba(255, 241, 241, 0.08);
+  --about-focus-ring: #BB8760;
+}
+
 .about-page {
   min-height: 100vh;
+  background-color: var(--about-oxblood);
+  color: var(--about-ivory);
 }
 
-/* Hero */
+/* Hero Header */
 .about-hero {
   position: relative;
-  height: 55vh;
-  min-height: 380px;
+  height: 60dvh;
+  min-height: 420px;
   overflow: hidden;
+  display: flex;
+  align-items: flex-end;
 }
 
-.about-hero-img,
 .about-hero-img-slider {
   width: 100%;
   height: 100%;
@@ -19,179 +54,403 @@
 
 .about-hero-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.7) 100%);
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    var(--about-hero-overlay-top) 0%,
+    var(--about-hero-overlay-mid) 65%,
+    var(--about-hero-overlay-bottom) 100%
+  );
+  z-index: 1;
 }
 
 .about-hero-content {
   position: absolute;
-  bottom: 4rem;
+  bottom: clamp(3.5rem, 8dvh, 5.5rem);
   left: 0;
   right: 0;
   text-align: center;
-  color: white;
+  color: var(--about-ivory);
   padding: 0 1.5rem;
   z-index: 2;
 }
 
-.about-label {
-  display: inline-block;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--color-accent, #d4a853);
-  margin-bottom: 0.75rem;
-}
-
 .about-hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.4rem, 5.5vw, 4rem);
+  font-size: clamp(2.6rem, 5.5vw, 4.5rem);
   font-weight: 700;
-  line-height: 1.15;
-  color: var(--color-ivory, #fffdf0);
-  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.7);
-  margin: 0 0 0.5rem;
-  letter-spacing: 0.5px;
+  line-height: 1.1;
+  color: var(--about-ivory);
+  text-shadow: 0 2px 14px var(--about-shadow-hero);
+  margin: 0;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
 }
 
-.about-hero-tagline {
-  font-family: var(--font-heading);
-  font-size: clamp(1.2rem, 2.4vw, 1.7rem);
-  font-weight: 400;
-  font-style: italic;
-  color: var(--color-sand, #BB8760);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
-  margin: 0 auto;
-}
-
-/* Content */
+/* Main Story Narrative Card */
 .about-content {
-  padding: 5rem 1rem;
+  padding: 4rem 1rem 3.5rem;
 }
 
-.about-body {
-  max-width: 800px;
+.about-story-card {
+  max-width: 860px;
   margin: 0 auto;
+  background: var(--about-paper);
+  color: var(--about-text-ink);
+  border: 1.5px solid var(--about-sand);
+  border-radius: var(--radius);
+  padding: 3.5rem 3.25rem;
+  box-shadow: var(--about-card-shadow);
 }
 
-.about-body p {
+.about-story-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3.4vw, 2.6rem);
+  font-weight: 700;
+  color: var(--about-text-ink);
+  line-height: 1.25;
+  margin: 0 0 2rem;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.about-lead {
+  font-size: 1.25rem;
+  line-height: 1.95;
+  color: var(--about-text-ink);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.about-narrative-block p {
+  font-size: 1.12rem;
+  line-height: 1.9;
+  color: var(--about-text-body);
+  margin-bottom: 1.5rem;
+}
+
+.about-dialogue {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--about-oxblood);
+}
+
+/* Chapters inside the story */
+.about-chapter {
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--about-border-subtle);
+}
+
+.about-chapter h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: var(--about-text-ink);
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.about-chapter p {
   font-size: 1.1rem;
   line-height: 1.9;
-  color: var(--color-ivory);
-  margin-bottom: 1.75rem;
+  color: var(--about-text-body);
+  margin-bottom: 1.25rem;
 }
 
-.about-body p.about-mission {
-  font-weight: 600;
-  font-style: italic;
-  color: var(--color-sand);
-  font-size: 1.15rem;
+.about-chapter p:last-child {
+  margin-bottom: 0;
 }
 
-/* Why Choose */
-.about-why-section {
-  padding: 5rem 1rem;
-  background: var(--color-border-dark-subtle);
+/* Travel Diary Section */
+.about-diary-section {
+  padding: 4rem 1rem 5rem;
 }
 
-.about-why-wrapper {
-  max-width: 800px;
+.about-diary-wrapper {
+  max-width: 1140px;
   margin: 0 auto;
 }
 
-.about-why-wrapper h2 {
-  font-size: 1.8rem;
+.about-diary-intro {
+  max-width: 760px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.about-diary-intro h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  color: var(--about-ivory);
+  margin: 0 0 1rem;
   font-weight: 700;
-  color: var(--color-ivory);
-  margin-bottom: 2rem;
-  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
 }
 
-.about-why-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.about-diary-lead {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--about-ivory);
+  opacity: 0.92;
+  font-style: italic;
+}
+
+/* Grid with minmax(0, 1fr) for image-bearing track */
+.about-diary-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.25rem;
-}
-
-.about-why-list li {
-  display: flex;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+  gap: 3rem;
   align-items: center;
-  gap: 0.75rem;
-  font-size: 1.05rem;
-  color: var(--color-ivory);
 }
 
-.about-check-icon {
-  color: var(--color-camel);
-  flex-shrink: 0;
+.about-diary-figure {
+  margin: 0;
+  background: var(--about-paper);
+  padding: 1rem 1rem 1.75rem;
+  border: 1.5px solid var(--about-sand);
+  border-radius: var(--radius);
+  box-shadow: var(--about-photo-shadow);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
-/* Closing */
-.about-closing {
-  padding: 5rem 1rem;
+.about-diary-figure:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--about-photo-shadow-hover);
+}
+
+.about-diary-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: calc(var(--radius) - 6px);
+  border: 1px solid var(--about-border-subtle);
+}
+
+.about-diary-caption {
   text-align: center;
+  padding-top: 1rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--about-text-muted);
 }
 
-.about-closing-content {
-  max-width: 700px;
+/* Diary stories */
+.about-diary-stories {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.diary-entry {
+  background: var(--about-paper);
+  color: var(--about-text-ink);
+  border: 1.5px solid var(--about-sand);
+  border-radius: var(--radius);
+  padding: 2.25rem 2rem;
+  box-shadow: var(--about-card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.diary-entry:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--about-card-shadow-hover);
+}
+
+.diary-entry h3 {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--about-text-ink);
+  margin-bottom: 0.85rem;
+  line-height: 1.3;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.diary-entry p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: var(--about-text-body);
+  margin: 0;
+}
+
+.diary-takeaway {
+  background: var(--about-takeaway-bg);
+  border: 1px solid var(--about-border);
+  border-radius: var(--radius);
+  padding: 1.75rem 2rem;
+  margin: 0;
+}
+
+.diary-takeaway p {
+  font-family: var(--font-heading);
+  font-size: 1.18rem;
+  line-height: 1.8;
+  font-style: italic;
+  color: var(--about-ivory);
+  margin: 0;
+}
+
+/* Closing / CTA Card */
+.about-closing {
+  padding: 3rem 1rem 6rem;
+}
+
+.about-closing-card {
+  max-width: 860px;
   margin: 0 auto;
+  background: linear-gradient(135deg, var(--about-cta-bg-start) 0%, var(--about-cta-bg-end) 100%);
+  border: 1.5px solid var(--about-sand);
+  border-radius: var(--radius);
+  padding: 4rem 2.5rem;
+  text-align: center;
+  box-shadow: var(--about-cta-shadow);
+}
+
+.about-closing-card h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  color: var(--about-ivory);
+  margin: 0 0 1.25rem;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
 }
 
 .about-closing-text {
-  font-size: 1.2rem;
-  font-style: italic;
-  color: var(--color-pink-soft);
-  line-height: 1.8;
-  margin-bottom: 2rem;
+  font-size: 1.18rem;
+  line-height: 1.85;
+  color: var(--about-ivory);
+  opacity: 0.92;
+  max-width: 680px;
+  margin: 0 auto 2.5rem;
 }
 
-.about-closing-brand {
+.about-closing-actions {
   display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
 }
 
-.about-closing-brand strong {
-  font-size: 1.4rem;
-  color: var(--color-ivory);
+.about-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--about-ivory);
+  border: 1px solid var(--about-whatsapp-border);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-.about-closing-brand span {
-  font-size: 1rem;
+.about-whatsapp-btn:hover {
+  background: var(--about-whatsapp-bg-hover);
+  border-color: var(--color-whatsapp);
+  color: var(--about-ivory);
+}
+
+.about-closing-colophon {
+  border-top: 1px solid var(--about-border-subtle);
+  padding-top: 1.75rem;
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--about-sand);
   font-style: italic;
-  color: var(--color-sand);
 }
 
-/* Responsive */
+/* Interactive States: Focus-Visible & Active */
+.about-page a:focus-visible,
+.about-page button:focus-visible {
+  outline: 3px solid var(--about-focus-ring);
+  outline-offset: 3px;
+}
+
+.about-page .btn:active {
+  transform: translateY(1px);
+}
+
+/* Accessibility & Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .about-diary-figure,
+  .diary-entry,
+  .about-whatsapp-btn {
+    transition: none;
+    transform: none;
+  }
+
+  .about-diary-figure:hover,
+  .diary-entry:hover,
+  .about-page .btn:active {
+    transform: none;
+  }
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 992px) {
+  .about-diary-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .about-diary-figure {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}
+
 @media (max-width: 768px) {
   .about-hero {
-    height: 45vh;
-    min-height: 300px;
+    height: 54dvh;
+    min-height: 380px;
   }
 
   .about-hero-content {
     bottom: 2.5rem;
   }
 
-  .about-content,
-  .about-why-section,
-  .about-closing {
-    padding: 3rem 1rem;
+  .about-story-card {
+    padding: 2.25rem 1.5rem;
   }
 
-  .about-body p {
+  .about-lead {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+  .about-narrative-block p,
+  .about-chapter p {
     font-size: 1rem;
+    line-height: 1.8;
   }
 
-  .about-why-list {
-    grid-template-columns: 1fr;
+  .about-diary-figure {
+    padding: 0.75rem 0.75rem 1.5rem;
+  }
+
+  .diary-entry {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .about-closing-card {
+    padding: 2.75rem 1.25rem;
+  }
+
+  .about-closing-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .about-closing-actions .btn {
+    width: 100%;
   }
 }

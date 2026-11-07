@@ -1,100 +1,175 @@
 /* Hallmark · v2.0.0 · theme: editorial · genre: editorial */
 
 .policy-page {
-  padding-top: var(--header-height);
+  padding-top: calc(var(--header-height, 96px) + 1rem);
   min-height: 100vh;
-  background-color: var(--color-background);
-  padding-bottom: 5rem;
+  background-color: var(--color-bg-deep-oxblood);
+  background-image: 
+    radial-gradient(circle at 50% 0%, var(--color-oxblood) 0%, var(--color-bg-deep-oxblood) 70%),
+    linear-gradient(180deg, var(--color-oxblood-dune) 0%, var(--color-bg-deep-oxblood) 100%);
+  padding-bottom: 6rem;
 }
 
-.policy-container {
-  background: var(--color-white);
-  border-radius: 12px;
-  padding: 3rem;
-  border: 1px solid var(--color-border-card-subtle);
-  margin-top: 2rem;
-}
-
-.policy-container h1 {
-  font-family: var(--font-heading);
-  color: var(--color-dark);
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--color-border-card-subtle);
+/* Header & Quick Navigation */
+.policy-header {
+  padding: 2.5rem 1.5rem 1.75rem;
   text-align: center;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.policy-header h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 4vw, 3.25rem);
+  color: var(--color-parchment);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  text-wrap: balance;
+  text-shadow: 0 2px 10px var(--color-overlay-dark);
+}
+
+.policy-header p {
+  color: var(--color-text-subtle-gold);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 620px;
+  margin: 0 auto 1.75rem;
+  text-wrap: balance;
+}
+
+/* Policy Tabs Switcher */
+.policy-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem auto 0;
+  max-width: 760px;
+}
+
+.policy-tab {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-pink-soft);
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-border-card-subtle);
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.policy-tab:hover {
+  background: var(--color-border-card-subtle);
+  color: var(--color-parchment);
+  border-color: var(--color-sand);
+  transform: translateY(-1px);
+}
+
+.policy-tab.active {
+  background: var(--color-sand);
+  color: var(--color-bg-deep-oxblood);
+  font-weight: 600;
+  border-color: var(--color-sand);
+  box-shadow: 0 4px 14px var(--color-border-subtle);
+}
+
+/* Elevated Luxury Document Container */
+.policy-container {
+  background: var(--color-parchment);
+  border-radius: 18px;
+  padding: 3.75rem 4.5rem;
+  border: 1.5px solid var(--color-border-card);
+  box-shadow: var(--shadow-lg);
+  margin-top: 1.5rem;
+  max-width: 960px;
+}
+
+.policy-meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.25rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border-card-subtle);
+  font-size: 0.88rem;
+  color: var(--color-text-dim);
+}
+
+.policy-content {
+  color: var(--color-charcoal-body);
+  line-height: 1.85;
+  font-size: 1.05rem;
+}
+
+.policy-content p {
+  margin-bottom: 1.4rem;
+  color: var(--color-charcoal-body);
+}
+
+.policy-content .policy-lead {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-charcoal-lead);
+  line-height: 1.8;
+  padding-bottom: 0.5rem;
+}
+
+.policy-content h2 {
+  font-family: var(--font-heading);
+  color: var(--color-oxblood);
+  font-size: 1.65rem;
+  font-weight: 600;
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--color-border-card-subtle);
   overflow-wrap: break-word;
   text-wrap: balance;
 }
 
-.policy-content {
-  color: var(--color-text-deep);
-  line-height: 1.8;
-  font-size: 1.05rem;
-}
-
-.policy-content h2, 
-.policy-content h3, 
-.policy-content h4 {
-  font-family: var(--font-heading);
-  color: var(--color-dark);
-  margin-top: 2.5rem;
-  margin-bottom: 1rem;
-  overflow-wrap: break-word;
-}
-
-.policy-content h2 {
-  font-size: 1.8rem;
-}
-
 .policy-content h3 {
-  font-size: 1.4rem;
-}
-
-.policy-content p {
-  margin-bottom: 1.5rem;
+  font-family: var(--font-heading);
+  color: var(--color-oxblood);
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  text-wrap: balance;
 }
 
 .policy-content ul, 
 .policy-content ol {
   margin-bottom: 1.5rem;
-  padding-left: 2rem;
+  padding-left: 1.75rem;
 }
 
 .policy-content li {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.65rem;
+  color: var(--color-charcoal-body);
 }
 
 .policy-content strong, 
 .policy-content b {
   color: var(--color-charcoal);
+  font-weight: 600;
 }
 
-@media (max-width: 768px) {
-  .policy-container {
-    padding: 1.5rem;
-    margin-top: 1rem;
-  }
-  .policy-container h1 {
-    font-size: 2rem;
-  }
-  .policy-table {
-    font-size: 0.9rem;
-  }
-  .policy-table th,
-  .policy-table td {
-    padding: 0.6rem 0.75rem;
-  }
+/* Luxury Tables */
+.policy-table-wrapper {
+  overflow-x: auto;
+  margin: 1.75rem 0;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-card);
+  box-shadow: var(--shadow-sm);
 }
 
-/* Table styles */
 .policy-table {
   width: 100%;
   border-collapse: collapse;
-  margin: 1.5rem 0;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--color-border-card-subtle);
+  background: var(--color-white);
+  margin: 0;
 }
 
 .policy-table thead {
@@ -104,41 +179,97 @@
 
 .policy-table th {
   text-align: left;
-  padding: 0.85rem 1rem;
+  padding: 1rem 1.25rem;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  border: none;
 }
 
 .policy-table td {
-  padding: 0.85rem 1rem;
+  padding: 1rem 1.25rem;
   border-bottom: 1px solid var(--color-border-card-subtle);
+  color: var(--color-charcoal-lead);
+  font-size: 0.95rem;
+  vertical-align: middle;
 }
 
 .policy-table tbody tr:nth-child(even) {
-  background: var(--color-surface-tint);
+  background: var(--color-sand-zebra);
 }
 
 .policy-table tbody tr:last-child td {
   border-bottom: none;
 }
 
-/* Divider */
+/* Elegant Accent Divider */
 .policy-divider {
   border: none;
-  border-top: 1px solid var(--color-border-card-subtle);
-  margin: 2.5rem 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-border-card-strong) 50%, transparent);
+  margin: 2.75rem 0;
 }
 
-/* Contact block */
+/* Official Concierge Contact Box */
 .policy-contact {
-  margin-top: 2rem;
-  padding: 1.5rem 2rem;
-  background: var(--color-cream);
-  border-radius: 10px;
-  border: 1px solid var(--color-border-card-subtle);
+  margin-top: 2.5rem;
+  padding: 2rem 2.25rem;
+  background: var(--color-sand-soft);
+  border-radius: 12px;
+  border: 1px solid var(--color-border-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.policy-contact h3 {
+  margin-top: 0 !important;
+  color: var(--color-oxblood) !important;
+  font-size: 1.25rem !important;
+  margin-bottom: 0.75rem !important;
 }
 
 .policy-contact p {
-  margin-bottom: 0.35rem !important;
-  font-size: 1rem;
+  margin-bottom: 0.45rem !important;
+  font-size: 0.98rem;
+  color: var(--color-charcoal-body);
+}
+
+.policy-contact p strong {
+  color: var(--color-charcoal);
+}
+
+/* Responsive adjustments */
+@media (max-width: 860px) {
+  .policy-container {
+    padding: 2.25rem 1.5rem;
+    margin-top: 1rem;
+    border-radius: 14px;
+  }
+  .policy-header {
+    padding: 2rem 1rem 1.25rem;
+  }
+  .policy-header h1 {
+    font-size: 2rem;
+  }
+  .policy-meta-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .policy-content h2 {
+    font-size: 1.4rem;
+  }
+  .policy-content h3 {
+    font-size: 1.2rem;
+  }
+  .policy-table th, 
+  .policy-table td {
+    padding: 0.75rem 0.85rem;
+    font-size: 0.88rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .policy-tab {
+    transition: none;
+  }
 }

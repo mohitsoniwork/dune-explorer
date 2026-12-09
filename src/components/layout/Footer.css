@@ -56,6 +56,26 @@
   transform: scale(0.98);
 }
 
+.footer-tourist-badge {
+  display: inline-block;
+  margin-top: 24px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.footer-tourist-badge img {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+.footer-tourist-badge:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
 .footer-links {
   display: flex;
   justify-content: space-around;
@@ -257,6 +277,14 @@
 
   .footer-logo-img {
     height: 124px;
+  }
+
+  .footer-tourist-badge {
+    margin-top: 20px;
+  }
+
+  .footer-tourist-badge img {
+    width: 130px;
   }
 
   .footer-contact-row {

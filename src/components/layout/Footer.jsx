@@ -52,6 +52,19 @@ const Footer = () => {
               <InstagramIcon />
             </a>
           </div>
+          <a
+            href="https://tourist.com/p/130271?s=website"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-tourist-badge"
+          >
+            <img
+              src="https://badge.tourist.com/badge/130271.svg?variant=offer&theme=dark&msg=discount&lang=en&v=2"
+              width="280"
+              height="84"
+              alt="Tourist Friendly – special offers for Tourist Card holders"
+            />
+          </a>
         </div>
 
         <div className="footer-links">

@@ -16,23 +16,16 @@
 
 .footer-logo-box {
   display: inline-block;
-  margin-bottom: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .footer-logo-img {
-  height: 72px;
+  height: 180px;
   width: auto;
   object-fit: contain;
   display: block;
-  border-radius: 8px;
-}
-
-.footer-tagline {
-  color: var(--color-ivory);
-  opacity: 0.92;
-  margin-bottom: var(--spacing-md);
-  font-style: italic;
-  font-family: var(--font-heading);
+  border-radius: 0;
+  filter: drop-shadow(0 6px 18px var(--map-frame-grad-end));
 }
 
 .footer-socials {
@@ -101,6 +94,66 @@
   margin-bottom: 0.5rem;
 }
 
+.footer-contact-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-contact-link {
+  color: var(--color-ivory);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-border-subtle);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.footer-contact-link:hover {
+  color: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+.footer-contact-link:focus-visible {
+  outline: 2px solid var(--map-focus-ring);
+  outline-offset: 2px;
+}
+
+.footer-reveal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-subtle);
+  background: transparent;
+  color: var(--color-gold);
+  font-family: var(--font-body);
+  font-size: var(--fs-micro);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.footer-reveal-btn:hover {
+  border-color: var(--color-gold);
+  color: var(--color-ivory);
+}
+
+.footer-reveal-btn:focus-visible {
+  outline: 2px solid var(--map-focus-ring);
+  outline-offset: 2px;
+}
+
+.footer-reveal-btn:active {
+  transform: scale(0.98);
+}
+
+.footer-reveal-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 .whatsapp-btn {
   margin-top: var(--spacing-sm);
   gap: 0.5rem;
@@ -136,22 +189,120 @@
   font-size: var(--fs-small);
 }
 
-@media (max-width: 900px) {
+.footer-guides-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 56.25rem) {
+  .footer {
+    padding-top: var(--spacing-lg);
+  }
+
   .footer-container {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--spacing-md);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+    align-items: start;
+  }
+
+  .footer-brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .footer-contact {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
   }
 
   .footer-links {
-    justify-content: flex-start;
-    gap: var(--spacing-xl);
+    display: contents;
+  }
+
+  .footer-column-explore {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .footer-column-support {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .footer-column-guides {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    padding-top: 8px;
+    border-top: 1px solid var(--color-border-dark-subtle);
+  }
+
+  .footer-guides-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
   }
 }
 
-@media (max-width: 768px) {
-  .footer-links {
+@media (max-width: 48rem) {
+  .footer-bottom {
+    padding-bottom: 112px;
+  }
+}
+
+@media (max-width: 40rem) {
+  .footer .container {
+    padding: 0 16px;
+  }
+
+  .footer-logo-img {
+    height: 124px;
+  }
+
+  .footer-contact-row {
     flex-direction: column;
-    gap: var(--spacing-md);
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .footer-contact-link {
+    overflow-wrap: anywhere;
+  }
+
+  .whatsapp-btn {
+    width: 100%;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    font-size: 0.72rem;
+    gap: 4px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 22.5rem) {
+  .footer-brand,
+  .footer-contact {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .footer-column-explore,
+  .footer-column-support,
+  .footer-column-guides {
+    grid-row: auto;
+  }
+}
+
+@media (pointer: coarse) {
+  .footer-reveal-btn {
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: var(--fs-micro);
+  }
+
+  .whatsapp-btn {
+    min-height: 44px;
   }
 }
 

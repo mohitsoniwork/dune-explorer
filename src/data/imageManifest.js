@@ -106,6 +106,7 @@ export const imageManifest = {
     '/images/guides/guides-hero.webp'
   ],
   'home': [
+    '/images/home/golden-triangle-map.jpg',
     '/images/home/home-hero.webp'
   ],
   'jaipur': [
@@ -265,6 +266,7 @@ export const imageOrientationMap = {
   '/images/guides/guide-palaces.jpg': 'portrait',
   '/images/guides/guide-safari.jpg': 'portrait',
   '/images/guides/guides-hero.webp': 'landscape',
+  '/images/home/golden-triangle-map.jpg': 'landscape',
   '/images/home/home-hero.webp': 'landscape',
   '/images/jaipur/20180401_184216.jpg': 'portrait',
   '/images/jaipur/20180401_184427-01.jpeg': 'portrait',

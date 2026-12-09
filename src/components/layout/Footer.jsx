@@ -44,7 +44,7 @@ const Footer = () => {
           </div>
           <div className="footer-socials">
             <a
-              href="https://www.instagram.com/dune_explore?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw=="
+              href="https://www.instagram.com/dune_explorer_/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"

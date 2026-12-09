@@ -92,7 +92,7 @@ const PrivacyPolicy = () => {
           <h2>6. Privacy Desk &amp; Data Inquiries</h2>
           <div className="policy-contact">
             <h3>Dune Explorer Privacy Desk</h3>
-            <p><strong>Data Officer:</strong> Aditya Vikram Singh</p>
+            <p><strong>Data Officer:</strong> Dune Explorer Team</p>
             <p><strong>Registered Address:</strong> Khatipura, Jaipur, Rajasthan, India</p>
             <p><strong>Direct Inquiries:</strong> +91 63750 60566</p>
             <p><strong>Email:</strong> info@duneexplorer.com</p>

@@ -151,7 +151,7 @@ const TermsAndConditions = () => {
           <h2>13. Contact &amp; Legal Notices</h2>
           <div className="policy-contact">
             <h3>Dune Explorer Legal Desk</h3>
-            <p><strong>Managing Partner:</strong> Aditya Vikram Singh</p>
+            <p><strong>Managing Partner:</strong> Dune Explorer Team</p>
             <p><strong>Registered Office:</strong> Khatipura, Jaipur, Rajasthan, India</p>
             <p><strong>Direct Inquiries:</strong> +91 63750 60566</p>
             <p><strong>Legal &amp; Booking Email:</strong> info@duneexplorer.com</p>

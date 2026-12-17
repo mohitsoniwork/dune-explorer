@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
 import './About.css';
 
@@ -14,11 +15,7 @@ const aboutHeroImages = [
 ];
 
 const About = () => {
-  usePageMeta({
-    title: 'About Us | Dune Explorer: 20 Years of Bespoke Rajasthan Journeys',
-    description:
-      'Our family has been showing visitors around Rajasthan for two decades. Discover the story of Dune Explorer: private palace stays, desert camps, and custom journeys.',
-  });
+  usePageMeta(getRouteMeta('about'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

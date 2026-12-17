@@ -3,15 +3,13 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { experiencesData } from '../data/experiences';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
+import { JharokhaArchDefs, JharokhaArchBorder } from '../components/ui/JharokhaArch';
 import './Experiences.css';
 
 const Experiences = () => {
-  usePageMeta({
-    title: 'Private Desert Safari & Luxury Camps in Rajasthan | Dune Explorer',
-    description:
-      'Discover authentic private desert safaris in Jaisalmer, tiger safaris in Ranthambore, and bespoke luxury experiences curated by Dune Explorer.',
-  });
+  usePageMeta(getRouteMeta('experiences'));
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -44,6 +42,7 @@ const Experiences = () => {
       </header>
 
       <section className="experiences-grid-section">
+        <JharokhaArchDefs />
         <div className="container">
           <div className="experiences-grid">
             {experiencesData.map((exp, index) => (
@@ -57,8 +56,11 @@ const Experiences = () => {
               >
                 <Link to={exp.link || `/experience/${exp.id}`} className="experience-card-link">
                   <div className="experience-img-wrapper">
-                    <AutoImageSlider images={exp.images} alt={exp.title} />
-                    <span className="experience-badge">{exp.duration}</span>
+                    <div className="experience-img-arch">
+                      <AutoImageSlider images={exp.images} alt={exp.title} />
+                      <span className="experience-badge">{exp.duration}</span>
+                    </div>
+                    <JharokhaArchBorder className="experience-arch-border" />
                   </div>
                   <div className="experience-info">
                     <span className="experience-type">{exp.type}</span>

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, Clock, Calendar, MapPin, Car, Compass, MessageCircle, Star } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const daysData = [
@@ -103,11 +104,7 @@ const itineraryFaqs = [
 ];
 
 const TenDayItinerary = () => {
-  usePageMeta({
-    title: '10 Day Luxury Rajasthan Itinerary: Jaipur, Jodhpur, Udaipur and Beyond | Dune Explorer',
-    description:
-      'Follow a day by day 10 day luxury Rajasthan itinerary with top palaces, desert stays and timings. Copy the route and start planning today.',
-  });
+  usePageMeta(getRouteMeta('10-day-luxury-rajasthan-itinerary'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

@@ -1,11 +1,12 @@
 /* Hallmark · v2.0.0 · theme: editorial · genre: editorial */
 
 .story-form {
+  max-width: 750px;
+  margin: 0 auto;
   background: var(--color-bg-dark);
   border: 1px solid var(--color-gold);
-  padding: 3rem;
+  padding: 2.25rem;
   border-radius: var(--radius);
-  margin-top: 3rem;
   box-shadow: var(--shadow-md);
 }
 

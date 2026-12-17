@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const packageTiers = [
@@ -96,11 +97,7 @@ const usFaqs = [
 ];
 
 const UsPackages = () => {
-  usePageMeta({
-    title: 'Luxury Rajasthan Tour Packages for US Travelers: Tailored Itineraries | Dune Explorer',
-    description:
-      'Bespoke luxury Rajasthan tour packages for American travelers. Private palace stays, chauffeured SUVs, non-stop flight advice, and transparent USD pricing.',
-  });
+  usePageMeta(getRouteMeta('luxury-rajasthan-tour-packages-usa'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

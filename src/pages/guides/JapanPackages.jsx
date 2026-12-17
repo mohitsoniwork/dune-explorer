@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const packageTiers = [
@@ -96,11 +97,7 @@ const japanFaqs = [
 ];
 
 const JapanPackages = () => {
-  usePageMeta({
-    title: 'Luxury Rajasthan Tour Packages for Japanese Travelers: Royal Itineraries | Dune Explorer',
-    description:
-      'Curated luxury Rajasthan tour packages for travelers from Japan. Direct flights from Tokyo Haneda, 5-star palace hotels, private chauffeured SUVs, and bespoke care.',
-  });
+  usePageMeta(getRouteMeta('luxury-rajasthan-tour-packages-japan'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

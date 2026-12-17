@@ -1,15 +1,12 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import StoryForm from '../components/stories/StoryForm';
 import './Stories.css';
 
 const Stories = () => {
-  usePageMeta({
-    title: 'Our Story | Dune Explorer',
-    description:
-      'The story behind Dune Explorer — why we create journeys, not just holidays, across Rajasthan and India.',
-  });
+  usePageMeta(getRouteMeta('stories'));
 
   const [explorerStories, setExplorerStories] = useState([]);
 
@@ -108,25 +105,27 @@ const Stories = () => {
             <p>Read about the experiences of those who have travelled with us.</p>
           </motion.div>
 
-          <div className="explorer-stories-grid">
-            {explorerStories.map((story, idx) => (
-              <motion.div 
-                className="explorer-story-card" 
-                key={story.id}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-50px' }}
-                transition={{ duration: 0.5, delay: idx * 0.1 }}
-              >
-                <div className="story-card-quote">"</div>
-                <p className="story-card-text">{story.text}</p>
-                <div className="story-card-footer">
-                  <span className="story-card-author">{story.author}</span>
-                  <span className="story-card-date">{story.date}</span>
-                </div>
-              </motion.div>
-            ))}
-          </div>
+          {explorerStories.length > 0 && (
+            <div className="explorer-stories-grid">
+              {explorerStories.map((story, idx) => (
+                <motion.div
+                  className="explorer-story-card"
+                  key={story.id}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-50px' }}
+                  transition={{ duration: 0.5, delay: idx * 0.1 }}
+                >
+                  <div className="story-card-quote">&ldquo;</div>
+                  <p className="story-card-text">{story.text}</p>
+                  <div className="story-card-footer">
+                    <span className="story-card-author">{story.author}</span>
+                    <span className="story-card-date">{story.date}</span>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          )}
 
           <StoryForm onAddStory={handleAddStory} />
         </div>

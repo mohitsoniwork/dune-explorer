@@ -3,15 +3,18 @@ import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { travelStylesData } from '../data/travelStyles';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './StyleDetail.css';
 
 const StyleDetail = () => {
   const { styleId } = useParams();
   const style = travelStylesData[styleId];
 
+  const styleMeta = styleId ? getRouteMeta(`styles/${styleId}`) : null;
+
   usePageMeta({
-    title: style ? `${style.title} | Dune Explorer` : 'Travel Style | Dune Explorer',
-    description: style ? style.subtitle : 'Travel style not found.',
+    title: styleMeta?.title || (style ? `${style.title} | Dune Explorer` : 'Travel Style | Dune Explorer'),
+    description: styleMeta?.description || (style ? style.subtitle : 'Travel style not found.'),
   });
 
   useEffect(() => {

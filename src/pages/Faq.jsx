@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './Faq.css';
 
 const faqItems = [
@@ -77,11 +78,7 @@ const FaqItem = ({ item, isOpen, onToggle, index }) => {
 const Faq = () => {
   const [openIndex, setOpenIndex] = useState(0);
 
-  usePageMeta({
-    title: 'FAQ | Dune Explorer',
-    description:
-      'Frequently asked questions about booking, customising and travelling with Dune Explorer across Rajasthan, India.',
-  });
+  usePageMeta(getRouteMeta('faq'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

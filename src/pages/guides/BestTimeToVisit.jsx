@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Sun, Calendar, Clock, Compass, ShieldCheck, MessageCircle, Thermometer, Sparkles } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const seasonSummary = [
@@ -122,11 +123,7 @@ const bestTimeFaqs = [
 ];
 
 const BestTimeToVisit = () => {
-  usePageMeta({
-    title: 'Best Time to Visit Rajasthan for Luxury Travel: Month by Month Guide | Dune Explorer',
-    description:
-      'Find the best month for a luxury Rajasthan trip, with weather, festivals and hotel price tips. Check the calendar and pick your dates.',
-  });
+  usePageMeta(getRouteMeta('best-time-to-visit-rajasthan'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

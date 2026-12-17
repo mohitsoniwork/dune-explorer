@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, X, Star, Clock, Calendar, MessageCircle, MapPin, Sparkles, Moon, Sun, Wind } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const desertCampsList = [
@@ -52,11 +53,7 @@ const desertFaqs = [
 ];
 
 const DesertCamps = () => {
-  usePageMeta({
-    title: 'Luxury Jaisalmer Desert Camp Stay: Where to Sleep Under the Dunes | Dune Explorer',
-    description:
-      'Compare the best luxury desert camps near Jaisalmer, with tent styles, dining and sunset tips. Pick your camp and book with confidence.',
-  });
+  usePageMeta(getRouteMeta('luxury-jaisalmer-desert-camps'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

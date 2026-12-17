@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { destinationsList } from '../data/destinations';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
 import ExperiencePhotoSlider from '../components/common/ExperiencePhotoSlider';
 import './DestinationDetail.css';
@@ -25,13 +26,15 @@ const DestinationDetail = () => {
   const { id } = useParams();
   const destination = destinationsList.find(d => d.id.toLowerCase() === (id || '').toLowerCase());
 
+  const destinationMeta = destination ? getRouteMeta(`destination/${destination.id.toLowerCase()}`) : null;
+
   usePageMeta({
-    title: destination 
-      ? `${destination.name} Tour & Luxury Itinerary | Dune Explorer` 
-      : 'Destination | Dune Explorer',
-    description: destination 
-      ? `${destination.name} luxury itinerary, curated palace hotel stays, private chauffeur transportation, and bespoke travel by Dune Explorer.` 
-      : 'Rajasthan Destination Travel Guide.',
+    title: destinationMeta?.title || (destination
+      ? `${destination.name} Tour & Luxury Itinerary | Dune Explorer`
+      : 'Destination | Dune Explorer'),
+    description: destinationMeta?.description || (destination
+      ? `${destination.name} luxury itinerary, curated palace hotel stays, private chauffeur transportation, and bespoke travel by Dune Explorer.`
+      : 'Rajasthan Destination Travel Guide.'),
   });
 
   useEffect(() => {

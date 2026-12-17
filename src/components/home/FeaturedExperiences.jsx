@@ -124,14 +124,16 @@ const FeaturedExperiences = () => {
 
     window.addEventListener('pointermove', handleGlobalPointerMove);
     window.addEventListener('pointerup', handleGlobalPointerUp);
+    window.addEventListener('pointercancel', handleGlobalPointerUp);
     return () => {
       window.removeEventListener('pointermove', handleGlobalPointerMove);
       window.removeEventListener('pointerup', handleGlobalPointerUp);
+      window.removeEventListener('pointercancel', handleGlobalPointerUp);
     };
   }, []);
 
   const handlePointerDown = (e) => {
-    if (e.button !== 0) return;
+    if (e.pointerType === 'touch' || e.button !== 0) return;
     if (rafIdRef.current) cancelAnimationFrame(rafIdRef.current);
 
     isDownRef.current = true;

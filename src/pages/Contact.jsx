@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Mail, Phone, MessageCircle, Clock } from 'lucide-react';
 import MultiStepForm from '../components/form/MultiStepForm';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
 import { imageManifest } from '../data/imageManifest';
 import './Contact.css';
@@ -37,11 +38,7 @@ const contactMethods = [
 ];
 
 const Contact = () => {
-  usePageMeta({
-    title: 'Contact Us | Dune Explorer',
-    description:
-      'Get in touch with Dune Explorer to plan your dream Rajasthan journey. Email, call, WhatsApp, or send an inquiry — we respond within 24 hours.',
-  });
+  usePageMeta(getRouteMeta('contact'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

@@ -1,13 +1,11 @@
 import { useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './Policy.css';
 
 const PaymentPolicy = () => {
-  usePageMeta({
-    title: 'Booking & Payment Policy | Dune Explorer',
-    description: 'Booking, payment, and cancellation policy for Dune Explorer luxury tours.',
-  });
+  usePageMeta(getRouteMeta('payment-policy'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

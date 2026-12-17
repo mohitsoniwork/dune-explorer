@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, Check, ArrowRight, ShieldCheck, Clock, Calendar, HelpCircle, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const pricingTiers = [
@@ -111,11 +112,7 @@ const faqItems = [
 ];
 
 const LuxuryTourCost = () => {
-  usePageMeta({
-    title: 'How Much Does a Luxury Rajasthan Tour Cost Per Person? | Dune Explorer',
-    description:
-      'See typical price ranges for a luxury Rajasthan tour per person, from hotels to guides and transfers. Read the breakdown and set your budget.',
-  });
+  usePageMeta(getRouteMeta('luxury-rajasthan-tour-cost'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

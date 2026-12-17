@@ -1,13 +1,11 @@
 import { useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './Policy.css';
 
 const TermsAndConditions = () => {
-  usePageMeta({
-    title: 'Terms & Conditions | Dune Explorer',
-    description: 'Read the terms and conditions that govern bookings and use of Dune Explorer travel services.',
-  });
+  usePageMeta(getRouteMeta('terms-and-conditions'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

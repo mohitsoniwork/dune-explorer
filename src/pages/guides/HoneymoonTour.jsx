@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, Heart, Star, Clock, Calendar, MessageCircle, MapPin, Sparkles, Wine } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const romanticExperiences = [
@@ -69,11 +70,7 @@ const honeymoonFaqs = [
 ];
 
 const HoneymoonTour = () => {
-  usePageMeta({
-    title: 'Rajasthan Honeymoon Luxury Tour: Romantic Palaces and Private Dinners | Dune Explorer',
-    description:
-      'Plan a dreamy Rajasthan honeymoon with romantic palace stays, private dinners and lake views. Get the itinerary ideas and enquire today.',
-  });
+  usePageMeta(getRouteMeta('rajasthan-luxury-honeymoon'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

@@ -4,14 +4,22 @@
   --exp-hero-overlay-top: rgba(26, 26, 26, 0.4);
   --exp-hero-overlay-bottom: rgba(26, 26, 26, 0.7);
   --exp-hero-shadow: rgba(0, 0, 0, 0.55);
-  --exp-card-shadow: 0 14px 40px rgba(26, 26, 26, 0.1);
-  --exp-card-shadow-hover: 0 30px 70px rgba(26, 26, 26, 0.16);
+  --exp-card-shadow: drop-shadow(0 16px 34px rgba(15, 3, 3, 0.42));
+  --exp-card-shadow-hover: drop-shadow(0 24px 44px rgba(15, 3, 3, 0.56));
   --exp-badge-bg: rgba(26, 26, 26, 0.72);
   --exp-paper: #fffdf0;
   --exp-text-dark: #1a1a1a;
   --exp-text-dim: #635b4f;
   --exp-gold: #d9a441;
   --exp-camel: #8c5a10;
+}
+
+.jharokha-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
 }
 
 .experiences-page {
@@ -85,7 +93,7 @@
   flex-wrap: wrap;
   justify-content: center;
   align-items: stretch;
-  gap: 2.25rem 2rem;
+  gap: 2.25rem 1.75rem;
 }
 
 .experience-card {
@@ -95,17 +103,13 @@
   max-width: 410px;
   display: flex;
   flex-direction: column;
-  background: var(--exp-paper);
-  border: 1.5px solid var(--color-sand);
-  border-radius: var(--radius, 14px);
-  overflow: hidden;
-  box-shadow: var(--exp-card-shadow);
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  filter: var(--exp-card-shadow);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .experience-card:hover {
   transform: translateY(-6px);
-  box-shadow: var(--exp-card-shadow-hover);
+  filter: var(--exp-card-shadow-hover);
 }
 
 .experience-card-link {
@@ -118,14 +122,43 @@
 
 .experience-img-wrapper {
   position: relative;
-  height: 220px;
+  width: 100%;
+  aspect-ratio: 400 / 225;
+}
+
+.experience-img-arch {
+  position: relative;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
+  background: var(--exp-paper);
+  -webkit-clip-path: url(#jharokha-window-clip);
+  clip-path: url(#jharokha-window-clip);
+}
+
+.experience-arch-border {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--color-sand);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+  z-index: 3;
+  transition: stroke 0.3s ease;
+}
+
+.experience-card:hover .experience-arch-border {
+  stroke: var(--color-camel);
 }
 
 .experience-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 35%;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -135,53 +168,71 @@
 
 .experience-badge {
   position: absolute;
-  top: 1rem;
-  right: 1rem;
+  bottom: 0.75rem;
+  right: 0.85rem;
+  z-index: 2;
   background: var(--exp-badge-bg);
   color: var(--exp-paper);
-  padding: 0.35rem 0.85rem;
+  padding: 0.3rem 0.75rem;
   border-radius: 999px;
   font-size: var(--fs-micro, 0.78rem);
 }
 
 .experience-info {
-  padding: 1.5rem;
+  padding: 1.15rem 1.45rem 1.35rem;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
+  background: var(--exp-paper);
+  border-left: 1.5px solid var(--color-sand);
+  border-right: 1.5px solid var(--color-sand);
+  border-bottom: 1.5px solid var(--color-sand);
+  border-radius: 0 0 var(--radius, 14px) var(--radius, 14px);
+  transition: border-color 0.3s ease;
+}
+
+.experience-card:hover .experience-info {
+  border-color: var(--color-camel);
 }
 
 .experience-type {
-  font-size: var(--fs-micro, 0.78rem);
+  font-size: 0.72rem;
+  font-weight: 600;
   color: var(--exp-camel);
 }
 
 .experience-info h2 {
   font-family: var(--font-heading, 'Playfair Display', serif);
-  font-size: var(--fs-h3, clamp(1.4rem, 2.2vw, 2rem));
-  margin: 0.5rem 0;
+  font-size: clamp(1.35rem, 1.8vw, 1.65rem);
+  margin: 0.25rem 0 0.4rem;
   color: var(--exp-text-dark);
+  line-height: 1.22;
   text-wrap: balance;
 }
 
 .experience-subtitle {
   color: var(--exp-text-dim);
-  margin-bottom: 1rem;
-  font-size: var(--fs-small, 0.875rem);
-  line-height: 1.6;
+  margin-bottom: 0.75rem;
+  font-size: 0.84rem;
+  line-height: 1.42;
 }
 
 .experience-highlights {
   list-style: none;
-  margin: 0 0 1.25rem;
-  padding: 0;
+  margin: 0 0 0.85rem;
+  padding: 0.65rem 0 0;
+  border-top: 1px solid var(--color-border-card);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.28rem 0.65rem;
 }
 
 .experience-highlights li {
   position: relative;
-  padding-left: 1.25rem;
-  margin-bottom: 0.4rem;
-  font-size: var(--fs-small, 0.875rem);
+  padding-left: 0.95rem;
+  margin-bottom: 0;
+  font-size: 0.8rem;
+  line-height: 1.32;
   color: var(--exp-text-dark);
 }
 
@@ -211,43 +262,78 @@
 
 @media (max-width: 768px) {
   .experiences-grid-section {
-    padding: 2.5rem 0;
+    padding: 2.5rem 0 3.5rem;
+  }
+
+  .experiences-grid-section .container {
+    padding: 0 1rem;
   }
 
   .experiences-grid {
-    gap: 1.5rem;
+    gap: 1.75rem 1rem;
   }
 
   .experience-card {
     flex: 1 1 100%;
     width: 100%;
     min-width: 0;
-    max-width: 480px;
+    max-width: 390px;
+  }
+
+  .experience-img-wrapper {
+    aspect-ratio: 400 / 205;
+  }
+
+  .experience-info {
+    padding: 0.95rem 1.1rem 1.15rem;
+  }
+
+  .experience-info h2 {
+    font-size: 1.45rem;
+  }
+
+  .experience-subtitle {
+    font-size: 0.82rem;
+    line-height: 1.38;
+    margin-bottom: 0.65rem;
+  }
+
+  .experience-highlights {
+    padding-top: 0.6rem;
+    margin-bottom: 0.75rem;
+    gap: 0.25rem 0.55rem;
+  }
+
+  .experience-highlights li {
+    font-size: 0.78rem;
+    padding-left: 0.9rem;
   }
 }
 
 .experiences-cta {
-  margin-top: var(--spacing-lg, 4rem);
-  padding: 3rem 1rem;
-  background: var(--exp-paper);
-  color: var(--exp-text-dark);
-  border-radius: var(--radius, 14px);
-  box-shadow: var(--shadow-sm);
+  max-width: 780px;
+  margin: var(--spacing-lg, 3rem) auto 0;
+  padding: 2rem 1.75rem;
+  background: var(--color-border-dark-subtle);
+  color: var(--color-ivory);
+  border: 1px solid var(--color-border-card);
+  border-radius: 16px;
 }
 
 .experiences-cta h2 {
   font-family: var(--font-heading, 'Playfair Display', serif);
-  font-size: var(--fs-h3, clamp(1.4rem, 2.2vw, 2rem));
-  margin-bottom: 0.75rem;
-  color: var(--exp-text-dark);
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  margin-bottom: 0.6rem;
+  color: var(--color-ivory);
   text-wrap: balance;
 }
 
 .experiences-cta p {
-  max-width: 560px;
-  margin: 0 auto 1.75rem;
-  color: var(--exp-text-dim);
-  opacity: 0.95;
+  max-width: 540px;
+  margin: 0 auto 1.35rem;
+  color: var(--color-text-muted);
+  font-size: 0.96rem;
+  line-height: 1.6;
 }
 
 @media (prefers-reduced-motion: reduce) {

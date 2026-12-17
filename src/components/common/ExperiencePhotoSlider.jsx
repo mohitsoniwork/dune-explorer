@@ -161,15 +161,17 @@ const ExperiencePhotoSlider = ({ images = [], title = 'Experience' }) => {
 
     window.addEventListener('pointermove', handleGlobalPointerMove);
     window.addEventListener('pointerup', handleGlobalPointerUp);
+    window.addEventListener('pointercancel', handleGlobalPointerUp);
     return () => {
       window.removeEventListener('pointermove', handleGlobalPointerMove);
       window.removeEventListener('pointerup', handleGlobalPointerUp);
+      window.removeEventListener('pointercancel', handleGlobalPointerUp);
       if (rafMomentumRef.current) cancelAnimationFrame(rafMomentumRef.current);
     };
   }, []);
 
   const handlePointerDown = (e) => {
-    if (e.button !== 0) return;
+    if (e.pointerType === 'touch' || e.button !== 0) return;
     if (rafMomentumRef.current) cancelAnimationFrame(rafMomentumRef.current);
 
     isDownRef.current = true;

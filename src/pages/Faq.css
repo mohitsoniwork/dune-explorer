@@ -122,10 +122,11 @@
 .faq-contact {
   max-width: 640px;
   margin: var(--spacing-lg, 4rem) auto 0;
-  padding: 3rem 1rem;
-  background: var(--color-bg-dark, #171410);
+  padding: 2.25rem 1.5rem;
+  background: var(--color-oxblood);
   color: var(--color-ivory, #fffdf0);
-  border-radius: var(--radius, 14px);
+  border: 1px solid var(--color-border-card);
+  border-radius: 16px;
 }
 
 .faq-contact h2 {

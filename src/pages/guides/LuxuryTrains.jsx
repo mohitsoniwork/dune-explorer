@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, X, Clock, Calendar, MessageCircle, Star, Sparkles, Train } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const trainComparisonTable = [
@@ -62,11 +63,7 @@ const trainFaqs = [
 ];
 
 const LuxuryTrains = () => {
-  usePageMeta({
-    title: 'Palace on Wheels vs Royal Rajasthan on Wheels: Which Luxury Train Wins? | Dune Explorer',
-    description:
-      'Palace on Wheels or Royal Rajasthan on Wheels? Compare routes, cabins and prices side by side, then choose your rail journey today.',
-  });
+  usePageMeta(getRouteMeta('palace-on-wheels-vs-royal-rajasthan'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

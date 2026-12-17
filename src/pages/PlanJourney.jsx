@@ -1,12 +1,9 @@
 import MultiStepForm from '../components/form/MultiStepForm';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 
 const PlanJourney = () => {
-  usePageMeta({
-    title: 'Custom Rajasthan Itinerary & Private Driver | Plan Your Journey',
-    description:
-      'Design your bespoke luxury Rajasthan itinerary. Tell us your preferences and our experts will craft the perfect private tour with a dedicated driver and guide.',
-  });
+  usePageMeta(getRouteMeta('plan-journey'));
 
   return (
     <div className="section container" style={{ paddingTop: 'var(--header-height)', paddingBottom: '80px', minHeight: '80vh' }}>

@@ -1,11 +1,29 @@
 import { useEffect } from 'react';
+import { formatSeoTitle } from '../data/routeMeta';
 
-export const usePageMeta = ({ title, description, canonical }) => {
+function updateMetaTag(selector, content) {
+  let meta = document.querySelector(`meta[${selector}]`);
+  if (!meta) {
+    meta = document.createElement('meta');
+    const attrMatch = selector.split('=');
+    if (attrMatch.length === 2) {
+      meta.setAttribute(attrMatch[0], attrMatch[1].replace(/"/g, ''));
+    }
+    document.head.appendChild(meta);
+  }
+  meta.setAttribute('content', content);
+}
+
+export const usePageMeta = (metaConfig) => {
+  const { title, description, canonical } = metaConfig || {};
+
   useEffect(() => {
-    if (title) {
-      document.title = title;
-      updateMetaTag('property="og:title"', title);
-      updateMetaTag('name="twitter:title"', title);
+    const resolvedTitle = title ? formatSeoTitle(title) : '';
+
+    if (resolvedTitle) {
+      document.title = resolvedTitle;
+      updateMetaTag('property="og:title"', resolvedTitle);
+      updateMetaTag('name="twitter:title"', resolvedTitle);
     }
     if (description) {
       updateMetaTag('name="description"', description);
@@ -13,9 +31,15 @@ export const usePageMeta = ({ title, description, canonical }) => {
       updateMetaTag('name="twitter:description"', description);
     }
 
-    // Dynamic canonical URL update for Googlebot & SEO
-    const currentPath = window.location.pathname.replace(/\/$/, '') || '/';
-    const canonicalUrl = canonical || (currentPath === '/' ? 'https://duneexplorer.com/' : `https://duneexplorer.com${currentPath}`);
+    // Dynamic canonical URL update (slashless for all non-root routes)
+    const rawPath = window.location.pathname.replace(/\/+$/, '');
+    const currentPath = rawPath === '' ? '/' : rawPath;
+    const normalizedCanonical = canonical
+      ? canonical.replace(/\/+$/, '') || 'https://duneexplorer.com/'
+      : null;
+    const canonicalUrl =
+      normalizedCanonical ||
+      (currentPath === '/' ? 'https://duneexplorer.com/' : `https://duneexplorer.com${currentPath}`);
 
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
@@ -26,17 +50,4 @@ export const usePageMeta = ({ title, description, canonical }) => {
     canonicalLink.setAttribute('href', canonicalUrl);
     updateMetaTag('property="og:url"', canonicalUrl);
   }, [title, description, canonical]);
-
-  function updateMetaTag(selector, content) {
-    let meta = document.querySelector(`meta[${selector}]`);
-    if (!meta) {
-      meta = document.createElement('meta');
-      const attrMatch = selector.split('=');
-      if (attrMatch.length === 2) {
-        meta.setAttribute(attrMatch[0], attrMatch[1].replace(/"/g, ''));
-      }
-      document.head.appendChild(meta);
-    }
-    meta.setAttribute('content', content);
-  }
 };

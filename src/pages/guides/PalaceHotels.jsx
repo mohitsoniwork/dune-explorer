@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, Star, Clock, Calendar, MessageCircle, MapPin, Sparkles, ShieldCheck } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const grandPalaces = [
@@ -85,11 +86,7 @@ const palaceFaqs = [
 ];
 
 const PalaceHotels = () => {
-  usePageMeta({
-    title: 'Stay Like Royalty: The Best Palace Hotels on a Rajasthan Tour | Dune Explorer',
-    description:
-      'Discover which Rajasthan palace hotels are worth the splurge, with room tips and route ideas. Read the guide and plan your royal stay.',
-  });
+  usePageMeta(getRouteMeta('rajasthan-palace-hotel-itinerary'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

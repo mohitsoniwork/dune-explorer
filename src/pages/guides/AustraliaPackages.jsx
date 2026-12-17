@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const packageTiers = [
@@ -96,11 +97,7 @@ const ausFaqs = [
 ];
 
 const AustraliaPackages = () => {
-  usePageMeta({
-    title: 'Luxury Rajasthan Tour Packages for Australian Travelers: Bespoke Itineraries | Dune Explorer',
-    description:
-      'Curated luxury Rajasthan tour packages for Australian travelers. Palace hotel stays, private chauffeured SUVs, direct Sydney/Melbourne flight advice, and transparent pricing.',
-  });
+  usePageMeta(getRouteMeta('luxury-rajasthan-tour-packages-australia'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

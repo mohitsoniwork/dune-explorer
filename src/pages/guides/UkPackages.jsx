@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const packageTiers = [
@@ -96,11 +97,7 @@ const ukFaqs = [
 ];
 
 const UkPackages = () => {
-  usePageMeta({
-    title: 'Luxury Rajasthan Tour Packages From the UK and Europe: What Is Included | Dune Explorer',
-    description:
-      'Compare luxury Rajasthan tour packages from Europe, with palace stays and private guides included. See what to expect and enquire today.',
-  });
+  usePageMeta(getRouteMeta('luxury-rajasthan-tour-packages-uk'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

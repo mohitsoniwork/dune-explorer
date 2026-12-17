@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, Star, Clock, Calendar, MessageCircle, MapPin, Compass, ShieldCheck, Camera, Eye } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const safariLodges = [
@@ -63,11 +64,7 @@ const safariFaqs = [
 ];
 
 const TigerSafari = () => {
-  usePageMeta({
-    title: 'Luxury Ranthambore Tiger Safari Tour: Lodges, Zones and Best Seasons | Dune Explorer',
-    description:
-      'Plan a luxury Ranthambore tiger safari with the best lodges, park zones and months to go. Read the guide and boost your sighting chances.',
-  });
+  usePageMeta(getRouteMeta('luxury-ranthambore-tiger-safari'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

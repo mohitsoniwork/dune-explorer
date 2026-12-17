@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { experiencesData } from '../data/experiences';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
 import ExperiencePhotoSlider from '../components/common/ExperiencePhotoSlider';
 import './ExperienceDetail.css';
@@ -11,9 +12,11 @@ const ExperienceDetail = () => {
   const { id } = useParams();
   const experience = experiencesData.find(exp => exp.id === parseInt(id));
 
+  const experienceMeta = experience ? getRouteMeta(`experience/${experience.id}`) : null;
+
   usePageMeta({
-    title: experience ? `${experience.title} | Dune Explorer` : 'Experience | Dune Explorer',
-    description: experience ? experience.subtitle : 'Experience not found.',
+    title: experienceMeta?.title || (experience ? `${experience.title} | Dune Explorer` : 'Experience | Dune Explorer'),
+    description: experienceMeta?.description || (experience ? experience.subtitle : 'Experience not found.'),
   });
 
   useEffect(() => {

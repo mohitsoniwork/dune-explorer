@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, X, Compass, ZoomIn, ZoomOut } from 'lucide-react';
 import { imageManifest, imageOrientationMap } from '../data/imageManifest';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './Gallery.css';
 
 const cityMeta = {
@@ -162,14 +163,16 @@ const CitySliderTrack = ({ cityKey, onPhotoClick }) => {
 
     window.addEventListener('pointermove', handleGlobalPointerMove);
     window.addEventListener('pointerup', handleGlobalPointerUp);
+    window.addEventListener('pointercancel', handleGlobalPointerUp);
     return () => {
       window.removeEventListener('pointermove', handleGlobalPointerMove);
       window.removeEventListener('pointerup', handleGlobalPointerUp);
+      window.removeEventListener('pointercancel', handleGlobalPointerUp);
     };
   }, []);
 
   const handlePointerDown = (e) => {
-    if (e.button !== 0) return;
+    if (e.pointerType === 'touch' || e.button !== 0) return;
     if (rafIdRef.current) cancelAnimationFrame(rafIdRef.current);
 
     isDownRef.current = true;
@@ -245,11 +248,7 @@ const CitySliderTrack = ({ cityKey, onPhotoClick }) => {
 };
 
 const Gallery = () => {
-  usePageMeta({
-    title: 'Royal Rajasthan Photo Gallery | Dune Explorer',
-    description:
-      'Explore our visual gallery of Rajasthan: majestic forts, luxury palace hotels, Thar Desert dunes, and tiger safaris across Jaipur, Udaipur, and Jaisalmer.',
-  });
+  usePageMeta(getRouteMeta('gallery'));
 
   const [lightboxData, setLightboxData] = useState(null);
   const [zoom, setZoom] = useState(1);

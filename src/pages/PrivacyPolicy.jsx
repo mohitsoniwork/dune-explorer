@@ -1,13 +1,11 @@
 import { useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './Policy.css';
 
 const PrivacyPolicy = () => {
-  usePageMeta({
-    title: 'Privacy Policy | Dune Explorer',
-    description: 'How Dune Explorer collects, uses, and protects your personal information.',
-  });
+  usePageMeta(getRouteMeta('privacy-policy'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

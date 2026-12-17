@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, ShieldCheck, Car, Users, Clock, Calendar, MessageCircle, MapPin, Award } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
 
 const fleetVehicles = [
@@ -86,11 +87,7 @@ const driverFaqs = [
 ];
 
 const PrivateDriverGuide = () => {
-  usePageMeta({
-    title: 'Private Rajasthan Tour With Driver and Guide: Is It Worth It? | Dune Explorer',
-    description:
-      'See what a private driver and guide really add to a Rajasthan trip, with sample costs and tips. Read the guide before you book.',
-  });
+  usePageMeta(getRouteMeta('private-rajasthan-tour-driver-guide'));
 
   const [openFaq, setOpenFaq] = useState(null);
 

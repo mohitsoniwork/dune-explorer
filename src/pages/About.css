@@ -301,37 +301,35 @@
 
 /* Closing / CTA Card */
 .about-closing {
-  padding: 3rem 1rem 6rem;
+  padding: 2.5rem 1rem 4.5rem;
 }
 
 .about-closing-card {
-  max-width: 860px;
+  max-width: 780px;
   margin: 0 auto;
-  background: linear-gradient(135deg, var(--about-cta-bg-start) 0%, var(--about-cta-bg-end) 100%);
-  border: 1.5px solid var(--about-sand);
-  border-radius: var(--radius);
-  padding: 4rem 2.5rem;
+  background: var(--color-border-dark-subtle);
+  border: 1px solid var(--color-border-card);
+  border-radius: 16px;
+  padding: 2.25rem 1.75rem;
   text-align: center;
-  box-shadow: var(--about-cta-shadow);
 }
 
 .about-closing-card h2 {
   font-family: var(--font-heading);
-  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
   color: var(--about-ivory);
-  margin: 0 0 1.25rem;
+  margin: 0 0 0.75rem;
   text-wrap: balance;
   overflow-wrap: break-word;
   min-width: 0;
 }
 
 .about-closing-text {
-  font-size: 1.18rem;
-  line-height: 1.85;
-  color: var(--about-ivory);
-  opacity: 0.92;
-  max-width: 680px;
-  margin: 0 auto 2.5rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
 }
 
 .about-closing-actions {
@@ -339,8 +337,8 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
-  margin-bottom: 2.5rem;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 .about-whatsapp-btn {

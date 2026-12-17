@@ -4,17 +4,15 @@ import { Link, useLocation } from 'react-router-dom';
 import { useLenis } from 'lenis/react';
 import { rajasthanOverview, destinationsList } from '../data/destinations';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import AutoImageSlider from '../components/ui/AutoImageSlider';
+import { JharokhaArchDefs, JharokhaArchBorder } from '../components/ui/JharokhaArch';
 import './Destinations.css';
 
 const Destinations = () => {
   const location = useLocation();
 
-  usePageMeta({
-    title: 'Custom Golden Triangle Tour Packages & Heritage Stays | Dune Explorer',
-    description:
-      'Explore boutique heritage hotels in Rajasthan. Custom Golden Triangle tour packages covering Jaipur, Udaipur, Jodhpur, and Ranthambore.',
-  });
+  usePageMeta(getRouteMeta('destinations'));
 
   const lenis = useLenis();
 
@@ -53,6 +51,8 @@ const Destinations = () => {
       </header>
 
       <section className="destinations-grid-section">
+        <JharokhaArchDefs />
+
         <div className="container">
           <div className="destinations-grid">
             {destinationsList.map((dest, index) => (
@@ -66,9 +66,12 @@ const Destinations = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
                 <div className="destination-img-wrapper">
-                  <Link to={`/destination/${dest.id}`} aria-label={`View ${dest.name} Tour Itinerary`}>
-                    <AutoImageSlider images={dest.images} alt={dest.name} />
-                  </Link>
+                  <div className="destination-img-arch">
+                    <Link to={`/destination/${dest.id}`} aria-label={`View ${dest.name} Tour Itinerary`}>
+                      <AutoImageSlider images={dest.images} alt={dest.name} />
+                    </Link>
+                  </div>
+                  <JharokhaArchBorder className="destination-arch-border" />
                 </div>
                 <div className="destination-content">
                   <span className="destination-subtitle">{dest.subtitle}</span>

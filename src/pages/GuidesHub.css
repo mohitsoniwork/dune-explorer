@@ -338,24 +338,23 @@
 
 /* Bottom CTA Card */
 .guides-hub-cta-section {
-  padding: 1.5rem 0 5.5rem;
+  padding: 1.5rem 0 4.5rem;
 }
 
 .guides-hub-cta-card {
-  background: linear-gradient(135deg, var(--color-bg-dark) 0%, var(--color-bg-dark-2) 100%);
+  background: var(--color-border-dark-subtle);
   color: var(--color-ivory);
-  border-radius: var(--radius);
-  padding: 3rem 2rem;
+  border-radius: 16px;
+  padding: 2.25rem 1.75rem;
   text-align: center;
-  max-width: 920px;
+  max-width: 780px;
   margin: 0 auto;
   border: 1px solid var(--color-border-card);
-  box-shadow: var(--shadow-md);
 }
 
 .guides-hub-cta-icon {
-  width: 64px;
-  height: 64px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   background: var(--color-border-card-subtle);
   border: 1px solid var(--color-border-card);
@@ -363,25 +362,24 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
 }
 
 .guides-hub-cta-card h2 {
-  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
   font-family: var(--font-heading);
   color: var(--color-ivory);
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.65rem;
   text-wrap: balance;
   overflow-wrap: break-word;
 }
 
 .guides-hub-cta-card p {
-  color: var(--color-ivory);
-  opacity: 0.9;
-  font-size: 1.02rem;
-  max-width: 650px;
-  margin: 0 auto 1.8rem;
-  line-height: 1.65;
+  color: var(--color-text-muted);
+  font-size: 0.96rem;
+  max-width: 580px;
+  margin: 0 auto 1.4rem;
+  line-height: 1.6;
 }
 
 .guides-hub-cta-actions {

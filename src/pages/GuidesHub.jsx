@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Compass, Clock, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { getRouteMeta } from '../data/routeMeta';
 import './GuidesHub.css';
 
 export const guidesData = [
@@ -143,11 +144,7 @@ const categories = ['All Guides', 'Itinerary', 'Palace Stays', 'Costs & Planning
 const GuidesHub = () => {
   const [activeCategory, setActiveCategory] = useState('All Guides');
 
-  usePageMeta({
-    title: 'Luxury Rajasthan Travel Guides | Expert Insights & Itineraries | Dune Explorer',
-    description:
-      'Expert Rajasthan luxury travel guides. Explore palace hotel itineraries, seasonal tour costs, desert glamping, and private chauffeur guidance by Dune Explorer.',
-  });
+  usePageMeta(getRouteMeta('guides'));
 
   useEffect(() => {
     window.scrollTo(0, 0);

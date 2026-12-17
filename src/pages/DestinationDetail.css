@@ -371,29 +371,28 @@
 }
 
 .dest-cta-box {
-  background: linear-gradient(135deg, rgba(23, 20, 16, 0.95) 0%, rgba(79, 14, 14, 0.95) 100%);
-  border: 1.5px solid var(--color-sand, #bb8760);
-  border-radius: 20px;
-  padding: 4rem 2rem;
+  background: var(--color-border-dark-subtle);
+  border: 1px solid var(--color-border-card);
+  border-radius: 16px;
+  padding: 2.25rem 1.75rem;
   text-align: center;
-  max-width: 900px;
+  max-width: 780px;
   margin: 0 auto;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
 }
 
 .dest-cta-box h2 {
   font-family: var(--font-heading, 'Playfair Display', serif);
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.4rem, 2.4vw, 1.95rem);
   color: var(--color-ivory, #FFF1F1);
-  margin-bottom: 1rem;
+  margin-bottom: 0.65rem;
 }
 
 .dest-cta-box p {
-  font-size: 1.1rem;
-  color: rgba(255, 241, 241, 0.88);
-  max-width: 650px;
-  margin: 0 auto 2.5rem;
-  line-height: 1.7;
+  font-size: 0.96rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
 }
 
 .dest-cta-actions {

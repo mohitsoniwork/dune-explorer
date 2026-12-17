@@ -67,7 +67,7 @@
 
 /* Content */
 .stories-content {
-  padding: 5rem 1rem;
+  padding: 4.5rem 1rem 2rem;
 }
 
 .stories-body {
@@ -111,7 +111,8 @@
   border-top: 2px solid var(--color-camel);
   border-bottom: 2px solid var(--color-camel);
   border-radius: 0;
-  padding: 2.5rem 2rem;
+  padding: 2.25rem 2rem;
+  margin-bottom: 0;
 }
 
 /* Closing */
@@ -186,23 +187,29 @@
 
 /* Explorer Stories Section */
 .explorer-stories-section {
-  padding: 5rem 1rem;
-  background-color: var(--color-marble, #f7f6f1);
+  padding: 1.5rem 1rem 3.5rem;
+  background: transparent;
 }
 
 .explorer-stories-header {
-  margin-bottom: 3rem;
+  margin-bottom: 1.75rem;
 }
 
 .explorer-stories-header h2 {
-  margin-top: 0.5rem;
+  margin-top: 0;
+  margin-bottom: 0.45rem;
+  color: var(--color-ivory);
+}
+
+.explorer-stories-header p {
+  color: var(--color-text-muted);
 }
 
 .explorer-stories-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 2rem;
-  margin-bottom: 4rem;
+  margin-bottom: 2.5rem;
 }
 
 .explorer-story-card {

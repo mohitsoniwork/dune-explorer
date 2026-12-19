@@ -1,20 +1,34 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# AI Search & Citation Crawlers (Explicitly allowed for AI Overviews, Perplexity, ChatGPT Search, Claude Search)
-User-agent: OAI-SearchBot
+# Major Search Engines
+User-agent: Googlebot
 Allow: /
 
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Claude-SearchBot
+User-agent: Bingbot
 Allow: /
 
 User-agent: Applebot
 Allow: /
 
-User-agent: Googlebot
+# AI Search, Retrieval & Assistant Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 Sitemap: https://duneexplorer.com/sitemap.xml

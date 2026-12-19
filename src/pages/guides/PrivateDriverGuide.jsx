@@ -10,7 +10,7 @@ const fleetVehicles = [
   {
     name: 'Toyota Innova Crysta',
     tag: 'The Gold Standard (Couples & Small Families)',
-    seats: 'Up to 3–4 passengers + Chauffeur',
+    seats: 'Up to 3-4 passengers + Chauffeur',
     luggage: '3 large bags + 2 cabin bags',
     specs: [
       'Dual climate-control air conditioning',
@@ -23,7 +23,7 @@ const fleetVehicles = [
   {
     name: 'Toyota Fortuner / Luxury SUV',
     tag: 'Premium Luxury & Desert Exploration',
-    seats: 'Up to 3–4 passengers + Chauffeur',
+    seats: 'Up to 3-4 passengers + Chauffeur',
     luggage: '4 large bags + 3 cabin bags',
     specs: [
       'Elevated road visibility with commanding driving comfort',
@@ -35,8 +35,8 @@ const fleetVehicles = [
   },
   {
     name: 'Executive Luxury Van / Tempo Traveller',
-    tag: 'Private Family Groups & Small Parties (5–10 Guests)',
-    seats: 'Up to 6–10 luxury recliner seats',
+    tag: 'Private Family Groups & Small Parties (5-10 Guests)',
+    seats: 'Up to 6-10 luxury recliner seats',
     luggage: 'Spacious dedicated rear luggage compartment',
     specs: [
       'Individual 1x1 or 2x1 custom plush reclining leather seats',
@@ -78,7 +78,7 @@ const driverFaqs = [
   },
   {
     q: 'How are tipping guidelines structured for drivers and guides in India?',
-    a: 'Tipping is discretionary but customary. For a private chauffeur who has taken exceptional care of you over a multi-day trip, approx. $15–$25 per day from the party is warmly appreciated. For local city guides, approx. $10–$20 for a full day is standard.',
+    a: 'Tipping is discretionary. For a private chauffeur over a multi-day trip, $15-$25 per day per party is customary; for full-day city historians, $10-$20 per day is typical.',
   },
   {
     q: 'Why is self-driving not recommended for tourists in Rajasthan?',
@@ -128,7 +128,7 @@ const PrivateDriverGuide = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Private Driver & Guide</span>
           </div>
@@ -145,10 +145,10 @@ const PrivateDriverGuide = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                When planning a journey across royal India, one question always arises: <em>Is hiring a private chauffeur and local guide truly worth the investment, or are trains and domestic flights better?</em> The short answer is that a dedicated private driver is the single biggest factor in elevating a Rajasthan trip from exhausting to deeply relaxing.
+                Yes: hiring a private chauffeur and licensed city guides is the top upgrade for any Rajasthan circuit across <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>, and <Link to="/destination/udaipur">Udaipur</Link>. You travel door-to-door in a sanitized Toyota Innova Crysta or Fortuner ($80-$150/day vehicle rate) with strict no-commission shopping rules. <Link to="/plan-journey">Book a private chauffeured itinerary</Link>.
               </p>
 
-              <h2>The Verdict: Why 95% of Luxury Travelers Choose a Private Driver</h2>
+              <h2>Why do international travelers choose a private Rajasthan driver over self-driving?</h2>
               <p>
                 Unlike Europe or North America, renting a car to self-drive in India is neither practical nor relaxing for international visitors. Unregulated road customs, livestock, and rural navigations turn driving into an ordeal.
               </p>
@@ -169,10 +169,33 @@ const PrivateDriverGuide = () => {
                 ))}
               </div>
 
-              <h2>Our Private Vehicle Fleet Standards</h2>
+              <h2>What vehicles are in our private Rajasthan chauffeur fleet?</h2>
               <p>
-                Every vehicle arranged by Dune Explorer meets strict luxury criteria: commercial tourism licensing, dual air conditioning, pristine sanitization, seatbelts for all passengers, and bottled water.
+                Every vehicle arranged by Dune Explorer meets strict commercial luxury criteria: tourist licensing, dual air conditioning, daily sanitization, seatbelts, and sealed spring water. See <Link to="/luxury-rajasthan-tour-cost">full vehicle and daily tour cost percentages</Link> or compare <Link to="/10-day-luxury-rajasthan-itinerary">inter-city driving times</Link>.
               </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Vehicle</th>
+                      <th scope="col">Passenger Capacity</th>
+                      <th scope="col">Luggage Capacity</th>
+                      <th scope="col">Best For</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {fleetVehicles.map((v) => (
+                      <tr key={v.name}>
+                        <td><strong>{v.name}</strong></td>
+                        <td>{v.seats}</td>
+                        <td>{v.luggage}</td>
+                        <td>{v.tag}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <div className="driver-fleet-grid">
                 {fleetVehicles.map((v, idx) => (

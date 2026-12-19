@@ -11,23 +11,23 @@ const desertCampsList = [
     name: 'The Serai (SUJÁN)',
     location: 'Bherwa (Near Jaisalmer)',
     tag: 'Relais & Châteaux Ultra-Luxury',
-    price: '$1,100 – $1,950+ / night',
-    description: 'Set within 100 acres of private desert scrubland, The Serai offers magnificent tented suites inspired by royal caravan pavilions of Rajput rulers. Handcrafted canvas suites feature sunken private plunge pools, heated marble bathrooms, and world-class organic farm-to-table dining.',
+    price: '$1,100 - $1,950+ / night',
+    description: 'Set within 100 acres of private desert scrubland, The Serai offers tented suites inspired by royal caravan pavilions, with sunken private plunge pools, heated marble bathrooms, and farm-to-table organic dining.',
     highlights: ['Private heated plunge pool suites', 'SUJÁN Spa by Raison d\'Etre', 'Private sundowners on secluded sand dunes', 'Relais & Châteaux gastronomic excellence'],
   },
   {
     name: 'Suryagarh Desert Pavilions & Retreats',
     location: 'Chhatrayil / Thar Desert Gateway',
     tag: 'Fortress Splendour & Private Camp Integration',
-    price: '$500 – $990 / night',
+    price: '$500 - $990 / night',
     description: 'Combining the stone majesty of Suryagarh with bespoke private desert expeditions. Guests can enjoy private champagne breakfasts amidst peacocks and bespoke candlelit desert dinners arranged on untouched golden dune ridges.',
-    highlights: ['Private dune dinner set with thousands of candles', 'Exclusive desert trail 4x4 safaris', 'Folk ballad recitals by Ustad musical masters', 'Seamless combination with fortress luxury'],
+    highlights: ['Private dune dinner set with thousands of candles', 'Exclusive desert trail 4x4 safaris', 'Folk ballad recitals by Ustad musical masters', 'Combined stone fortress & camp luxury'],
   },
   {
     name: 'Dune Explorer Signature Mobile Glamping',
     location: 'Private Khuri / Secluded Frontier Dunes',
     tag: 'Authentic Seclusion Away from Tourist Crowds',
-    price: '$360 – $650 / night',
+    price: '$360 - $650 / night',
     description: 'Crafted specifically for travelers who seek absolute desert silence. Set miles away from noisy commercial camps, our private mobile camp features plush bespoke tents with en-suite bathrooms, custom camel treks, personal chef, and live bonfire acoustic melodies.',
     highlights: ['Zero commercial crowds or loud dune buggies', 'Authentic campfire barbecue prepared by private chef', 'Deep stargazing under crystalline dark desert skies', 'Dedicated chauffeur and local desert guides'],
   },
@@ -40,7 +40,7 @@ const desertFaqs = [
   },
   {
     q: 'How cold does the Thar Desert get at night?',
-    a: 'Between November and February, daytime desert temperatures are pleasantly warm (24°C–27°C), but night temperatures can drop to 6°C–10°C (43°F–50°F). Premier luxury camps provide heated tents, heavy goose-down duvets, hot water bottles, and outdoor bonfires with cashmere blankets to ensure you stay warm and cozy.',
+    a: 'Between November and February, daytime desert temperatures stay around 24C-27C, while night temperatures drop to 6C-10C (43F-50F). Premier camps provide heated tents, heavy goose-down duvets, hot water bottles, and outdoor bonfires with wool blankets.',
   },
   {
     q: 'Do luxury desert tents have private en-suite bathrooms and running hot water?',
@@ -94,7 +94,7 @@ const DesertCamps = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Jaisalmer Desert Camps</span>
           </div>
@@ -111,10 +111,34 @@ const DesertCamps = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Watching the sunset melt across the golden ripples of the Thar Desert, sipping spiced masala chai as the desert cools, and dining by bonfire under a blanket of unpolluted constellations is an experience that stays with you forever. But not all desert camps in Jaisalmer are created equal.
+                For a quiet luxury desert camp in <Link to="/destination/jaisalmer">Jaisalmer</Link>, skip crowded Sam Sand Dunes and book private desert areas in Bherwa or Khuri: <Link to="/experience/2">The Serai by SUJAN ($1,100-$1,950+/night)</Link>, Suryagarh Desert Pavilions ($500-$990/night), or Dune Explorer Mobile Glamping ($360-$650/night). <Link to="/plan-journey">Reserve your private Thar Desert camp</Link>.
               </p>
 
-              <h2>The Golden Rule: Private Dunes vs Commercial Sam Dunes</h2>
+              <h2>Which Jaisalmer luxury desert camp is best for you?</h2>
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Desert Camp</th>
+                      <th scope="col">Location</th>
+                      <th scope="col">Indicative Rate</th>
+                      <th scope="col">Key Standout</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {desertCampsList.map((camp) => (
+                      <tr key={camp.name}>
+                        <td><strong>{camp.name}</strong></td>
+                        <td>{camp.location}</td>
+                        <td>{camp.price}</td>
+                        <td>{camp.highlights[0]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <h2>Why avoid commercial Sam Sand Dunes camps?</h2>
               <p>
                 The most important decision when planning your desert stay is <strong>location</strong>. Many generic tour operators book visitors into the crowded Sam Sand Dunes strip, which is overwhelmed by noisy quad bikes, loudspeakers, and endless rows of identical commercial tents.
               </p>
@@ -154,7 +178,7 @@ const DesertCamps = () => {
 
               <h2>What to Expect Inside a Premier Luxury Tent</h2>
               <p>
-                Modern desert glamping does not sacrifice comfort. In our handpicked camps, your canvas suite features:
+                Modern <Link to="/experience/4">Thar Desert adventures</Link> and <Link to="/styles/desert">desert glamping journeys</Link> pair private dunes with <Link to="/styles/village">rural desert village visits</Link> and full suite comfort:
               </p>
               <ul style={{ paddingLeft: '1.2rem', marginBottom: '1.5rem', color: 'var(--color-text-deep)' }}>
                 <li style={{ marginBottom: '0.5rem' }}><strong>King-Size Teak Beds:</strong> High thread-count Egyptian cotton linens, feather duvets, and electric warming blankets.</li>

@@ -11,7 +11,7 @@ const grandPalaces = [
     name: 'Taj Lake Palace',
     city: 'Udaipur',
     tag: 'The Floating White Marble Marvel',
-    price: '$850 – $1,800+ / night',
+    price: '$850 - $1,800+ / night',
     description: 'Built in 1746 by Maharana Jagat Singh II as a pleasure palace, this white marble jewel floats majestically on Lake Pichola. Accessible only by private royal boat, every room features lake views and antique fresco details.',
     splurgeTip: 'Book a Palace Room Lake View or Grand Royal Suite. Sunset drinks on the rooftop overlooking City Palace are unmissable.',
     highlights: ['Arrive by private ceremonial boat', 'Jiva Spa boat treatments on Lake Pichola', 'Rooftop dining at Bhairo with lake breezes', 'Only accessible to resident hotel guests'],
@@ -20,7 +20,7 @@ const grandPalaces = [
     name: 'Rambagh Palace',
     city: 'Jaipur',
     tag: 'The Jewel of Jaipur & Former Royal Residence',
-    price: '$780 – $1,750+ / night',
+    price: '$780 - $1,750+ / night',
     description: 'The former official residence of Maharaja Sawai Man Singh II and Maharani Gayatri Devi. Sprawling across 47 acres of Mughal gardens with peacocks roaming freely, Rambagh is widely regarded as one of the world\'s finest heritage hotels.',
     splurgeTip: 'Dine in Suvarna Mahal under enormous crystal chandeliers and gold-leaf ceilings, served on gold-plated tableware.',
     highlights: ['Vintage car arrival drive', 'Polo bar with royal memorabilia', 'Peacock gardens & indoor marble pool', 'Butler service steeped in Rajput courtly hospitality'],
@@ -29,16 +29,16 @@ const grandPalaces = [
     name: 'Umaid Bhawan Palace',
     city: 'Jodhpur',
     tag: 'Art Deco Grandeur & Living Royal Home',
-    price: '$900 – $1,950+ / night',
-    description: 'One of the world\'s largest private residences, part of which is still occupied by the current Maharaja of Jodhpur. Built from golden Chittar sandstone with a dramatic 105-foot cupola and opulent Art Deco and Indo-Saracenic interiors.',
+    price: '$900 - $1,950+ / night',
+    description: 'One of the world\'s largest private residences, part of which is still occupied by the current Maharaja of Jodhpur. Built from golden Chittar sandstone with a dramatic 105-foot cupola and Art Deco interiors.',
     splurgeTip: 'Opt for a Palace Room with views of the peacock gardens or a Historical Suite. Explore the private royal museum on the palace grounds.',
-    highlights: ['World-class Art Deco subterranean subterranean Zodiac pool', 'Private vintage car collection on display', 'Spectacular sunset terrace overlooking Mehrangarh Fort', 'Direct connection with living royal family legacy'],
+    highlights: ['Art Deco subterranean Zodiac pool', 'Private vintage car collection on display', 'Sunset terrace overlooking Mehrangarh Fort', 'Direct connection with living royal family legacy'],
   },
   {
     name: 'Suryagarh',
     city: 'Jaisalmer',
     tag: 'Fortress Luxury in the Thar Desert',
-    price: '$360 – $850 / night',
+    price: '$360 - $850 / night',
     description: 'A contemporary fortress crafted from golden sandstone that evokes the grandeur of medieval desert kingdoms. Suryagarh sits on the gateway to the Thar Desert, offering royal courtyard banquets, desert breakfasts, and falconry experiences.',
     splurgeTip: 'Book the Thar Haveli or Signature Suite. Take part in their bespoke \'Breakfast with Peacocks\' at sunrise.',
     highlights: ['Starlit courtyard musical soirees', 'Private Halwai culinary breakfast spread', 'Bespoke desert exploration excursions', 'Opulent indoor heated pool (Rait)'],
@@ -49,19 +49,19 @@ const boutiqueForts = [
   {
     name: 'Samode Palace',
     city: 'Near Jaipur',
-    price: '$340 – $580 / night',
+    price: '$340 - $580 / night',
     desc: 'A 475-year-old palace nestled in the rugged Aravalli hills with breath-taking mirror-work hall (Sheesh Mahal) and tiered courtyards.',
   },
   {
     name: 'Rawla Narlai',
     city: 'Aravalli Hills (Near Ranakpur)',
-    price: '$230 – $440 / night',
+    price: '$230 - $440 / night',
     desc: 'A restored 17th-century royal hunting lodge famous for its dramatic 1,000-lamp stepwell dinner in the countryside.',
   },
   {
     name: 'Rohet Garh',
     city: 'Near Jodhpur',
-    price: '$220 – $400 / night',
+    price: '$220 - $400 / night',
     desc: 'The ancestral home of the Rathore nobility, set around tranquil peacocks, equestrian safaris, and pioneering culinary workshops.',
   },
 ];
@@ -73,7 +73,7 @@ const palaceFaqs = [
   },
   {
     q: 'How far in advance should I book Rajasthan palace hotels?',
-    a: 'For travel during the peak season (October to March) — particularly November, December, and January — palace hotel inventory is limited and high-tier suites sell out 4 to 6 months in advance. Booking early guarantees preferred room categories and best contractual rates.',
+    a: 'For travel during peak season (October to March), particularly November, December, and January, palace hotel inventory is limited and top suites sell out 4 to 6 months ahead. Booking early secures preferred room categories and contracted rates.',
   },
   {
     q: 'Is it worth mixing 5-star palace hotels with boutique heritage forts?',
@@ -127,7 +127,7 @@ const PalaceHotels = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Palace Hotels Guide</span>
           </div>
@@ -144,10 +144,10 @@ const PalaceHotels = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Rajasthan has what no other destination in the world can replicate: genuine living palaces converted into renowned luxury hotels. Sleeping in suites where Maharajas once held court, walked by courtiers and honored guests, is the very essence of luxury travel in India.
+                Rajasthan landmark palaces open to overnight guests include <Link to="/destination/udaipur">Taj Lake Palace in Udaipur</Link> ($850-$1,800+/night), <Link to="/destination/jaipur">Rambagh Palace in Jaipur</Link> ($780-$1,750+/night), <Link to="/destination/jodhpur">Umaid Bhawan Palace in Jodhpur</Link> ($900-$1,950+/night), and <Link to="/destination/jaisalmer">Suryagarh in Jaisalmer</Link> ($360-$850/night). <Link to="/plan-journey">Check palace suite availability for your dates</Link>.
               </p>
 
-              <h2>The 'Big Four' Grand Palaces Worth the Splurge</h2>
+              <h2>Which palace hotels in Rajasthan are worth the splurge?</h2>
               <p>
                 If you are creating a once-in-a-lifetime journey, these four legendary palace properties deliver unmatched grandeur, architectural wonder, and white-glove hospitality:
               </p>
@@ -184,7 +184,7 @@ const PalaceHotels = () => {
 
               <h2>Intimate Boutique Forts & Havelis</h2>
               <p>
-                In addition to the grand city palaces, rural Rajasthan is dotted with private forts owned by royal thakurs (nobles). These properties offer a deeply personal, peaceful countryside contrast:
+                In addition to grand city palaces in our <Link to="/styles/luxury">ultra-luxury collection</Link>, rural Rajasthan is dotted with <Link to="/styles/heritage">historic noble forts</Link> owned by local thakurs. These properties pair naturally with our <Link to="/experience/6">Heritage &amp; Palaces</Link> routes:
               </p>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '1.2rem', margin: '1.5rem 0' }}>
@@ -201,7 +201,7 @@ const PalaceHotels = () => {
                 ))}
               </div>
 
-              <h2>Sample 8-Night All-Palace Route Blueprint</h2>
+              <h2>How should you combine palace stays on an 8-night route?</h2>
               <div className="guide-table-wrap">
                 <table className="guide-table">
                   <thead>
@@ -283,7 +283,7 @@ const PalaceHotels = () => {
               <div className="sidebar-card cta-card">
                 <h3>Design Your Palace Circuit</h3>
                 <p>
-                  Let us secure your preferred suite categories at India’s finest palaces with preferential partner amenities and VIP welcome privileges.
+                  Let us secure your preferred suite categories at India's finest palaces with preferential partner amenities and VIP welcome privileges.
                 </p>
                 <Link to="/plan-journey" className="btn btn-primary sidebar-cta-btn">
                   Enquire Palace Itinerary

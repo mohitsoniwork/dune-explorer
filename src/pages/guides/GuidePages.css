@@ -198,6 +198,18 @@
   line-height: 1.75;
 }
 
+.guide-article p a:not(.btn) {
+  color: #7B3F1A;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.guide-article p a:not(.btn):hover {
+  color: var(--color-oxblood);
+}
+
 .guide-lead {
   font-size: 1.12rem !important;
   color: #2A251D !important;

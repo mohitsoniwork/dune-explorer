@@ -10,7 +10,7 @@ const pricingTiers = [
   {
     name: 'Boutique Heritage Luxury',
     badge: 'Popular',
-    priceUsd: '$360 – $540',
+    priceUsd: '$360 - $540',
     perDay: 'per person / day',
     description: 'Perfect for couples and culturally curious travelers who want authentic royal havelis, private chauffeur, and handpicked local guides.',
     features: [
@@ -26,7 +26,7 @@ const pricingTiers = [
     name: 'Grand Royal Palace Tier',
     badge: 'Most Loved',
     featured: true,
-    priceUsd: '$700 – $1,100',
+    priceUsd: '$700 - $1,100',
     perDay: 'per person / day',
     description: 'Experience genuine royalty at iconic properties like Taj Lake Palace, Rambagh Palace, or Oberoi Udaivilas with VIP service.',
     features: [
@@ -58,32 +58,32 @@ const pricingTiers = [
 const costBreakdownItems = [
   {
     component: '5-Star Heritage & Palace Hotels',
-    share: '50% – 60%',
-    range: '$250 – $1,050+ per room / night',
-    details: 'Rajasthan is home to some of the world’s most celebrated hotels. Restored boutique forts cost $220–$380/night; legendary royal palaces like Taj Lake Palace or Rambagh Palace average $750–$1,800/night in peak season.',
+    share: '50% - 60%',
+    range: '$250 - $1,050+ per room / night',
+    details: 'Restored boutique forts cost $220-$380/night; flagship royal palaces like Taj Lake Palace or Rambagh Palace average $750-$1,800/night in peak season.',
   },
   {
     component: 'Private Chauffeur & Luxury Transport',
-    share: '15% – 20%',
-    range: '$80 – $150 per vehicle / day',
+    share: '15% - 20%',
+    range: '$80 - $150 per vehicle / day',
     details: 'Covers a dedicated professional driver, air-conditioned vehicle (Toyota Crysta or luxury SUV), inter-state taxes, toll charges, fuel, and driver boarding across your full circuit.',
   },
   {
     component: 'Private Guides & Historians',
-    share: '8% – 12%',
-    range: '$50 – $100 per full day guide',
+    share: '8% - 12%',
+    range: '$50 - $100 per full day guide',
     details: 'Vetted, government-approved guides in Jaipur, Jodhpur, Udaipur, and Jaisalmer who offer deep historical depth without tourist traps or pressured shopping stops.',
   },
   {
     component: 'Activities & Unique Experiences',
-    share: '10% – 15%',
-    range: '$60 – $450 per experience',
+    share: '10% - 15%',
+    range: '$60 - $450 per experience',
     details: 'Includes luxury Thar Desert glamping, Ranthambore private tiger safaris, Jaipur sunrise balloon rides, Lake Pichola private solar-boat charters, and royal cooking masterclasses.',
   },
   {
     component: 'Monument Entries & Camera Fees',
-    share: '3% – 5%',
-    range: '$100 – $190 total per person',
+    share: '3% - 5%',
+    range: '$100 - $190 total per person',
     details: 'International visitor tickets to Amber Fort, Mehrangarh Fort, City Palaces, Jantar Mantar, and cenotaphs.',
   },
 ];
@@ -91,23 +91,23 @@ const costBreakdownItems = [
 const faqItems = [
   {
     q: 'Why do luxury Rajasthan tour prices vary between October and April?',
-    a: 'October to March is peak luxury season in Rajasthan with idyllic daytime temperatures of 20°C–28°C. Palace hotels and luxury safari lodges frequently charge high-season rates, particularly around Christmas, New Year, and festival weeks. Visiting in October, late February, or March offers pleasant weather with 20–30% hotel savings.',
+    a: 'October to March is peak luxury season in Rajasthan with daytime temperatures of 20C-28C. Palace hotels and luxury safari lodges frequently charge high-season rates around Christmas, New Year, and festival weeks. Visiting in October, late February, or March offers comfortable weather with 20-30% hotel savings.',
   },
   {
     q: 'What is included in a Dune Explorer luxury tour quote?',
-    a: 'Our quotes are comprehensive and transparent. They include all handpicked luxury accommodations, daily breakfast, private chauffeur-driven vehicle with fuel and permits, licensed local city guides, private boat cruises, camel safaris, and concierge assistance. International flights and personal visa expenses are excluded.',
+    a: 'Our quotes cover all handpicked luxury accommodations, daily breakfast, private chauffeur-driven vehicle with fuel and permits, licensed local city guides, private boat cruises, camel safaris, and concierge assistance. International flights and personal visa expenses are excluded.',
   },
   {
     q: 'Can a luxury Rajasthan tour be customized to a specific budget?',
-    a: 'Yes. Every itinerary at Dune Explorer is custom-built. We frequently combine iconic palace stays for 2–3 nights with high-end boutique heritage properties on other nights to deliver maximum luxury while respecting your target budget.',
+    a: 'Yes. Every itinerary at Dune Explorer is custom-built. We combine 2-3 nights at flagship palace stays with restored boutique heritage properties on other nights to match your target budget.',
   },
   {
     q: 'Is tipping and driver boarding included in the cost?',
-    a: 'Driver accommodation and daily meal allowances are 100% handled by Dune Explorer so you never have to worry about driver logistics. Tipping for drivers and guides is voluntary and typically ranges from $15–$25 per day based on your satisfaction.',
+    a: 'Driver accommodation and daily meal allowances are 100% handled by Dune Explorer so you never manage driver logistics. Voluntary tipping for drivers and guides typically ranges from $15-$25 per day.',
   },
   {
     q: 'Are private guides worth the extra cost over audio tours?',
-    a: 'Without question. Rajasthan\'s palaces have 500+ years of living history, secret courtyard architecture, and royal anecdotes that audio guides miss. A private guide also coordinates seamless VIP entry, bypasses queues, and customizes explanations to your pace.',
+    a: 'Yes. Private government-licensed guides share centuries of courtyard history, coordinate fast-track fort entry, bypass ticket lines, and pace every visit around your interests.',
   },
 ];
 
@@ -153,7 +153,7 @@ const LuxuryTourCost = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Rajasthan Tour Cost</span>
           </div>
@@ -171,12 +171,19 @@ const LuxuryTourCost = () => {
             {/* Article Column */}
             <article className="guide-article">
               <p className="guide-lead">
-                Planning a luxury holiday to Rajasthan is one of the most rewarding travel investments you will ever make. However, because Rajasthan offers everything from charming boutique havelis to suites once occupied by Maharajas, pricing can feel opaque.
+                A private luxury Rajasthan tour costs <strong>$360 to $540 per person per day</strong> for restored heritage havelis, <strong>$700 to $1,100 per day</strong> for flagship palace stays (<Link to="/destination/udaipur">Udaipur</Link> and <Link to="/destination/jaipur">Jaipur</Link>), and <strong>$1,400+ per day</strong> for ultra-bespoke safaris and royal suites. <Link to="/plan-journey">Request an itemized quote in 24 hours</Link>.
               </p>
 
-              <h2>Realistic Price Ranges at a Glance</h2>
+              <h2>How much does a luxury Rajasthan tour cost per day?</h2>
               <p>
-                On average, an authentic, high-end private journey through Rajasthan costs between <strong>$360 and $1,100 per person per day</strong> based on double occupancy.
+                Explore our three transparent pricing tiers below, whether you choose{' '}
+                <Link to="/experience/7">bespoke luxury escapes</Link>,{' '}
+                <Link to="/experience/6">royal heritage fort circuits</Link>,{' '}
+                <Link to="/experience/1">Royal Jaipur cultural stays</Link>, or{' '}
+                <Link to="/experience/3">Udaipur wellness retreats</Link>. Compare{' '}
+                <Link to="/rajasthan-palace-hotel-itinerary">Rajasthan palace hotel nightly rates</Link> and{' '}
+                <Link to="/luxury-ranthambore-tiger-safari">Ranthambore safari lodge pricing</Link> across our{' '}
+                <Link to="/destinations">six destinations</Link>.
               </p>
 
               {/* Pricing Cards */}
@@ -211,7 +218,7 @@ const LuxuryTourCost = () => {
                 ))}
               </div>
 
-              <h2>Where Does Your Budget Go? Component Breakdown</h2>
+              <h2>Where does your luxury Rajasthan tour budget go?</h2>
               <p>
                 To understand where your money goes when booking a luxury tour across Jaipur, Jodhpur, Udaipur, and Jaisalmer, here is how a typical trip expenditure is distributed:
               </p>
@@ -241,14 +248,14 @@ const LuxuryTourCost = () => {
 
               <h2>Sample 10-Day Luxury Itinerary Cost Scenario</h2>
               <p>
-                For a classic 10-day Golden Triangle & Royal Rajasthan tour (Delhi – Agra – Jaipur – Jodhpur – Udaipur) for 2 adults during peak season:
+                For a classic 10-day Golden Triangle and Royal Rajasthan tour (Delhi, Agra, Jaipur, Jodhpur, and Udaipur) for 2 adults during peak season:
               </p>
 
               <div className="guide-callout">
                 <h4>Estimated Cost for 2 Persons (Double Occupancy)</h4>
                 <p>
-                  <strong>Grand Royal Palace Tier:</strong> Approx. <strong>$14,000 – $19,000 total ($7,000 – $9,500 per person)</strong>.
-                  Includes 9 nights in 5-star palace hotels (e.g. Taj Lake Palace & Rambagh Palace), private Innova Crysta with chauffeur throughout, all private city guides, Lake Pichola sunset cruise, and monument admissions.
+                  <strong>Grand Royal Palace Tier:</strong> Approx. <strong>$14,000 - $19,000 total ($7,000 - $9,500 per person)</strong>.
+                  Includes 9 nights in 5-star palace hotels (such as Taj Lake Palace and Rambagh Palace), private Innova Crysta with chauffeur throughout, all private city guides, Lake Pichola sunset cruise, and monument admissions.
                 </p>
               </div>
 

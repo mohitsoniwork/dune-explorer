@@ -80,7 +80,7 @@ const TermsAndConditions = () => {
             Refunds, where applicable, will normally be processed within 20 business days after approval.
           </p>
           <p>
-            Please note that flights, train tickets, hotels, permits, safaris, and other third-party services may have separate cancellation policies. In such cases, the respective supplier’s cancellation charges will apply and may be non-refundable.
+            Please note that flights, train tickets, hotels, permits, safaris, and other third-party services may have separate cancellation policies. In such cases, the respective supplier's cancellation charges will apply and may be non-refundable.
           </p>
 
           <h2>5. Changes to Bookings</h2>

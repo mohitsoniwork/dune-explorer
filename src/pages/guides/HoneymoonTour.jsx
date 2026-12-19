@@ -20,7 +20,7 @@ const romanticExperiences = [
   {
     title: 'Couples Ayurvedic Spa on Taj Lake Palace Boat',
     location: 'Udaipur',
-    desc: 'The Jiva Spa Boat experience on Lake Pichola — soak in a private deck jacuzzi, unwind with traditional aromatherapy, and cruise the gentle ripples of the royal lake.',
+    desc: 'The Jiva Spa Boat on Lake Pichola: soak in a private deck jacuzzi, unwind with aromatherapy, and cruise the quiet ripples of the royal lake.',
   },
   {
     title: 'Sunrise Hot Air Balloon Flight over Amer Fort',
@@ -31,41 +31,41 @@ const romanticExperiences = [
 
 const honeymoonItinerary = [
   {
-    days: 'Day 1 – 3',
-    city: 'Udaipur — The City of Romance',
+    days: 'Day 1 - 3',
+    city: 'Udaipur - The City of Romance',
     stay: 'Taj Lake Palace / The Oberoi Udaivilas',
     vibe: 'Private lake cruises, rooftop candlelight dinners at Sheesh Mahal, wandering artisan miniature art galleries, and indulgent couple spa therapies.',
   },
   {
-    days: 'Day 4 – 5',
+    days: 'Day 4 - 5',
     city: 'Aravalli Countryside / Jawai',
-    stay: 'Rawla Narlai / SUJÁN Jawai',
-    vibe: 'A serene transition into countryside heritage. Magical 1,000-lamp stepwell dinner under stars, romantic leopard safaris, and tranquil hillside walks.',
+    stay: 'Rawla Narlai / SUJAN Jawai',
+    vibe: 'Countryside heritage featuring a 1,000-lamp stepwell dinner under stars, romantic leopard safaris, and quiet hillside walks.',
   },
   {
-    days: 'Day 6 – 8',
-    city: 'Jaipur — The Royal Pink City',
+    days: 'Day 6 - 8',
+    city: 'Jaipur - The Royal Pink City',
     stay: 'Rambagh Palace / The Oberoi Rajvilas',
-    vibe: 'Sunrise hot air ballooning, private jewelry & silk shopping with insider stylists, and an unforgettable grand royal dinner in the mirror-work halls of 1135 AD.',
+    vibe: 'Sunrise hot air ballooning, private jewelry & silk shopping with insider stylists, and royal dinner in the mirror-work halls of 1135 AD.',
   },
 ];
 
 const honeymoonFaqs = [
   {
     q: 'Why choose Rajasthan over traditional beach destinations like the Maldives or Bali?',
-    a: 'While beach resorts offer relaxation, a luxury Rajasthan honeymoon combines extraordinary romance with rich culture, historic majesty, and world-class palace hospitality. You sleep in actual suites once inhabited by Maharajas, dine by candlelight in ancient fortress courtyards, and create lifelong memories far beyond a standard beach resort.',
+    a: 'Beach resorts focus on coast alone, while a Rajasthan luxury honeymoon pairs historic 18th-century royal palaces in Udaipur and Jaipur with private boat charters, candlelit stepwell banquets, and heated Thar Desert dune camps.',
   },
   {
     q: 'What special honeymoon privileges does Dune Explorer arrange?',
-    a: 'As luxury specialists with direct royal palace relationships, we arrange special honeymoon welcomes: romantic floral suite decorations, bespoke arrival cakes, complimentary champagne toasts, priority suite upgrades (subject to availability), and exclusive private dining tables with prime views.',
+    a: 'Through direct royal palace partnerships, we arrange floral suite decorations, arrival cakes, complimentary champagne toasts, priority suite upgrades when available, and private candlelit dining tables.',
   },
   {
     q: 'How long should a luxury Rajasthan honeymoon be?',
-    a: 'A 7 to 10-day itinerary is ideal. It allows for an unhurried, romantic pace with 2 to 3 nights in each destination, ensuring leisurely mornings and romantic afternoons by private pools without long consecutive driving days.',
+    a: 'A 7 to 10-day itinerary allows an unhurried pace with 2 to 3 nights per destination, leaving generous mornings and afternoons by private pools without long consecutive driving days.',
   },
   {
     q: 'What is the most romantic time of year for a Rajasthan honeymoon?',
-    a: 'October to March offers ideal romantic weather with pleasant temperatures (15°C–26°C), clear starry nights, and crisp morning sunshine. February in particular is popular for pleasant warmth and Valentine honeymoon journeys.',
+    a: 'October to March offers comfortable daytime warmth (15C-26C), clear starry skies, and crisp mornings. February stands out for Valentine season warmth across Udaipur and Jaisalmer.',
   },
 ];
 
@@ -111,7 +111,7 @@ const HoneymoonTour = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Rajasthan Honeymoon Tour</span>
           </div>
@@ -128,8 +128,32 @@ const HoneymoonTour = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Few places on Earth inspire romance quite like Rajasthan. Picture floating across shimmering Lake Pichola to a 280-year-old marble palace, sipping champagne as desert sand dunes glow beneath the sunset, and waking up to peacocks calling across private Mughal gardens.
+                An unhurried Rajasthan luxury honeymoon runs 7 to 10 days across <Link to="/destination/udaipur">Udaipur</Link> (Taj Lake Palace boat charters), Jawai or Ranakpur (1,000-lamp stepwell dining at Rawla Narlai), and <Link to="/destination/jaipur">Jaipur</Link> (Rambagh Palace &amp; sunrise ballooning), best enjoyed October through March. <Link to="/plan-journey">Plan your private honeymoon itinerary</Link>.
               </p>
+
+              <h2>How do we plan the ideal 8-day Rajasthan honeymoon?</h2>
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Days</th>
+                      <th scope="col">Destination</th>
+                      <th scope="col">Flagship Stay</th>
+                      <th scope="col">Couple Highlight</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {honeymoonItinerary.map((leg) => (
+                      <tr key={leg.days}>
+                        <td><strong>{leg.days}</strong></td>
+                        <td>{leg.city}</td>
+                        <td>{leg.stay}</td>
+                        <td>{leg.vibe}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <h2>Signature Romantic Experiences for Couples</h2>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.2rem', margin: '2rem 0' }}>
@@ -178,7 +202,7 @@ const HoneymoonTour = () => {
               <div className="guide-callout" style={{ borderLeftColor: 'var(--color-sand)' }}>
                 <h4>Discreet, Tailored & Completely Private</h4>
                 <p>
-                  Your journey includes a dedicated private chauffeur who understands discretion, pre-booked private excursions where you never join group tour crowds, and 24/7 concierge support handling every detail from candlelit dining reservations to luggage transfers.
+                  Your journey includes a discreet private chauffeur, pre-booked excursions including <Link to="/experience/3">Udaipur lake wellness retreats</Link> and <Link to="/experience/2">Jaisalmer desert stays</Link>, and 24/7 concierge support handling candlelit dining reservations and luggage transfers.
                 </p>
               </div>
 

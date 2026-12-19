@@ -11,7 +11,7 @@ export const experiencesData = [
     images: imageManifest['experiences/royal-jaipur'] || imageManifest['jaipur'],
     heroImage: (imageManifest['experiences/royal-jaipur'] || [])[0] || '/images/experiences/royal-jaipur/jaipur-architecture.jpg',
     paragraphs: [
-      'Discover the timeless charm of Jaipur, the Pink City, where majestic forts, grand palaces, vibrant bazaars, and living traditions come together in perfect harmony. Wander through the magnificent Amber Fort, admire the iconic Hawa Mahal, explore the regal City Palace, marvel at the astronomical wonders of Jantar Mantar, and pause by the tranquil waters of Jal Mahal.',
+      'Discover the Pink City of Jaipur, where forts, palaces, bazaars, and living craft traditions sit side by side. Walk through Amber Fort, admire Hawa Mahal, tour the City Palace courtyards, inspect the astronomical instruments at Jantar Mantar, and pause beside Jal Mahal.',
       'Beyond its landmarks, Jaipur invites you to experience its soul through bustling markets, traditional crafts, authentic Rajasthani cuisine, heritage walks, and unforgettable cultural encounters.'
     ],
     mustExperience: [
@@ -67,7 +67,7 @@ export const experiencesData = [
     images: imageManifest['experiences/udaipur-luxury'] || imageManifest['udaipur'],
     heroImage: (imageManifest['experiences/udaipur-luxury'] || [])[0] || '/images/experiences/udaipur-luxury/udaipur-lake-pichola.jpg',
     paragraphs: [
-      'Escape into the serenity of Udaipur, where majestic palaces, tranquil lakes, and world-class hospitality come together to create the perfect luxury retreat. Often known as the City of Lakes, Udaipur offers an elegant blend of royal heritage, refined comfort, and peaceful surroundings, making it an ideal destination for those seeking relaxation and indulgence.',
+      'Escape to Udaipur, where lakeside palaces and quiet Aravalli hills come together in a peaceful heritage retreat. Known as the City of Lakes, Udaipur pairs royal architecture with lakeside dining and unhurried days.',
       'Stay in magnificent palace hotels overlooking the shimmering waters of Lake Pichola, wake up to breathtaking views, and enjoy personalized hospitality inspired by Rajasthan\'s royal traditions. Unwind with rejuvenating spa therapies, private lakeside dining, sunset boat cruises, and leisurely walks through grand courtyards and beautifully landscaped gardens.',
       'Whether you\'re celebrating a honeymoon, a special occasion, or simply looking to escape the ordinary, Udaipur promises an experience where every moment is crafted with elegance and care.'
     ],
@@ -92,7 +92,7 @@ export const experiencesData = [
     title: 'Desert Adventures',
     subtitle: 'Experience the magic of the Thar Desert beneath endless golden skies.',
     type: 'Thar Desert Safari',
-    duration: '3–5 Days',
+    duration: '3-5 Days',
     images: imageManifest['experiences/desert-adventures'] || [
       '/images/experiences/desert-adventures/desert-dunes-sunset.jpg',
       '/images/experiences/desert-adventures/desert-camp-luxury.jpg',
@@ -101,7 +101,7 @@ export const experiencesData = [
     heroImage: (imageManifest['experiences/desert-adventures'] || [])[0] || '/images/experiences/desert-adventures/desert-dunes-sunset.jpg',
     paragraphs: [
       'Embark on an unforgettable journey into the heart of Rajasthan\'s majestic Thar Desert, where rolling sand dunes, breathtaking sunsets, and timeless traditions create an experience unlike any other. From exhilarating camel safaris across the golden dunes to thrilling 4×4 desert excursions, every adventure is designed to immerse you in the region\'s natural beauty and rich cultural heritage.',
-      'As the sun sets, unwind at a luxury desert camp with warm hospitality, traditional Rajasthani cuisine, captivating folk music, and vibrant cultural performances under a blanket of stars. Wake up to the peaceful silence of the desert and witness a spectacular sunrise that transforms the landscape into a sea of gold.',
+      'As the sun sets, unwind at a luxury desert camp with warm hospitality, traditional Rajasthani cuisine, and acoustic folk music under clear desert skies. Wake up to desert silence and watch sunrise illuminate the dunes.',
       'At Dune Explorer, our desert experiences combine adventure, luxury, and authentic local culture, creating moments that stay with you long after your journey ends.'
     ],
     mustExperience: [
@@ -121,7 +121,7 @@ export const experiencesData = [
     title: 'Wildlife & Safari',
     subtitle: 'Embark on unforgettable safaris through India\'s most spectacular wilderness.',
     type: 'Wildlife Expedition',
-    duration: '3–4 Days',
+    duration: '3-4 Days',
     images: imageManifest['experiences/wildlife-safari'] || [
       '/images/experiences/wildlife-safari/ranthambore-bengal-tiger.jpg',
       '/images/experiences/wildlife-safari/tiger-water-safari.jpg',
@@ -131,7 +131,7 @@ export const experiencesData = [
     heroImage: (imageManifest['experiences/wildlife-safari'] || [])[0] || '/images/experiences/wildlife-safari/ranthambore-bengal-tiger.jpg',
     paragraphs: [
       'Discover the wild side of India with carefully curated wildlife experiences that bring you closer to nature in its purest form. From tracking the majestic Royal Bengal Tiger in Ranthambore National Park to witnessing the elusive leopards of Jawai roaming freely among dramatic granite hills, every safari offers a unique blend of adventure, luxury, and conservation.',
-      'Travel with experienced naturalists and expert guides who reveal the fascinating stories of India\'s diverse ecosystems and incredible wildlife. Beyond the iconic big cats, encounter sloth bears, crocodiles, deer, antelope, vibrant birdlife, and countless other native species in their natural habitats.',
+      'Travel with experienced naturalists and expert guides who explain India\'s ecosystems and wildlife behaviour. Beyond the big cats, look out for sloth bears, crocodiles, deer, antelope, and diverse birdlife in their natural habitats.',
       'Complement your safari with luxury jungle lodges, breathtaking sunrise and sunset game drives, nature walks, birdwatching, and authentic encounters with local communities living in harmony with wildlife.'
     ],
     mustExperience: [
@@ -151,7 +151,7 @@ export const experiencesData = [
     title: 'Heritage & Palaces',
     subtitle: 'Explore majestic forts, royal palaces, and timeless legacies.',
     type: 'Royal Heritage',
-    duration: '5–7 Days',
+    duration: '5-7 Days',
     images: imageManifest['experiences/heritage-palaces'] || [
       '/images/experiences/heritage-palaces/mehrangarh-fort.jpg',
       '/images/experiences/heritage-palaces/jaipur-palace-grandeur.jpg',
@@ -161,7 +161,7 @@ export const experiencesData = [
     paragraphs: [
       'Step into a world where every fort, palace, and ancient street tells a story of courage, royalty, and remarkable craftsmanship. Our heritage tours are thoughtfully curated to showcase India\'s rich architectural wonders and centuries-old traditions, offering an immersive journey through its glorious past.',
       'Walk through the magnificent Amber Fort, admire the grandeur of Mehrangarh Fort, experience the regal elegance of Udaipur\'s City Palace, marvel at the iconic Taj Mahal, and uncover the hidden treasures of ancient havelis, temples, and historic towns.',
-      'At Dune Explorer, we go beyond sightseeing by creating meaningful heritage experiences that blend history, culture, and luxury—allowing you to experience India\'s royal legacy in an authentic, unforgettable, and truly immersive way.'
+      'At Dune Explorer, heritage tours go beyond monument stops by combining regional history, architecture, and courtly hospitality into an unhurried private route.'
     ],
     mustExperience: [
       'Private Amber & Mehrangarh Fort Access',
@@ -180,7 +180,7 @@ export const experiencesData = [
     title: 'Luxury Escapes',
     subtitle: 'Curated premium stays and exclusive personalized experiences.',
     type: 'Bespoke Luxury',
-    duration: '4–6 Days',
+    duration: '4-6 Days',
     images: imageManifest['experiences/luxury-escapes'] || [
       '/images/experiences/luxury-escapes/luxury-udaipur-lake-palace.jpg',
       '/images/experiences/luxury-escapes/luxury-udaipur-palace-view.jpg',
@@ -189,8 +189,8 @@ export const experiencesData = [
     ],
     heroImage: (imageManifest['experiences/luxury-escapes'] || [])[0] || '/images/experiences/luxury-escapes/luxury-udaipur-lake-palace.jpg',
     paragraphs: [
-      'At Dune Explorer, luxury is more than just where you stay—it\'s how you experience every moment of your journey. From handpicked heritage palaces and world-class luxury resorts to premium chauffeur-driven vehicles, every detail is thoughtfully arranged to ensure exceptional comfort and elegance.',
-      'Whether it\'s a private sunset dinner overlooking a historic fort, a serene boat ride on Lake Pichola, a thrilling wildlife safari, or exclusive cultural experiences, we curate every aspect of your trip with precision and care. Our dedicated team ensures seamless planning, personalized service, and unforgettable moments, allowing you to relax and immerse yourself in the beauty of India.',
+      'At Dune Explorer, luxury means more than just where you stay; it\'s how every day of your journey runs. From handpicked heritage palaces and luxury resorts to private chauffeur-driven vehicles, every detail is arranged for comfort.',
+      'Whether it\'s a private sunset dinner overlooking a historic fort, a quiet boat ride on Lake Pichola, a wildlife safari, or private cultural visits, our Jaipur team plans every stage directly for an unhurried pace across India.',
       'With Dune Explorer, every journey is crafted to deliver luxury, authenticity, and memories that last a lifetime.'
     ],
     mustExperience: [

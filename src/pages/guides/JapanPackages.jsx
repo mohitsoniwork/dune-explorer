@@ -10,9 +10,9 @@ const packageTiers = [
   {
     name: 'Classic Golden Triangle & Lake Palaces (9 Days)',
     duration: '9 Days / 8 Nights',
-    priceUsd: '$3,600 – $5,200',
+    priceUsd: '$3,600 - $5,200',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra (Taj Mahal) – Jaipur – Udaipur',
+    route: 'Delhi - Agra (Taj Mahal) - Jaipur - Udaipur',
     features: [
       'Stays at renowned 5★ palace hotels (The Oberoi Amarvilas, Rambagh Palace, Taj Lake Palace)',
       'Dedicated private luxury SUV with professional, courteous English-speaking chauffeur',
@@ -27,9 +27,9 @@ const packageTiers = [
     duration: '11 Days / 10 Nights',
     badge: 'Recommended for Japanese Guests',
     featured: true,
-    priceUsd: '$6,200 – $9,200',
+    priceUsd: '$6,200 - $9,200',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Jaipur – Jodhpur (Blue City) – Jaisalmer Desert – Udaipur',
+    route: 'Delhi - Jaipur - Jodhpur (Blue City) - Jaisalmer Desert - Udaipur',
     features: [
       'Palatial luxury stays: Taj Lake Palace, Rambagh Palace, and Umaid Bhawan Palace',
       '2 Nights luxury secluded desert camp stay in Jaisalmer with private dune dinner under the stars',
@@ -42,9 +42,9 @@ const packageTiers = [
   {
     name: 'Imperial Heritage, Palaces & Tiger Safari (13 Days)',
     duration: '13 Days / 12 Nights',
-    priceUsd: '$8,200 – $12,600',
+    priceUsd: '$8,200 - $12,600',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra – Ranthambore Tiger Reserve – Jaipur – Jodhpur – Jawai – Udaipur',
+    route: 'Delhi - Agra - Ranthambore Tiger Reserve - Jaipur - Jodhpur - Jawai - Udaipur',
     features: [
       'Premier suites at iconic heritage palaces and luxury tented wilderness lodges (Aman-i-Khás / Oberoi)',
       '3 Exclusive private 4x4 Gypsy game drives in Ranthambore with senior wildlife naturalist',
@@ -72,7 +72,7 @@ const flightGuidance = [
   {
     airline: 'Singapore Airlines & Cathay Pacific',
     route: 'Tokyo (HND/NRT), Osaka (KIX), Nagoya (NGO) via Singapore or Hong Kong to Delhi/Mumbai',
-    flightTime: 'One seamless connection',
+    flightTime: 'One stopover',
     tip: 'Ideal for travelers departing from Osaka or Nagoya seeking premium business class comfort and flexible arrival times.',
   },
 ];
@@ -84,7 +84,7 @@ const japanFaqs = [
   },
   {
     q: 'What are the visa requirements for Japanese citizens visiting India?',
-    a: 'Japanese passport holders have access to the convenient Indian electronic visa (e-Visa), which is easily applied for online and typically approved within 48 to 72 hours. In addition, Japanese citizens are eligible for Visa-on-Arrival at major Indian airports (including Delhi). Our team provides step-by-step guidance and official accommodation confirmation documents.',
+    a: 'Japanese passport holders qualify for an Indian electronic visa (e-Visa) online, typically approved within 48 to 72 hours, as well as Visa-on-Arrival at major Indian airports including Delhi. Our team provides step-by-step guidance and official accommodation confirmation documents.',
   },
   {
     q: 'How are meals and dietary preferences handled?',
@@ -138,7 +138,7 @@ const JapanPackages = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Japan Tour Packages</span>
           </div>
@@ -155,13 +155,36 @@ const JapanPackages = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Rajasthan captivates travelers with its timeless royal dignity, intricate architectural details, and poetic desert landscapes. Curated by the specialists at <Link to="/" style={{ color: 'var(--color-sand)', fontWeight: 600 }}>Dune Explorer</Link>, our private journeys blend India’s warm hospitality with immaculate punctuality, <Link to="/private-rajasthan-tour-driver-guide" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>private chauffeured luxury SUVs</Link>, and handpicked <Link to="/rajasthan-palace-hotel-itinerary" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>5-star palace accommodations</Link> across <Link to="/experience/1" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Jaipur</Link>, Jodhpur, and <Link to="/experience/2" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Udaipur</Link>.
+                Luxury Rajasthan packages for Japanese travelers range from <strong>$3,600-$5,200</strong> (9-day Classic Palaces), <strong>$6,200-$9,200</strong> (11-day <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>, <Link to="/destination/jaisalmer">Jaisalmer</Link>, and <Link to="/destination/udaipur">Udaipur</Link>), and <strong>$8,200-$12,600</strong> (13-day with <Link to="/destination/ranthambore">Ranthambore</Link>), with daily sanitized private SUVs and optional Japanese-speaking historians. <Link to="/plan-journey">Plan your custom Japan departure</Link>.
               </p>
 
-              <h2>Curated Luxury Package Tiers in USD ($)</h2>
+              <h2>How much do luxury Rajasthan tour packages cost from Japan?</h2>
               <p>
-                Every Dune Explorer journey is tailored to your preferred pacing and cultural interests. Below are three signature blueprints created for our guests from Japan:
+                Compare all three custom route tiers below alongside our <Link to="/private-rajasthan-tour-driver-guide">chauffeur standards</Link> and <Link to="/rajasthan-palace-hotel-itinerary">5-star palace stays</Link>.
               </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Package Tier</th>
+                      <th scope="col">Duration</th>
+                      <th scope="col">USD Rate (Per Person)</th>
+                      <th scope="col">Route</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {packageTiers.map((pkg) => (
+                      <tr key={pkg.name}>
+                        <td><strong>{pkg.name}</strong></td>
+                        <td>{pkg.duration}</td>
+                        <td>{pkg.priceUsd}</td>
+                        <td>{pkg.route}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <div className="pricing-tiers-grid">
                 {packageTiers.map((pkg, idx) => (
@@ -244,7 +267,7 @@ const JapanPackages = () => {
               <ul style={{ paddingLeft: '1.5rem', marginBottom: '1.5rem', color: 'var(--color-text-deep)' }}>
                 <li><strong>Autumn Season (October &amp; November):</strong> Clear skies and comfortable weather right after the monsoon, ideal for photography and palace exploration.</li>
                 <li><strong>New Year Holidays (Shogatsu):</strong> Peak travel period for Japanese holidaymakers; early reservation of palace suites is highly recommended.</li>
-                <li><strong>Spring (February &amp; March):</strong> Mild temperatures, blooming palace courtyards, and vibrant royal cultural festivals.</li>
+                <li><strong>Spring (February &amp; March):</strong> Mild temperatures, blooming palace courtyards, and colorful royal cultural festivals.</li>
               </ul>
 
               <h2>Explore Other Regional &amp; International Guides</h2>
@@ -389,7 +412,7 @@ const JapanPackages = () => {
               <div className="related-card-body">
                 <h3 className="related-card-title">Palace on Wheels vs Royal Rajasthan Trains</h3>
                 <span className="related-card-tag">Rail</span>
-                <p className="related-card-desc">Detailed comparison of India’s premier luxury trains, private suites, and itineraries.</p>
+                <p className="related-card-desc">Detailed comparison of India's luxury heritage trains, private suites, and itineraries.</p>
                 <span className="related-card-link">Compare Trains <ArrowRight size={15} /></span>
               </div>
             </Link>

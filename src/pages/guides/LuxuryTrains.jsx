@@ -14,13 +14,13 @@ const trainComparisonTable = [
   },
   {
     feature: 'Classic Itinerary',
-    pow: '7 Nights / 8 Days: Delhi – Jaipur – Sawai Madhopur (Ranthambore) – Chittorgarh – Udaipur – Jaisalmer – Jodhpur – Bharatpur – Agra – Delhi.',
-    rrow: '7 Nights / 8 Days: Delhi – Jodhpur – Udaipur – Chittorgarh – Sawai Madhopur – Jaipur – Khajuraho – Varanasi – Agra – Delhi.',
+    pow: '7 Nights / 8 Days: Delhi - Jaipur - Sawai Madhopur (Ranthambore) - Chittorgarh - Udaipur - Jaisalmer - Jodhpur - Bharatpur - Agra - Delhi.',
+    rrow: '7 Nights / 8 Days: Delhi - Jodhpur - Udaipur - Chittorgarh - Sawai Madhopur - Jaipur - Khajuraho - Varanasi - Agra - Delhi.',
   },
   {
     feature: 'Cabin Styles & Capacity',
     pow: '39 Deluxe Cabins + 2 Super Deluxe Suites. Rich silk upholstery, antique brass fittings, vintage Maharaja ambiance.',
-    rrow: 'Super Deluxe Saloons + Deluxe Cabins. Contemporary palatial décor, larger double beds, spacious en-suite bathrooms.',
+    rrow: 'Super Deluxe Saloons + Deluxe Cabins. Contemporary palatial decor, larger double beds, spacious en-suite bathrooms.',
   },
   {
     feature: 'Dining & Lounges',
@@ -29,8 +29,8 @@ const trainComparisonTable = [
   },
   {
     feature: 'Approx. Cost Per Person (Peak)',
-    pow: 'Approx. $7,800 – $10,800 per person (Deluxe twin sharing, full board).',
-    rrow: 'Approx. $8,200 – $11,500 per person (Deluxe twin sharing, full board).',
+    pow: 'Approx. $7,800 - $10,800 per person (Deluxe twin sharing, full board).',
+    rrow: 'Approx. $8,200 - $11,500 per person (Deluxe twin sharing, full board).',
   },
   {
     feature: 'Onboard Atmosphere',
@@ -42,7 +42,7 @@ const trainComparisonTable = [
 const trainFaqs = [
   {
     q: 'Which train is better: Palace on Wheels or Royal Rajasthan on Wheels?',
-    a: 'If you want pure historical nostalgia, vintage saloon character, and the classic, concentrated Rajasthan royal circuit (including Jaisalmer’s sand dunes), the Palace on Wheels is the quintessential winner. If you prefer larger cabins, modern spa carriages, and want to extend into Varanasi and Khajuraho, Royal Rajasthan on Wheels provides a more contemporary journey.',
+    a: 'For traditional Rajput rail character and the classic Rajasthan desert loop (including Jaisalmer dunes), pick Palace on Wheels ($7,800-$10,800). For larger modern suites, a dedicated spa carriage, and an eastward extension into Khajuraho and Varanasi, pick Royal Rajasthan on Wheels ($8,200-$11,500).',
   },
   {
     q: 'What is included in a luxury train ticket in India?',
@@ -104,7 +104,7 @@ const LuxuryTrains = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Palace on Wheels Comparison</span>
           </div>
@@ -121,10 +121,10 @@ const LuxuryTrains = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Stepping onto a luxury train in India is a journey back into the golden age of travel. Both the <strong>Palace on Wheels</strong> and <strong>Royal Rajasthan on Wheels</strong> promise royal butler service, crystal glassware, and waking up in a new royal city every morning. But which one offers the finest experience for your travel style?
+                Palace on Wheels (1982; $7,800-$10,800/person for 7 nights) covers Delhi, Rajasthan, and Jaisalmer dunes, while Royal Rajasthan on Wheels (2009; $8,200-$11,500) adds larger cabins, spa cars, Khajuraho, and Varanasi. For unhurried stays at <Link to="/rajasthan-palace-hotel-itinerary">fixed palace hotels</Link>, compare our <Link to="/10-day-luxury-rajasthan-itinerary">10-day private chauffeur itinerary</Link> or <Link to="/plan-journey">request a private palace tour quote</Link>.
               </p>
 
-              <h2>Side-by-Side Comparison: At a Glance</h2>
+              <h2>Should you pick Palace on Wheels or Royal Rajasthan on Wheels?</h2>
               <div className="guide-table-wrap">
                 <table className="guide-table">
                   <thead>
@@ -182,7 +182,13 @@ const LuxuryTrains = () => {
                 </div>
               </div>
 
-              <h2>Luxury Train vs Private Chauffeured Tour: The Honest Truth</h2>
+                <h2>Why do discerning travelers prefer private chauffeuring?</h2>
+                <p>
+                  For our <Link to="/experience/6">Heritage &amp; Palaces</Link>,{' '}
+                  <Link to="/experience/1">Royal Jaipur</Link>, and{' '}
+                  <Link to="/experience/3">Udaipur Luxury &amp; Wellness</Link> circuits, private chauffeured travel offers full pace control across{' '}
+                  <Link to="/styles/heritage">heritage architecture stops</Link> and <Link to="/styles/luxury">palace suites</Link>.
+                </p>
               <p>
                 Before committing $7,500 to $12,000+ per person for a luxury train cabin, consider how it compares to a private chauffeured journey staying in actual royal palaces:
               </p>

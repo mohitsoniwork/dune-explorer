@@ -108,7 +108,7 @@ const PaymentPolicy = () => {
           <p>
             If your reservation has been made through an online travel agency, travel advisor, or any third-party booking platform, the cancellation and refund policy of the respective provider may apply.
           </p>
-          <p>Where Dune Explorer’s policy is applicable, the following refund schedule will be followed:</p>
+          <p>Where Dune Explorer's policy is applicable, the following refund schedule will be followed:</p>
 
           <div className="policy-table-wrapper">
             <table className="policy-table">
@@ -140,7 +140,7 @@ const PaymentPolicy = () => {
           </div>
 
           <p>
-            Refunds for third-party bookings are subject to the respective booking partner’s processing timelines and terms. Dune Explorer cannot guarantee refund timelines where payments have been collected by a third-party platform.
+            Refunds for third-party bookings are subject to the respective booking partner's processing timelines and terms. Dune Explorer cannot guarantee refund timelines where payments have been collected by a third-party platform.
           </p>
 
           <hr className="policy-divider" />

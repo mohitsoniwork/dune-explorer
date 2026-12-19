@@ -11,7 +11,7 @@ const safariLodges = [
     name: 'Aman-i-Khás',
     location: 'Ranthambore Perimeter',
     tag: 'Ultra-Luxury Tented Sanctuary',
-    price: '$1,400 – $2,300+ / night',
+    price: '$1,400 - $2,300+ / night',
     description: 'A secluded encampment of just 10 Mughal-style luxury air-conditioned tents designed by legendary architect Jean-Michel Gathy. Features private Batman (butler) service, candlelit stepwell dining, outdoor fire pit, and bespoke private safaris led by senior naturalists.',
     highlights: ['Only 10 exclusive luxury tents', 'Dedicated personal Batman (butler)', 'Private safari vehicle priority', 'Organic dining pavilion & spa tent'],
   },
@@ -19,15 +19,15 @@ const safariLodges = [
     name: 'The Oberoi Vanyavilas Wildlife Resort',
     location: 'Sawai Madhopur',
     tag: 'Royal Tented Luxury & Triple-Canopy Comfort',
-    price: '$950 – $1,800 / night',
-    description: 'Set in 20 acres of lush landscaped gardens with watercourses and mango orchards. Luxury tents feature embroidered canopies, standalone claw-foot bathtubs, teak floors, and private walled gardens with sun decks.',
-    highlights: ['Claw-foot freestanding bathtubs', 'Observation tower for birdwatching', 'Chauffeured golf buggy grounds', 'World-class Oberoi culinary hospitality'],
+    price: '$950 - $1,800 / night',
+    description: 'Set in 20 acres of landscaped gardens with watercourses and mango orchards. Luxury tents feature embroidered canopies, standalone claw-foot bathtubs, teak floors, and private walled gardens with sun decks.',
+    highlights: ['Claw-foot freestanding bathtubs', 'Observation tower for birdwatching', 'Chauffeured golf buggy grounds', 'Signature Oberoi culinary service'],
   },
   {
     name: 'SUJÁN Sher Bagh',
     location: 'Ranthambore Border',
     tag: 'Relais & Châteaux Heritage Safari Camp',
-    price: '$1,150 – $2,100 / night',
+    price: '$1,150 - $2,100 / night',
     description: 'Inspired by the safari camps of the 1920s British Raj, Sher Bagh combines pioneering wildlife conservation with aristocratic luxury. Handcrafted brass fixtures, Anglo-Indian camp furniture, and private campfire stories with tiger conservationists.',
     highlights: ['Relais & Châteaux gastronomy', 'Royal Suite with private heated pool', 'Private game drives with veteran trackers', 'Strong community & conservation focus'],
   },
@@ -47,11 +47,11 @@ const zoneGuide = [
 const safariFaqs = [
   {
     q: 'When is the best season for tiger sightings in Ranthambore?',
-    a: 'Ranthambore is open from October 1 to June 30 (core zones close during the monsoon from July to September). For pleasant weather, November to February is wonderful (10°C–25°C). For the highest probability of tiger sightings, March to May is prime: as summer heat dries up forest waterholes, tigers frequently visit remaining lakes and water points.',
+    a: 'Ranthambore is open October 1 to June 30 (closed July to September for monsoon). November to February brings mild daytime weather (10C-25C), while March to May yields peak tiger sightings near park lakes as foliage thins.',
   },
   {
     q: 'What is the difference between a private Gypsy (Jeep) and a Canter?',
-    a: 'A private Gypsy is an open-top 4x4 vehicle that seats up to 4–6 guests, allowing agility on tight jungle tracks, silent maneuverability, and unobstructed 360-degree photography angles. A Canter is an open 20-seater bus that is slower and noisier. Dune Explorer exclusively arranges private Gypsies for our luxury guests.',
+    a: 'A private Gypsy is an open-top 4x4 vehicle for up to 4-6 guests with agile maneuverability and clear photography sightlines. A Canter is a louder 20-seater bus. Dune Explorer exclusively arranges private Gypsies for guests.',
   },
   {
     q: 'How far in advance do safari zone permits need to be booked?',
@@ -105,7 +105,7 @@ const TigerSafari = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Ranthambore Tiger Safari</span>
           </div>
@@ -122,10 +122,32 @@ const TigerSafari = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Ranthambore National Park is one of the world's most dramatic wildlife sanctuaries, where wild Royal Bengal Tigers roam amidst ancient 10th-century fort ruins, banyan trees, and tranquil crocodile-filled lakes. Combining wildlife adventure with five-star luxury tented hospitality makes this a centerpiece of any Rajasthan journey.
+                <Link to="/destination/ranthambore">Ranthambore National Park</Link> runs October 1 to June 30 across 10 safari zones, with core lake Zones 1-5 selling out 90-120 days ahead. Dune Explorer books private 4x4 Gypsy game drives paired with Aman-i-Khas ($1,400-$2,300+/night), SUJAN Sher Bagh ($1,150-$2,100/night), and Oberoi Vanyavilas ($950-$1,800/night) across our <Link to="/experience/5">wildlife safari itineraries</Link>. <Link to="/plan-journey">Reserve safari permits early</Link>.
               </p>
 
-              <h2>Top Luxury Tented Lodges in Ranthambore</h2>
+              <h2>Which luxury safari lodges in Ranthambore are best?</h2>
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Safari Lodge / Zone</th>
+                      <th scope="col">Location</th>
+                      <th scope="col">Nightly Rate</th>
+                      <th scope="col">Key Highlight</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {safariLodges.map((lodge) => (
+                      <tr key={lodge.name}>
+                        <td><strong>{lodge.name}</strong></td>
+                        <td>{lodge.location}</td>
+                        <td>{lodge.price}</td>
+                        <td>{lodge.highlights[0]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
               <p>
                 To experience wildlife without compromising on comfort, these three iconic properties offer exceptional wilderness luxury:
               </p>
@@ -177,7 +199,7 @@ const TigerSafari = () => {
               <div className="guide-callout">
                 <h4>Exclusively Private 4x4 Gypsies</h4>
                 <p>
-                  At Dune Explorer, we never place our guests in 20-seater canters. Your safari is conducted in an open-top private Gypsy with a dedicated senior naturalist and driver. This allows quiet observation, the freedom to halt for lighting angles, and customized tracking of alarm calls from spotted deer and langurs.
+                  At Dune Explorer, we never place our guests in 20-seater canters. Your <Link to="/experience/5">wildlife safari</Link> and <Link to="/styles/wildlife">conservation-led wilderness route</Link> use an open-top private Gypsy with a senior naturalist and driver, or combine cleanly with <Link to="/experience/7">palace escapes</Link>.
                 </p>
               </div>
 

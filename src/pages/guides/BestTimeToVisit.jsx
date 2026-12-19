@@ -12,113 +12,113 @@ const seasonSummary = [
     tag: 'Prime Travel Season',
     title: 'Winter & Festive Season',
     months: 'October to March',
-    temp: '10°C – 28°C (50°F – 82°F)',
-    desc: 'The gold standard for luxury travel. Crisp blue skies, golden sunshine, comfortable desert nights, and royal festivals like Diwali, Pushkar Fair, and Jaisalmer Desert Festival.',
+    temp: '10°C - 28°C (50°F - 82°F)',
+    desc: 'The peak season for palace touring and desert camps. Clear blue skies, mild daytime warmth, cool desert nights, and festivals including Diwali, Pushkar Fair, and Jaisalmer Desert Festival.',
   },
   {
     type: 'shoulder',
     tag: 'Shoulder Season',
     title: 'Spring & Early Autumn',
     months: 'April & September',
-    temp: '22°C – 36°C (72°F – 97°F)',
-    desc: 'Warm days with peaceful palaces and fewer tourists. Excellent value at luxury heritage resorts and heightened chances of spotting tigers in Ranthambore as foliage thins.',
+    temp: '22°C - 36°C (72°F - 97°F)',
+    desc: 'Warm afternoons with uncrowded palaces, lower heritage resort rates, and strong tiger sightings in Ranthambore as foliage thins.',
   },
   {
     type: 'monsoon',
     tag: 'Romantic Greenery',
     title: 'Monsoon Renewal',
     months: 'July to August',
-    temp: '24°C – 34°C (75°F – 93°F)',
-    desc: 'Udaipur and the Aravalli Hills transform into verdant royal sanctuaries. Palace lakes are brimming and majestic rain clouds drape ancient fortresses in romance.',
+    temp: '24°C - 34°C (75°F - 93°F)',
+    desc: 'Udaipur and the Aravalli Hills turn lush green as lakes fill and rain clouds pass over historic fortresses.',
   },
 ];
 
 const monthData = [
   {
     month: 'October',
-    temp: '20°C – 33°C',
+    temp: '20°C - 33°C',
     status: 'Season Opening',
-    verdict: 'Excellent for crisp mornings, opening of national parks, and pleasant evening palace dining.',
-    highlights: 'Ranthambore National Park reopens on Oct 1st. Mild evenings, festive preparations, ideal time for Jaipur & Udaipur walks.',
+    verdict: 'Crisp mornings, national park reopenings, and pleasant evening palace dining.',
+    highlights: 'Ranthambore National Park reopens Oct 1. Mild evenings ideal for Jaipur and Udaipur heritage walks.',
   },
   {
     month: 'November',
-    temp: '13°C – 29°C',
+    temp: '13°C - 29°C',
     status: 'Peak Luxury',
-    verdict: 'One of the single best months of the year for a royal tour.',
-    highlights: 'Pushkar Camel Fair and Diwali celebrations. Flawless weather for desert glamping in Jaisalmer and hot air ballooning over Jaipur.',
+    verdict: 'One of the two finest months of the year for a complete Rajasthan loop.',
+    highlights: 'Pushkar Camel Fair and Diwali celebrations, calm Jaisalmer desert camp nights, and Jaipur ballooning.',
   },
   {
     month: 'December',
-    temp: '9°C – 24°C',
+    temp: '9°C - 24°C',
     status: 'Peak Luxury',
-    verdict: 'World-renowned festive atmosphere, royal palace galas, and chilly starlit desert nights.',
-    highlights: 'Christmas and New Year at Taj Lake Palace and Rambagh Palace. Pack warm cashmere for evening desert safaris.',
+    verdict: 'Festive palace galas and crisp starlit desert nights.',
+    highlights: 'Christmas and New Year celebrations at Taj Lake Palace and Rambagh Palace; pack layers for evenings.',
   },
   {
     month: 'January',
-    temp: '8°C – 22°C',
+    temp: '8°C - 22°C',
     status: 'Peak Luxury',
-    verdict: 'Crisp, refreshing winter weather. Jaipur Literature Festival attracts royalty and thinkers from around the globe.',
-    highlights: 'Pleasant midday sightseeing without fatigue. Best month for full-day fort explorations in Jodhpur and Chittorgarh.',
+    verdict: 'Cool winter sightseeing ideal for full-day fort walks.',
+    highlights: 'Jaipur Literature Festival and comfortable midday touring in Jodhpur and Chittorgarh.',
   },
   {
     month: 'February',
-    temp: '11°C – 26°C',
+    temp: '11°C - 26°C',
     status: 'Peak Luxury',
-    verdict: 'Sunny, comfortable, and romantically mild. Prime month for luxury honeymoons and desert cultural festivals.',
-    highlights: 'Jaisalmer World Sacred Spirit Festival & Desert Festival. Ideal temperature across the entire desert belt.',
+    verdict: 'Sunny, mild warmth ideal for honeymoons and desert festivals.',
+    highlights: 'Jaisalmer Desert Festival and World Sacred Spirit Festival across calm winter skies.',
   },
   {
     month: 'March',
-    temp: '16°C – 32°C',
+    temp: '16°C - 32°C',
     status: 'Spring & Festivals',
-    verdict: 'Warm sunny days and vibrant royal celebrations. Royal Holi in Udaipur is an unforgettable spectacle.',
-    highlights: 'Celebrate Royal Holi with Mewar royalty in Udaipur. Palace hotel rates start softening towards late March.',
+    verdict: 'Warm sunny days, Royal Holi celebrations, and softer hotel rates.',
+    highlights: 'Royal Holi in Udaipur; luxury palace room rates soften noticeably by late March.',
   },
   {
     month: 'April',
-    temp: '23°C – 38°C',
+    temp: '23°C - 38°C',
     status: 'Shoulder Season',
-    verdict: 'Warm afternoons, but luxury hotels offer attractive suite promotions and uncrowded courtyards.',
-    highlights: 'Top month for tiger sightings in Ranthambore. Sightseeing recommended in morning and late afternoon.',
+    verdict: 'Warm afternoons paired with peak tiger sightings and lower hotel rates.',
+    highlights: 'Prime month for spotting Bengal tigers in Ranthambore; mornings and late afternoons suit touring.',
   },
   {
-    month: 'May – June',
-    temp: '28°C – 43°C',
+    month: 'May - June',
+    temp: '28°C - 43°C',
     status: 'Summer Heat',
-    verdict: 'Intense summer temperatures across the plains. Best reserved for spa retreats or high-end wildlife enthusiasts.',
-    highlights: 'Highest tiger sighting probabilities at waterholes. Deep discounts at premier palace resorts.',
+    verdict: 'High midday heat suited best for spa retreats and Ranthambore waterhole safaris.',
+    highlights: 'Highest Ranthambore tiger sighting odds near forest lakes, plus seasonal palace suite promotions.',
   },
   {
-    month: 'July – September',
-    temp: '24°C – 34°C',
+    month: 'July - September',
+    temp: '24°C - 34°C',
     status: 'Monsoon Magic',
-    verdict: 'A serene and romantic time, especially for Udaipur, Mount Abu, and heritage havelis surrounded by green hills.',
-    highlights: 'Full lakes, misty Aravali hilltops, peacocks dancing in palace gardens, and secluded luxury stays.',
+    verdict: 'Quiet lakes and green Aravalli hills in Udaipur and Mount Abu.',
+    highlights: 'Full lakes, misty Aravalli slopes, and quiet heritage properties (core safari parks closed Jul-Sep).',
   },
 ];
 
 const bestTimeFaqs = [
   {
     q: 'What is the absolute best month for a luxury Rajasthan tour?',
-    a: 'November and February are the two undisputed finest months. You will experience pleasant daytime temperatures (24°C–27°C), crisp evenings, lush post-monsoon or early spring landscapes, and clear desert skies without the extreme cold of mid-January or high holiday surcharges of Christmas week.',
+    a: 'November and February offer the best overall balance of 24C-27C daytime warmth, crisp desert evenings, calm skies, and fewer holiday peak surcharges than Christmas week.',
   },
   {
     q: 'When should I travel if I want to combine Rajasthan palaces with a tiger safari?',
-    a: 'Ranthambore National Park is open from October 1 to June 30 (core zones close during monsoon). For comfortable weather, visit between November and March. For maximum tiger sighting probability, March through May is ideal as dry undergrowth draws tigers to remaining watering holes.',
+    a: 'Ranthambore National Park runs October 1 to June 30 (closed Jul-Sep for monsoon). For mild weather travel November to March; for maximum waterhole tiger sightings visit March through May.',
   },
   {
     q: 'How cold does Rajasthan get in December and January?',
-    a: 'While daytime temperatures hover around a pleasant 22°C–24°C under brilliant sunshine, desert nights in Jaisalmer and Bikaner can drop to 6°C–9°C. Luxury desert camps like The Serai provide heated luxury tents, bonfires, hot water bottles, and pashmina shawls for complete comfort.',
+    a: 'Daytime temperatures sit near 22C-24C under clear sun, while desert nights in Jaisalmer drop to 6C-9C. Camps such as The Serai provide heated tents, bonfires, and winter duvets.',
   },
   {
     q: 'How far in advance should I book for peak winter travel?',
-    a: 'For travel between November and February—especially during Diwali, Pushkar Fair, and Christmas/New Year—we recommend booking 4 to 6 months in advance. Premier suites at Taj Lake Palace Udaipur, Rambagh Palace Jaipur, and luxury Ranthambore lodges routinely sell out months ahead.',
+    a: 'For November to February travel (especially Diwali, Pushkar Fair, and Christmas/New Year), reserve 4 to 6 months ahead so Taj Lake Palace, Rambagh Palace, and Ranthambore permits stay available.',
   },
   {
-    q: 'Is it worth visiting Rajasthan during the monsoon (July–August)?',
-    a: 'Yes, particularly for Udaipur and the Aravalli belt. Unlike coastal India, Rajasthan receives moderate rainfall. The lakes fill up, palace gardens flourish, and the atmosphere at heritage lakeside palaces is deeply romantic, with the added benefit of peaceful properties and exceptional value.',
+    q: 'Is it worth visiting Rajasthan during the monsoon (July-August)?',
+    a: 'Yes for Udaipur and the Aravalli region. Moderate rainfall fills palace lakes and turns the hills green while heritage hotels remain tranquil.',
   },
 ];
 
@@ -164,7 +164,7 @@ const BestTimeToVisit = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Best Time to Visit</span>
           </div>
@@ -182,10 +182,10 @@ const BestTimeToVisit = () => {
             {/* Article Body */}
             <article className="guide-article">
               <p className="guide-lead">
-                Rajasthan is a land of extremes, from sun-drenched desert dunes to breezy lakefront palaces. Choosing the right month ensures you experience regal forts in comfortable weather, catch vibrant cultural festivals, and secure the finest palace suites at prime value.
+                The best months to visit Rajasthan are <strong>November and February</strong> (22C-29C sunny days, clear skies, cool desert nights). Overall prime touring runs October through March across <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jaisalmer">Jaisalmer</Link>, and <Link to="/destination/udaipur">Udaipur</Link>, while March-May offers peak Bengal tiger sightings in <Link to="/destination/ranthambore">Ranthambore</Link>. <Link to="/plan-journey">Plan your preferred dates</Link>.
               </p>
 
-              <h2>Rajasthan Travel Seasons at a Glance</h2>
+              <h2>When is the best time to visit Rajasthan?</h2>
               <div className="season-summary-grid">
                 {seasonSummary.map((season, idx) => (
                   <div key={idx} className={`season-card ${season.type}`}>
@@ -201,10 +201,33 @@ const BestTimeToVisit = () => {
                 ))}
               </div>
 
-              <h2>Month-by-Month Luxury Guide: Weather, Events & Vibe</h2>
+              <h2>Rajasthan weather, events and safari openings by month</h2>
               <p>
-                Here is a month-by-month analysis to help you synchronize your travel dates with Rajasthan’s best experiences:
+                Compare monthly temperatures, crowd levels, and key seasonal milestones before pairing dates with our <Link to="/luxury-rajasthan-tour-cost">Rajasthan luxury cost guide</Link>:
               </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Month</th>
+                      <th scope="col">Temperatures</th>
+                      <th scope="col">Season Tier</th>
+                      <th scope="col">Best For</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {monthData.map((row) => (
+                      <tr key={row.month}>
+                        <td><strong>{row.month}</strong></td>
+                        <td>{row.temp}</td>
+                        <td>{row.status}</td>
+                        <td>{row.highlights}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <div className="month-cards-list">
                 {monthData.map((m, idx) => (
@@ -242,9 +265,9 @@ const BestTimeToVisit = () => {
               </div>
 
               <div className="guide-callout" style={{ borderLeftColor: 'var(--color-gold)' }}>
-                <h4>3. For Palace Architecture & Photography (October to February)</h4>
+                <h4>3. For Palace Architecture, Cultural Fairs &amp; Safaris (October to March)</h4>
                 <p>
-                  Clear blue skies create striking contrasts against the golden sandstone of Jaisalmer, blue walls of Jodhpur, and pink stone of Jaipur without harsh noon haze.
+                  Clear blue skies highlight the golden sandstone of Jaisalmer, <Link to="/destination/pushkar">Pushkar Camel Fair</Link>, <Link to="/styles/local">artisan craft walks</Link>, <Link to="/styles/village">rural village visits</Link>, <Link to="/experience/1">Royal Jaipur forts</Link>, <Link to="/experience/3">Udaipur lake wellness</Link>, and <Link to="/experience/5">Ranthambore tiger safaris</Link>.
                 </p>
               </div>
 

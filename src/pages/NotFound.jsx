@@ -6,6 +6,7 @@ const NotFound = () => {
   usePageMeta({
     title: 'Page Not Found | Dune Explorer',
     description: 'The page you are looking for could not be found.',
+    noindex: true,
   });
 
   return (

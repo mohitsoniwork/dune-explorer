@@ -2,7 +2,7 @@ import { imageManifest } from './imageManifest.js';
 
 export const rajasthanOverview = {
   title: "Rajasthan",
-  description: "Rajasthan blends timeless beauty, historic forts, grand palaces, and vibrant art. Its famed block prints, tie‑and‑dye, and Zari embroidery showcase a rich textile heritage, while the Aravalli range frames diverse landscapes—from hill stations to desert realms—offering regal, culturally rich experiences."
+  description: "Rajasthan blends timeless beauty, historic forts, grand palaces, and colorful art. Its famed block prints, tie-and-dye, and Zari embroidery showcase a rich textile heritage, while the Aravalli range frames diverse landscapes-from hill stations to desert realms-offering regal, culturally rich experiences."
 };
 
 export const destinationsList = [
@@ -11,12 +11,12 @@ export const destinationsList = [
     name: 'Jaipur',
     subtitle: 'The Pink City',
     heroSubtitle: 'Where every street echoes the architectural brilliance of Rajput Maharajas.',
-    duration: '3–4 Days',
+    duration: '3-4 Days',
     images: imageManifest['jaipur'] || [],
-    description: 'The vibrant capital city known for its signature pink architecture, bustling bazaars, and the magnificent Amer Fort. Experience the royal legacy of the Rajputs in this cornerstone of the Golden Triangle, offering world-class luxury stays in authentic heritage palaces.',
+    description: 'The colorful capital city known for its signature pink architecture, bustling bazaars, and the magnificent Amer Fort. Experience the royal legacy of the Rajputs in this cornerstone of the Golden Triangle, offering flagship luxury stays in authentic heritage palaces.',
     highlights: ['Amer Fort', 'Hawa Mahal', 'City Palace', 'Jantar Mantar'],
     history: [
-      'Founded in 1727 by Maharaja Sawai Jai Singh II, Jaipur was designed as India’s first planned city according to the ancient principles of Vastu Shastra. In 1876, the entire city was painted a terracotta pink to welcome the Prince of Wales, a tradition of royal hospitality that endures to this day.',
+      'Founded in 1727 by Maharaja Sawai Jai Singh II, Jaipur was designed as India\'s first planned city according to the ancient principles of Vastu Shastra. In 1876, the entire city was painted a terracotta pink to welcome the Prince of Wales, a tradition of royal hospitality that endures to this day.',
       'Dune Explorer transforms your Jaipur exploration into an intimate royal encounter. Instead of crowded public tours, we provide licensed royal historians who unlock private royal apartments, arranged after-hours access to astronomical marvels, and curate private jeweler consultations with fifth-generation gemstone masters in the old walled city.'
     ],
     luxuryHotels: [
@@ -43,7 +43,7 @@ export const destinationsList = [
       fleet: 'Private Chauffeur-Driven Mercedes-Benz E-Class or Premium Toyota Innova Crysta',
       chauffeur: 'English-speaking, background-verified royal highway chauffeur dedicated to your party throughout your stay.',
       transfers: 'VIP curbside meet-and-greet at Jaipur International Airport (JAI) or Railway Station with luggage handling and chilled refreshments.',
-      comfort: 'Complimentary high-speed in-cabin Wi-Fi, chilled mineral water, regional snack baskets, wet towels, and seamless navigation around the historic pink quarter.'
+      comfort: 'Complimentary high-speed in-cabin Wi-Fi, chilled mineral water, regional snack baskets, wet towels, and direct navigation around the historic pink quarter.'
     },
     bespokeLuxury: [
       {
@@ -66,12 +66,12 @@ export const destinationsList = [
     favoritePlaces: [
       'Panna Meena Ka Kund (Geometric Stepwell photography)',
       'Hawa Mahal Wind Palace (Morning light from opposite heritage cafe)',
-      'Jantar Mantar Sundial (World’s largest stone astronomical observatory)',
+      'Jantar Mantar Sundial (World\'s largest stone astronomical observatory)',
       'Albert Hall Museum (Illuminated at twilight with thousands of migratory pigeons)'
     ],
     uniqueness: {
-      title: 'The World’s Most Intact Planned Heritage Metropolis',
-      description: 'Jaipur is a UNESCO World Heritage City where 300-year-old grid city planning, living royal traditions, astrological science, and vibrant gemstone bazaars coexist seamlessly within towering rosy fortifications.'
+      title: 'The World\'s Most Intact Planned Heritage Metropolis',
+      description: 'Jaipur is a UNESCO World Heritage City where 300-year-old grid city planning, living royal traditions, astrological science, and colorful gemstone bazaars coexist seamlessly within towering rosy fortifications.'
     },
     itinerary: [
       {
@@ -102,13 +102,13 @@ export const destinationsList = [
     name: 'Udaipur',
     subtitle: 'The City of Lakes',
     heroSubtitle: 'The pinnacle of romantic luxury, framed by shimmering waters and the Aravalli hills.',
-    duration: '3–4 Days',
+    duration: '3-4 Days',
     images: imageManifest['udaipur'] || [],
     description: 'Often called the Venice of the East, Udaipur is set around a series of pristine lakes and framed by the lush Aravalli hills. Home to the majestic City Palace and the iconic floating Taj Lake Palace, it is the pinnacle of romantic luxury travel in India.',
     highlights: ['Lake Pichola', 'City Palace', 'Jag Mandir', 'Sajjangarh Palace'],
     history: [
       'Founded in 1559 by Maharana Udai Singh II as the romantic new capital of the Mewar Kingdom, Udaipur was strategically nestled amongst the rugged Aravalli hills and interconnected lakes to create an invincible sanctuary of royal culture.',
-      'Dune Explorer provides unparalleled private access to Udaipur’s aquatic and architectural beauty. Our guests cruise Lake Pichola on private royal boats with champagne service, explore secret courtyards inside the monumental City Palace before crowds arrive, and dine on floating palace terraces with personal palace butlers.'
+      'Dune Explorer provides unparalleled private access to Udaipur\'s aquatic and architectural beauty. Our guests cruise Lake Pichola on private royal boats with champagne service, explore secret courtyards inside the monumental City Palace before crowds arrive, and dine on floating palace terraces with personal palace butlers.'
     ],
     luxuryHotels: [
       {
@@ -133,7 +133,7 @@ export const destinationsList = [
     transportation: {
       fleet: 'Private Chauffeur Mercedes-Benz E-Class / Luxury Toyota Innova Crysta & Private Lake Boats',
       chauffeur: 'English-speaking private chauffeur with deep local knowledge of heritage alleys and scenic mountain lookouts.',
-      transfers: 'Curbside meet-and-assist at Maharana Pratap Airport (UDR) with direct seamless transit to hotel or private boat jetty.',
+      transfers: 'Curbside meet-and-assist at Maharana Pratap Airport (UDR) with direct direct transit to hotel or private boat jetty.',
       comfort: 'Complimentary high-speed in-cabin Wi-Fi, chilled mineral water, cold towel service, and private boat transfers across Lake Pichola.'
     },
     bespokeLuxury: [
@@ -151,7 +151,7 @@ export const destinationsList = [
       },
       {
         title: 'Private Classical Mewari Dance & Miniature Painting Atelier',
-        description: 'Intimate evening performance at Bagore Ki Haveli and masterclass with Udaipur’s premier miniature court painters.'
+        description: 'Intimate evening performance at Bagore Ki Haveli and masterclass with Udaipur\'s premier miniature court painters.'
       }
     ],
     favoritePlaces: [
@@ -161,7 +161,7 @@ export const destinationsList = [
       'Gangaur Ghat (Atmospheric lakeside steps filled with morning prayer rituals)'
     ],
     uniqueness: {
-      title: 'The World’s Only Living Floating White Marble Palace',
+      title: 'The World\'s Only Living Floating White Marble Palace',
       description: 'Nowhere else on earth does a four-acre floating marble palace hover upon a desert mountain lake, reflecting five centuries of unbroken Mewari chivalry and artistic majesty.'
     },
     itinerary: [
@@ -193,25 +193,25 @@ export const destinationsList = [
     name: 'Jodhpur',
     subtitle: 'The Blue City',
     heroSubtitle: 'Dominating the desert horizon with the unbreached ramparts of Mehrangarh.',
-    duration: '2–3 Days',
+    duration: '2-3 Days',
     images: imageManifest['jodhpur'] || [],
     description: 'Guarded by the imposing Mehrangarh Fort, Jodhpur presents a stunning sea of blue houses stretching out to the horizon. It offers a rugged, authentic luxury experience featuring boutique heritage hotels and spectacular desert vistas.',
     highlights: ['Mehrangarh Fort', 'Umaid Bhawan Palace', 'Jaswant Thada', 'Clock Tower'],
     history: [
       'Founded in 1459 by Rao Jodha, Jodhpur served as the warlord capital of the Marwar Kingdom. Perched atop a sheer 400-foot cliff, Mehrangarh Fort remains one of the largest and most magnificent fortifications in Asia, celebrated by Rudyard Kipling as "the work of giants."',
-      'With Dune Explorer, you experience Jodhpur from royal heights. We secure private access to the Maharaja’s personal vintage car collection at Umaid Bhawan, host private sundowners overlooking the blue-washed brahmin rooftops, and take you into Bishnoi tribal sanctuaries for wildlife encounters.'
+      'With Dune Explorer, you experience Jodhpur from royal heights. We secure private access to the Maharaja\'s personal vintage car collection at Umaid Bhawan, host private sundowners overlooking the blue-washed brahmin rooftops, and take you into Bishnoi tribal sanctuaries for wildlife encounters.'
     ],
     luxuryHotels: [
       {
         name: 'Umaid Bhawan Palace (Taj)',
-        tag: 'One of the World’s Largest Private Royal Residences',
+        tag: 'One of the World\'s Largest Private Royal Residences',
         description: 'Built between 1928 and 1943 by Maharaja Umaid Singh, this golden-yellow sandstone art deco palace is still home to the Maharaja of Jodhpur, offering unmatched royal splendor and subterranean zodiac pools.',
-        features: ['Historic Royal Art Deco Suites', 'Subterranean Zodiac Swimming Pool', 'Maharaja’s Vintage Car Collection', 'Royal Butler Service']
+        features: ['Historic Royal Art Deco Suites', 'Subterranean Zodiac Swimming Pool', 'Maharaja\'s Vintage Car Collection', 'Royal Butler Service']
       },
       {
         name: 'RAAS Jodhpur',
         tag: 'Boutique Luxury Haveli under Mehrangarh Ramparts',
-        description: 'Jodhpur’s first boutique hotel, seamlessly merging an 18th-century Rajput haveli with sleek contemporary red-sandstone architecture directly beneath the illuminated cliffs of Mehrangarh Fort.',
+        description: 'Jodhpur\'s first boutique hotel, seamlessly merging an 18th-century Rajput haveli with sleek contemporary red-sandstone architecture directly beneath the illuminated cliffs of Mehrangarh Fort.',
         features: ['Unobstructed Views of Mehrangarh Fort', 'Heated Outdoor Swimming Pool', 'Darikhana Rooftop Dining', 'Spa with Organic Forest Essentials']
       },
       {
@@ -225,7 +225,7 @@ export const destinationsList = [
       fleet: 'Private Chauffeur Mercedes-Benz / Luxury Toyota Innova Crysta & Open 4x4 Vintage Jeeps',
       chauffeur: 'Expert local royal chauffeur fluent in highway navigation and narrow blue city routes.',
       transfers: 'VIP pickup at Jodhpur Airport (JDH) or Railway Station with luggage porterage and escort.',
-      comfort: 'Complimentary high-speed in-cabin Wi-Fi, refreshments, cold towels, and seamless transit between fort, palaces, and desert.'
+      comfort: 'Complimentary high-speed in-cabin Wi-Fi, refreshments, cold towels, and direct transit between fort, palaces, and desert.'
     },
     bespokeLuxury: [
       {
@@ -247,9 +247,9 @@ export const destinationsList = [
     ],
     favoritePlaces: [
       'Jaswant Thada (The milky white marble cenotaph glowing in morning light)',
-      'Navchowkiya Blue Alleys (Vibrant photo walks through indigo-tinted houses)',
+      'Navchowkiya Blue Alleys (colorful photo walks through indigo-tinted houses)',
       'Toorji Ka Jhalra (Restored 18th-century stepwell surrounded by artisan cafes)',
-      'Sardar Market Clock Tower (Vibrant spices, handicrafts, and royal textiles)'
+      'Sardar Market Clock Tower (colorful spices, handicrafts, and royal textiles)'
     ],
     uniqueness: {
       title: 'The Unconquered Fortress of the Blue Kingdom',
@@ -260,7 +260,7 @@ export const destinationsList = [
         day: 'Day 1',
         title: 'Arrival in the Sun City & Umaid Bhawan Palace',
         morning: 'Airport arrival, private luxury chauffeur greeting, and transfer to your palace hotel.',
-        afternoon: 'Private walkthrough of Umaid Bhawan Palace museum and the Maharaja’s personal vintage car garage.',
+        afternoon: 'Private walkthrough of Umaid Bhawan Palace museum and the Maharaja\'s personal vintage car garage.',
         evening: 'Rooftop cocktail reception at RAAS overlooking the dramatic illuminated cliffs of Mehrangarh Fort.'
       },
       {
@@ -284,19 +284,19 @@ export const destinationsList = [
     name: 'Jaisalmer',
     subtitle: 'The Golden City',
     heroSubtitle: 'Rising like a golden mirage from the heart of the Great Thar Desert.',
-    duration: '2–3 Days',
+    duration: '2-3 Days',
     images: imageManifest['jaisalmer'] || [],
     description: 'Rising from the heart of the Thar Desert like a golden mirage, Jaisalmer features a living fort, ornate sandstone havelis, and expansive sand dunes. Immerse yourself in premium desert safaris and secluded luxury camps under the stars.',
     highlights: ['Jaisalmer Fort', 'Sam Sand Dunes', 'Patwon Ki Haveli', 'Gadisar Lake'],
     history: [
-      'Founded in 1156 AD by the Rajput ruler Rawal Jaisal, Jaisalmer grew rich as a crucial caravan oasis along the historic Silk Road. Its golden yellow Jurassic sandstone walls earned it the title of the Golden City, housing the world’s only surviving living medieval fort where families still reside inside.',
+      'Founded in 1156 AD by the Rajput ruler Rawal Jaisal, Jaisalmer grew rich as a key caravan oasis along the historic Silk Road. Its golden yellow Jurassic sandstone walls earned it the title of the Golden City, housing the world\'s only surviving living medieval fort where families still reside inside.',
       'Dune Explorer delivers an authentic, ultra-exclusive desert experience. We bypass the commercial tourist camps, bringing you to secluded private dune setups with handwoven carpets, personal camel grooms, gourmet candlelight multi-course dining, and private performances by generational Kalbelia and Manganiyar musicians under a canopy of millions of desert stars.'
     ],
     luxuryHotels: [
       {
         name: 'Suryagarh Jaisalmer',
         tag: 'Boutique Fortress of Extravagant Desert Luxury',
-        description: 'A newly constructed sandstone citadel recreating the grandeur of ancient Rajput forts, featuring indoor heated swimming pools, peacocks, camel expeditions, and world-class spa pampering.',
+        description: 'A newly constructed sandstone citadel recreating the grandeur of ancient Rajput forts, featuring indoor heated swimming pools, peacocks, camel expeditions, and flagship spa pampering.',
         features: ['Thar Desert Haveli Suites', 'Rait Desert Spa Treatments', 'Breakfast with Peacocks', 'Halwai Breakfast Tradition']
       },
       {
@@ -343,7 +343,7 @@ export const destinationsList = [
       'Bada Bagh Cenotaphs (Golden sandstone royal cenotaphs glowing against desert sunsets)'
     ],
     uniqueness: {
-      title: 'The World’s Only Living Medieval Sandstone Fortress',
+      title: 'The World\'s Only Living Medieval Sandstone Fortress',
       description: 'Sonar Qila (The Golden Fort) is home to over 4,000 residents living within 800-year-old bastions constructed entirely without mortar, interlocking through stone masonry alone.'
     },
     itinerary: [
@@ -375,13 +375,13 @@ export const destinationsList = [
     name: 'Ranthambore',
     subtitle: 'The Wild Frontier',
     heroSubtitle: 'Where wild Royal Bengal Tigers rule amidst 10th-century jungle fort ruins.',
-    duration: '2–3 Days',
+    duration: '2-3 Days',
     images: imageManifest['ranthambore'] || [],
     description: 'Once the private hunting ground of the Maharajas, Ranthambore National Park is now one of the best places in the world to spot majestic Bengal tigers in the wild. Experience the thrill of the jungle while staying in high-end luxury tented camps.',
     highlights: ['Tiger Safari', 'Ranthambore Fort', 'Padam Talao', 'Trinetra Ganesh Temple'],
     history: [
       'Originally the private royal game preserve of the Maharajas of Jaipur, Ranthambore was declared a wildlife sanctuary in 1955 and later became a premier Project Tiger reserve in 1973. Crowning the park is the 10th-century UNESCO World Heritage Ranthambore Fort, where ancient temples and cenotaphs overlook the forest below.',
-      'Dune Explorer organizes exclusive private safaris in custom open-top 4x4 Maruti Gypsys accompanied by veteran master trackers and naturalists. With our intimate knowledge of tiger zones and movement corridors, our guests enjoy world-class wildlife viewing with maximum comfort and safety.'
+      'Dune Explorer organizes exclusive private safaris in custom open-top 4x4 Maruti Gypsys accompanied by veteran master trackers and naturalists. With our intimate knowledge of tiger zones and movement corridors, our guests enjoy flagship wildlife viewing with maximum comfort and safety.'
     ],
     luxuryHotels: [
       {
@@ -392,7 +392,7 @@ export const destinationsList = [
       },
       {
         name: 'The Oberoi Vanyavilas Wildlife Resort',
-        tag: 'India’s Premier Luxury Jungle Resort',
+        tag: 'India\'s Premier Luxury Jungle Resort',
         description: 'Set on 20 acres of landscaped gardens with private luxury tents featuring four-poster beds, freestanding clawfoot tubs, private walled gardens, and observation towers.',
         features: ['Luxury Tents with Private Walled Gardens', 'Observation Tower for Stargazing', 'Elephant Feeding Walks', 'Ayurvedic Jungle Spa']
       },
@@ -434,7 +434,7 @@ export const destinationsList = [
       'Trinetra Ganesh Temple (Ancient 3-eyed Lord Ganesha shrine inside the fort)'
     ],
     uniqueness: {
-      title: 'The World’s Only Park Where Tigers Prowl Ancient Fortresses',
+      title: 'The World\'s Only Park Where Tigers Prowl Ancient Fortresses',
       description: 'Ranthambore is the only habitat on earth where wild Bengal tigers walk beneath 1,000-year-old crumbling Rajput palaces, cenotaphs, and temple gateways in broad daylight.'
     },
     itinerary: [
@@ -467,10 +467,10 @@ export const destinationsList = [
     heroSubtitle: 'A sacred desert lake town of 500 temples, royal ghats, and mystic serenity.',
     duration: '2 Days',
     images: imageManifest['pushkar'] || [],
-    description: 'A holy town wrapping around a sacred lake, Pushkar is famous for its hundreds of temples and the annual Camel Fair. Enjoy a serene, spiritually rich atmosphere infused with vibrant culture and luxury boutique stays.',
+    description: 'A holy town wrapping around a sacred lake, Pushkar is famous for its hundreds of temples and the annual Camel Fair. Enjoy a serene, spiritually rich atmosphere infused with colorful culture and luxury boutique stays.',
     highlights: ['Pushkar Lake', 'Brahma Temple', 'Pushkar Camel Fair', 'Savitri Temple'],
     history: [
-      'According to Hindu mythology, Lord Brahma, the creator of the universe, dropped a sacred lotus flower from the heavens; where the petals fell, the sacred Pushkar Lake was formed. Pushkar is one of the oldest existing towns in India and home to one of the world’s very few consecrated temples dedicated to Lord Brahma.',
+      'According to Hindu mythology, Lord Brahma, the creator of the universe, dropped a sacred lotus flower from the heavens; where the petals fell, the sacred Pushkar Lake was formed. Pushkar is one of the oldest existing towns in India and home to one of the world\'s very few consecrated temples dedicated to Lord Brahma.',
       'Dune Explorer reveals the refined, peaceful, and poetic side of Pushkar. We arrange private royal priest (purohit) blessing ceremonies by the sacred waters, sunset camel rides into pristine rural rose valleys, and boutique heritage stays away from the crowded pilgrim thoroughfares.'
     ],
     luxuryHotels: [
@@ -495,7 +495,7 @@ export const destinationsList = [
     ],
     transportation: {
       fleet: 'Private Chauffeur-Driven Mercedes-Benz / Luxury Toyota Innova Crysta',
-      chauffeur: 'Experienced private royal highway chauffeur for seamless transfers from Jaipur (approx. 2.5 hrs) or Jodhpur.',
+      chauffeur: 'Experienced private royal highway chauffeur for direct transfers from Jaipur (approx. 2.5 hrs) or Jodhpur.',
       transfers: 'Direct pickup from Ajmer Railway Station (AJM) or Jaipur International Airport with door-to-door escort.',
       comfort: 'Complimentary high-speed in-cabin Wi-Fi, chilled mineral water, regional rose water refreshments, and baggage service.'
     },
@@ -524,7 +524,7 @@ export const destinationsList = [
       'Pushkar Old Bazaar (Renowned for silver jewelry, camel leather crafts, and rose attars)'
     ],
     uniqueness: {
-      title: 'The World’s Most Sacred Temple to Lord Brahma',
+      title: 'The World\'s Most Sacred Temple to Lord Brahma',
       description: 'While thousands of temples honor other deities, Pushkar holds the primary and most revered temple to the Creator of the Universe, set around a timeless desert lake.'
     },
     itinerary: [

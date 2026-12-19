@@ -21,6 +21,9 @@
   RewriteRule . /index.html [L]
 </IfModule>
 
+# UTF-8 default encoding for plain-text endpoints (llms.txt, robots.txt)
+AddDefaultCharset UTF-8
+
 # Security and caching headers
 <IfModule mod_headers.c>
   # Cache static assets

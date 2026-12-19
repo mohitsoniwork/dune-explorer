@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { getRouteMeta } from '../data/routeMeta';
@@ -51,29 +52,29 @@ const Stories = () => {
               There are journeys that take you to new places, and then there are journeys that change the way you see the world. Dune Explorer was born from the second kind.
             </p>
             <p>
-              Growing up in Rajasthan, I was surrounded by magnificent forts, timeless palaces, vibrant markets, colourful festivals, and stories that had been passed down through generations. To me, these weren’t just tourist attractions; they were part of everyday life. As I travelled across different parts of India, I realized that every destination had its own soul, its own people, and its own story waiting to be discovered.
+              Growing up in Rajasthan, I was surrounded by historic forts, heritage palaces, colourful bazaars, seasonal festivals, and stories passed down through generations. To me, these were not tourist stops; they were part of everyday life. Travelling across India showed me every destination holds its own character and people worth knowing.
             </p>
             <p>
-              What inspired me most wasn’t simply travelling; it was witnessing the joy on people’s faces when they experienced a place in a way they never expected. A quiet sunrise over the Aravalli Hills. A conversation with a local artisan whose family had practised the same craft for generations. The silence of the Thar Desert beneath a sky full of stars. A family sharing traditional Rajasthani cuisine with guests from halfway across the world. Those moments cannot be found in guidebooks; they become memories that stay with you forever.
+              What inspired me most was not simply moving between places; it was seeing guests experience Rajasthan in ways no guidebook prepares them for. A quiet sunrise over <Link to="/destination/pushkar">Pushkar</Link> and the Aravalli Hills. Talking with a <Link to="/styles/local">local artisan</Link> whose family has practised block printing for generations, or visiting <Link to="/styles/village">rural Rajasthan villages</Link>. Silence in the Thar Desert on our <Link to="/experience/4">desert adventures</Link>.
             </p>
 
             <blockquote className="stories-quote">
-              That’s why I created Dune Explorer.
+              That is why I created Dune Explorer.
               <br />
-              Not to sell holidays, but to create journeys that people remember for the rest of their lives.
+              To craft private Rajasthan journeys guests remember for the rest of their lives.
             </blockquote>
 
             <p>
-              Every itinerary we design is personal. Every recommendation is carefully chosen. Every hotel, every local experience, every heritage walk, every wildlife safari, and every hidden gem is selected with one purpose: to help our guests experience India as more than just visitors.
+              Every itinerary we design is personal. Every palace hotel, <Link to="/experience/6">heritage fort tour</Link>, <Link to="/experience/5">wildlife safari</Link>, and <Link to="/styles/heritage">architectural walk</Link> is chosen so you experience India with genuine depth.
             </p>
             <p>
-              We believe luxury is not only about staying in beautiful hotels or travelling in comfort. True luxury is having the freedom to experience a destination without worrying about the details. It’s watching the sunrise at the Taj Mahal before the crowds arrive. It’s sharing stories with local communities, dining in centuries-old palaces, spotting a leopard in the wild, or discovering a quiet street that isn’t found on most travel maps.
+              True luxury means having the freedom to experience a destination without logistics getting in the way: sunrise at the Taj Mahal before crowds arrive, <Link to="/experience/7">private palace escapes</Link>, or tracking leopards in <Link to="/styles/wildlife">Rajasthan wilderness reserves</Link>.
             </p>
             <p className="stories-emphasis">
               These are the experiences that become lifelong memories.
             </p>
             <p>
-              But Dune Explorer is about more than our story: it is about yours.
+              Dune Explorer is built around your story as much as ours: explore our <Link to="/experiences">curated experiences</Link> or <Link to="/plan-journey">start planning your route</Link>.
             </p>
             <p>
               Every traveller who joins us brings a different dream, a different perspective, and a different reason for exploring India. From celebrating a honeymoon or travelling with family to seeking wilderness safaris or fulfilling a lifelong ambition, your journey becomes part of the Dune Explorer story.
@@ -83,7 +84,7 @@ const Stories = () => {
             </p>
 
             <blockquote className="stories-quote stories-quote-final">
-              Because at the end of every journey, we don’t remember the number of kilometres we travelled or the hotels we stayed in.
+              Because at the end of every journey, we don't remember the number of kilometres we travelled or the hotels we stayed in.
               <br /><br />
               We remember the people we met, the stories we heard, the places that touched our hearts, and the memories that changed us forever.
             </blockquote>
@@ -142,7 +143,7 @@ const Stories = () => {
           >
             <p>Welcome to the Dune Explorer family.</p>
             <p className="stories-closing-cta">
-              Let’s build a community of travellers who believe that the best journeys aren’t measured by destinations, but by the experiences they create.
+              Let's build a community of travellers who believe that the best journeys aren't measured by destinations, but by the experiences they create.
             </p>
             <div className="stories-closing-brand">
               <strong>Dune Explorer</strong>

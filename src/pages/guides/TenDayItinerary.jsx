@@ -8,8 +8,8 @@ import './GuidePages.css';
 
 const daysData = [
   {
-    days: 'Day 1 – 2',
-    destination: 'Jaipur — The Royal Pink City',
+    days: 'Day 1 - 2',
+    destination: 'Jaipur - The Royal Pink City',
     travelTime: 'Arrive via Delhi (4.5h private drive or 45min flight)',
     hotel: 'Rambagh Palace / The Oberoi Rajvilas / Samode Haveli',
     highlights: [
@@ -21,8 +21,8 @@ const daysData = [
     ],
   },
   {
-    days: 'Day 3 – 4',
-    destination: 'Jodhpur — The Sun & Blue City',
+    days: 'Day 3 - 4',
+    destination: 'Jodhpur - The Sun & Blue City',
     travelTime: 'Jaipur to Jodhpur (5.5h scenic private chauffeur drive via Pushkar)',
     hotel: 'Umaid Bhawan Palace / RAAS Jodhpur / Rohet Garh',
     highlights: [
@@ -34,13 +34,13 @@ const daysData = [
     ],
   },
   {
-    days: 'Day 5 – 6',
-    destination: 'Jaisalmer — The Thar Desert & Golden Citadel',
+    days: 'Day 5 - 6',
+    destination: 'Jaisalmer - The Thar Desert & Golden Citadel',
     travelTime: 'Jodhpur to Jaisalmer (4.5h smooth highway drive across the arid frontier)',
-    hotel: 'The Serai (Relais & Châteaux) / Suryagarh / Jaisalmer Luxury Camp',
+    hotel: 'The Serai (Relais & Chateaux) / Suryagarh / Jaisalmer Luxury Camp',
     highlights: [
       'Explore the living 12th-century Golden Fort, where royal descendants still reside',
-      'Admire intricately carved yellow sandstone havelis (Patwon Ki Haveli)',
+      'Admire fine yellow sandstone carving at Patwon Ki Haveli',
       'Private sunset camel trek to isolated pristine desert dunes away from commercial camps',
       'Tented desert luxury under star-studded skies with live Manganiyar folk music and bonfire banquet',
       'Morning desert silence meditation and wildlife spotting (Chinkara gazelles and desert foxes)',
@@ -59,8 +59,8 @@ const daysData = [
     ],
   },
   {
-    days: 'Day 8 – 9',
-    destination: 'Udaipur — The Venice of the East & City of Lakes',
+    days: 'Day 8 - 9',
+    destination: 'Udaipur - The Venice of the East & City of Lakes',
     travelTime: 'Ranakpur to Udaipur (2h picturesque mountain drive)',
     hotel: 'Taj Lake Palace / The Oberoi Udaivilas / The Leela Palace Udaipur',
     highlights: [
@@ -74,7 +74,7 @@ const daysData = [
   {
     days: 'Day 10',
     destination: 'Udaipur Departure',
-    travelTime: 'Transfer to Udaipur Airport (UDR) — 40 mins',
+    travelTime: 'Transfer to Udaipur Airport (UDR) - 40 mins',
     hotel: 'Departure Day',
     highlights: [
       'Leisurely lakeside breakfast watching morning reflections over Lake Pichola',
@@ -87,7 +87,7 @@ const daysData = [
 const itineraryFaqs = [
   {
     q: 'Can this 10-day itinerary be reversed (starting in Udaipur and ending in Jaipur)?',
-    a: 'Absolutely. Starting in Udaipur and concluding in Jaipur or Delhi works seamlessly. Flights from Delhi and Mumbai connect daily to both Jaipur (JAI) and Udaipur (UDR). Reversing the route allows you to finish your trip closer to Delhi if connecting directly to an international flight.',
+    a: 'Yes. Starting in Udaipur and concluding in Jaipur or Delhi works just as well. Daily flights from Delhi and Mumbai connect to both Jaipur (JAI) and Udaipur (UDR), so finishing in Jaipur places you 4.5 hours from Delhi international departures.',
   },
   {
     q: 'How long are the drives between cities, and are the roads comfortable?',
@@ -145,7 +145,7 @@ const TenDayItinerary = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>10 Day Itinerary</span>
           </div>
@@ -162,10 +162,32 @@ const TenDayItinerary = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                Rajasthan is vast, spanning over 342,000 square kilometres of historic desert kingdoms. A well-planned 10-day itinerary allows you to immerse yourself in the Pink City of Jaipur, the blue streets of Jodhpur, the golden sands of Jaisalmer, and the romantic lake palaces of Udaipur without feeling rushed.
+                Our flagship 10-day luxury Rajasthan itinerary covers 5 core stops by private Toyota Innova Crysta chauffeur: <Link to="/destination/jaipur">Jaipur</Link> (Days 1-2), <Link to="/destination/jodhpur">Jodhpur</Link> (Days 3-4), <Link to="/destination/jaisalmer">Jaisalmer desert camps</Link> (Days 5-6), Ranakpur (Day 7), and <Link to="/destination/udaipur">Udaipur lake palaces</Link> (Days 8-10). <Link to="/plan-journey">Customize this route for your travel dates</Link>.
               </p>
 
-              <h2>The Route Overview: Golden Triangle to Lake Palaces</h2>
+              <h2>What is the best 10-day luxury Rajasthan route?</h2>
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Days</th>
+                      <th scope="col">Destination</th>
+                      <th scope="col">Private Drive Time</th>
+                      <th scope="col">Flagship Stays</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {daysData.map((row) => (
+                      <tr key={row.days}>
+                        <td><strong>{row.days}</strong></td>
+                        <td>{row.destination}</td>
+                        <td>{row.travelTime}</td>
+                        <td>{row.hotel}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', margin: '1.2rem 0 1.8rem' }}>
                 <span className="pill" style={{ background: 'rgba(79, 14, 14, 0.08)', color: 'var(--color-oxblood)', border: '1px solid rgba(79, 14, 14, 0.2)', fontWeight: 600 }}>Jaipur (2 Nights)</span>
                 <span style={{ alignSelf: 'center', color: '#8A5A2B', fontWeight: 700 }}>&rarr;</span>
@@ -222,7 +244,7 @@ const TenDayItinerary = () => {
               <div className="guide-callout">
                 <h4>Flexible En-Route Stops</h4>
                 <p>
-                  Having a private chauffeur means you can spontaneously stop for authentic masala chai at a roadside clay stall, pause to photograph peacock sanctuaries in rural fields, or explore hidden stepwells that tour buses bypass entirely.
+                  Having a private chauffeur means you can stop at <Link to="/destination/pushkar">sacred Lake Pushkar</Link> between Jaipur and Jodhpur, meet artisans for <Link to="/styles/local">authentic local experiences</Link>, plan a secluded <Link to="/experience/2">Jaisalmer desert safari</Link>, or reserve <Link to="/experience/4">private Thar Desert adventures</Link> along quiet dunes.
                 </p>
               </div>
 

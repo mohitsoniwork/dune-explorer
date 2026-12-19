@@ -33,7 +33,7 @@ const contactMethods = [
   {
     icon: <Clock size={28} aria-hidden="true" />,
     title: 'Working Hours',
-    lines: ['Mon – Sat', '9:00 AM – 7:00 PM IST'],
+    lines: ['Mon - Sat', '9:00 AM - 7:00 PM IST'],
   },
 ];
 
@@ -59,7 +59,7 @@ const Contact = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          <h1>Let’s Plan Your Rajasthan Journey</h1>
+          <h1>Let's Plan Your Rajasthan Journey</h1>
           <p className="contact-tagline">
             Reach out and our travel experts will craft a journey as unique as you.
           </p>

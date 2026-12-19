@@ -1,0 +1,760 @@
+import { destinationsList } from './destinations.js';
+import { experiencesData } from './experiences.js';
+import { travelStylesData } from './travelStyles.js';
+
+export const BRAND_FACTS = {
+  name: 'Dune Explorer',
+  url: 'https://duneexplorer.com',
+  email: 'info@duneexplorer.com',
+  phone: '+91 63750 60566',
+  city: 'Jaipur',
+  region: 'Rajasthan',
+  country: 'India',
+  yearsOperating: '20+',
+  responseWindow: '24 hours',
+  destinationsCount: destinationsList.length,
+  experiencesCount: experiencesData.length,
+  stylesCount: Object.keys(travelStylesData).length,
+};
+
+export const ROUTE_SEO_SNAPSHOTS = {
+  '': {
+    h1: 'Luxury Rajasthan Tours and Tailored Private Holidays',
+    lead: `Dune Explorer is a family-run luxury tour operator in Jaipur with ${BRAND_FACTS.yearsOperating} years on the ground across Rajasthan. We arrange private palace hotel stays, Thar Desert camps, tiger safaris, and Toyota Innova Crysta chauffeurs across ${BRAND_FACTS.destinationsCount} destinations, with custom quotes delivered in ${BRAND_FACTS.responseWindow}.`,
+    links: [
+      { label: 'Explore 6 luxury Rajasthan destinations', to: '/destinations' },
+      { label: 'Browse 7 curated Rajasthan experiences', to: '/experiences' },
+      { label: 'Compare Rajasthan luxury tour costs ($360 to $1,400+/day)', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Read the 10-day luxury Rajasthan itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
+      { label: 'Request a custom itinerary in 24 hours', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Dune Explorer Rajasthan Private Tour Tiers and Daily Rates (USD)',
+      headers: ['Tier', 'Daily Rate (Per Person)', 'Included Stays & Transport', 'Recommended Route'],
+      rows: [
+        [
+          'Boutique Heritage Luxury',
+          '$360 - $540 / day',
+          '4-star & 5-star heritage havelis, private AC SUV, licensed city guides, Jaisalmer desert camp',
+          '/destinations',
+        ],
+        [
+          'Grand Royal Palace Tier',
+          '$700 - $1,100 / day',
+          'Taj Lake Palace, Rambagh Palace, Umaid Bhawan Palace, Toyota Innova Crysta/Fortuner, Lake Pichola boat',
+          '/rajasthan-palace-hotel-itinerary',
+        ],
+        [
+          'Ultra-Bespoke Signature',
+          '$1,400+ / day',
+          'Royal Suites, Aman-i-Khas or SUJAN Jawai tented safaris, Jaipur sunrise balloon, 24/7 concierge',
+          '/luxury-rajasthan-tour-cost',
+        ],
+      ],
+    },
+    faqs: [
+      {
+        q: 'How much does a private luxury Rajasthan tour cost with Dune Explorer?',
+        a: 'Private custom Rajasthan tours range from $360 to $540 per person per day for Boutique Heritage Luxury, $700 to $1,100 per person per day for Grand Royal Palace stays (Taj and Oberoi properties), and $1,400+ per day for Ultra-Bespoke Signature suites and safaris.',
+      },
+      {
+        q: 'How do I book a custom Rajasthan itinerary?',
+        a: 'Submit your preferred travel dates, group size, and destinations on /plan-journey or contact +91 63750 60566. Our Jaipur specialists return an itemized itinerary and quote within 24 hours with zero obligation.',
+      },
+      {
+        q: 'Does Dune Explorer work through third-party agencies or operate directly?',
+        a: 'Dune Explorer operates directly on the ground from Jaipur, Rajasthan, giving international guests direct access to palace hotel rates, vetted English-speaking chauffeurs, and licensed local historians without overseas agency markups.',
+      },
+    ],
+  },
+
+  destinations: {
+    h1: 'Luxury Rajasthan Destinations and Golden Triangle Stays',
+    lead: `Our private Rajasthan circuits cover ${BRAND_FACTS.destinationsCount} core royal hubs: Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, and Pushkar. Every destination route includes a private air-conditioned Toyota Innova Crysta or Fortuner, vetted palace or boutique stays, and licensed regional guides.`,
+    links: [
+      { label: 'Jaipur luxury palace stays & Amber Fort', to: '/destination/jaipur' },
+      { label: 'Udaipur Lake Pichola palace hotels', to: '/destination/udaipur' },
+      { label: 'Jodhpur Mehrangarh Fort & Blue City', to: '/destination/jodhpur' },
+      { label: 'Jaisalmer Golden Fort & Thar Desert camps', to: '/destination/jaisalmer' },
+      { label: 'Ranthambore private Bengal tiger safaris', to: '/destination/ranthambore' },
+      { label: 'Plan a multi-city Rajasthan route', to: '/plan-journey' },
+    ],
+    table: {
+      caption: '6 Core Rajasthan Destinations by Stay Duration and Landmark Hotels',
+      headers: ['Destination', 'Recommended Stay', 'Signature Landmarks', 'Featured Luxury Properties'],
+      rows: destinationsList.map((d) => [
+        `${d.name} (${d.subtitle})`,
+        d.duration,
+        d.highlights.join(', '),
+        d.luxuryHotels.map((h) => h.name).join(', '),
+      ]),
+    },
+    faqs: [
+      {
+        q: 'Which Rajasthan cities are best for a first 10-day trip?',
+        a: 'First-time visitors typically combine Jaipur (3-4 days), Jodhpur (2-3 days), Jaisalmer (2-3 days), and Udaipur (3-4 days), optionally adding 2 days in Ranthambore for Bengal tiger safaris.',
+      },
+      {
+        q: 'Are transfers between Jaipur, Jodhpur, Jaisalmer, and Udaipur included?',
+        a: 'Yes. Every multi-city itinerary includes a dedicated air-conditioned SUV (Toyota Innova Crysta or Fortuner), highway tolls, state permits, fuel, and vetted driver accommodation.',
+      },
+    ],
+  },
+
+  experiences: {
+    h1: 'Private Rajasthan Experiences, Desert Camps and Tiger Safaris',
+    lead: `Dune Explorer curates ${BRAND_FACTS.experiencesCount} signature Rajasthan experiences across royal palaces, Thar Desert dunes, and Ranthambore wildlife reserves. All safaris, Lake Pichola solar-boat charters, and heritage walks are arranged privately for your party.`,
+    links: [
+      { label: 'Royal Jaipur heritage experience (3 Days)', to: '/experience/1' },
+      { label: 'Jaisalmer Desert Safari experience (2 Days)', to: '/experience/2' },
+      { label: 'Udaipur Luxury & Wellness experience (4 Days)', to: '/experience/3' },
+      { label: 'Ranthambore Wildlife & Safari', to: '/experience/5' },
+      { label: 'Customize your private experiences', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Curated Private Rajasthan Experiences by Category and Duration',
+      headers: ['Experience', 'Category', 'Duration', 'Highlights'],
+      rows: experiencesData.map((e) => [
+        e.title,
+        e.type,
+        e.duration,
+        (e.mustExperience || []).slice(0, 4).join(', '),
+      ]),
+    },
+    faqs: [
+      {
+        q: 'Are Rajasthan desert camps and tiger safaris private or shared?',
+        a: 'Dune Explorer books private 4x4 Gypsy jeeps in Ranthambore (never 20-seat Canter buses) and private secluded desert camp experiences in Khuri and Bherwa away from crowded commercial Sam Sand Dunes camps.',
+      },
+    ],
+  },
+
+  'plan-journey': {
+    h1: 'Plan Your Custom Rajasthan Itinerary in 24 Hours',
+    lead: 'Request a custom private Rajasthan itinerary from our Jaipur specialists and receive an itemized day-by-day route and quote within 24 hours. Every proposal pairs handpicked heritage or palace hotels with a dedicated English-speaking chauffeur and licensed local historians.',
+    links: [
+      { label: 'View transparent daily tour cost tiers', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Browse the 6 destinations', to: '/destinations' },
+      { label: 'Check the best month to visit Rajasthan', to: '/best-time-to-visit-rajasthan' },
+      { label: 'Contact our concierge directly', to: '/contact' },
+    ],
+    table: {
+      caption: 'How Our 4-Step Bespoke Rajasthan Planning Process Works',
+      headers: ['Step', 'What You Share', 'What Dune Explorer Delivers', 'Timeline'],
+      rows: [
+        ['1. Trip Brief', 'Travel dates, group size, pace, hotel tier', 'Assigned senior specialist in Jaipur', 'Same day'],
+        ['2. Route & Quote', 'Preferred cities, wildlife or desert interests', 'Day-by-day itinerary & itemized USD quote', 'Within 24 hours'],
+        ['3. Refinements', 'Hotel swaps, pacing, anniversary/honeymoon notes', 'Updated room categories & private permits', 'Flexible revisions'],
+        ['4. Confirmation', 'Deposit per Payment Policy', 'Guaranteed suites, Ranthambore permits & chauffeur', 'Upon approval'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Do I have to pay to receive a custom Rajasthan itinerary and quote?',
+        a: 'No. Requesting a personalized itinerary on /plan-journey is complimentary, and no deposit is collected until you approve the final route and hotel selection.',
+      },
+    ],
+  },
+
+  guides: {
+    h1: 'Luxury Rajasthan Travel Guides, Itineraries and Cost Breakdowns',
+    lead: 'Explore 13 detailed Rajasthan planning guides written by our Jaipur-based team: transparent daily tour pricing, palace hotel comparisons, Ranthambore tiger safari zone rules, Jaisalmer desert glamping advice, luxury train comparisons, and country-specific flight guides for the US, UK, Australia, and Japan.',
+    links: [
+      { label: '10-Day Luxury Rajasthan Itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
+      { label: 'Luxury Rajasthan Tour Cost Guide', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Best Time to Visit Rajasthan', to: '/best-time-to-visit-rajasthan' },
+      { label: 'Best Palace Hotels in Rajasthan', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: 'Plan a Custom Journey', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Complete Rajasthan Luxury Travel Guide Directory',
+      headers: ['Guide Topic', 'Key Decisions Covered', 'Target Travelers'],
+      rows: [
+        ['10-Day Luxury Rajasthan Itinerary', 'Delhi/Jaipur -> Jodhpur -> Jaisalmer -> Ranakpur -> Udaipur route', 'First-time visitors'],
+        ['Luxury Rajasthan Tour Cost', '3 tiers from $360/day to $1,400+/day + hotel & guide breakdown', 'Budget planners'],
+        ['Best Time to Visit Rajasthan', 'Month-by-month weather, Ranthambore openings & festival dates', 'Seasonal planners'],
+        ['Palace Hotels Guide', 'Taj Lake Palace, Rambagh Palace, Umaid Bhawan, Suryagarh rates', 'Heritage stay guests'],
+        ['Ranthambore Tiger Safari Guide', 'Zones 1-10, Oct-Jun season, Aman-i-Khas & Oberoi Vanyavilas', 'Wildlife travelers'],
+        ['Country Packages (US, UK, AU, JP)', 'Non-stop flights, Indian e-Visa, USD/local currency planning', 'International guests'],
+      ],
+    },
+  },
+
+  'luxury-rajasthan-tour-cost': {
+    h1: 'How Much Does a Luxury Rajasthan Tour Cost Per Person?',
+    lead: 'A private luxury Rajasthan tour costs $360 to $540 per person per day for restored boutique heritage havelis, $700 to $1,100 per person per day for Grand Royal Palace stays (Taj and Oberoi properties), and $1,400+ per day for ultra-bespoke signature safaris and suites.',
+    offerRange: { lowPrice: '360', highPrice: '1400', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour (Per Person Daily Rate)' },
+    links: [
+      { label: 'Design your custom quote', to: '/plan-journey' },
+      { label: 'Compare Rajasthan palace hotel rates', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: 'Check off-peak savings by month', to: '/best-time-to-visit-rajasthan' },
+      { label: 'Explore Jaipur, Udaipur, Jodhpur stays', to: '/destinations' },
+    ],
+    table: {
+      caption: 'Luxury Rajasthan Cost Breakdown by Trip Component (USD)',
+      headers: ['Component', 'Budget Share', 'Typical Price Range', 'What Is Covered'],
+      rows: [
+        ['5-Star Heritage & Palace Hotels', '50% - 60%', '$250 - $1,050+ / room / night', 'Boutique heritage forts ($220-$380) to flagship palaces ($750-$1,800 peak)'],
+        ['Private Chauffeur & Luxury SUV', '15% - 20%', '$80 - $150 / vehicle / day', 'Dedicated driver, Toyota Crysta or SUV, fuel, highway tolls, permits, driver lodging'],
+        ['Private Licensed City Guides', '8% - 12%', '$50 - $100 / full day', 'Government-licensed historians in Jaipur, Jodhpur, Udaipur, Jaisalmer'],
+        ['Curated Private Experiences', '10% - 15%', '$60 - $450 / experience', 'Thar Desert glamping, Ranthambore Gypsy safari, Lake Pichola charter, ballooning'],
+        ['Monument Entries & Camera Fees', '3% - 5%', '$100 - $190 total / person', 'Amber Fort, Mehrangarh Fort, City Palaces, Jantar Mantar international tickets'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Why do luxury Rajasthan tour prices vary between October and April?',
+        a: 'October to March is peak season (20C-28C) when palace hotels charge flagship rates, especially over Christmas and New Year. Visiting in October, late February, or March delivers pleasant weather with 20-30% hotel savings.',
+      },
+      {
+        q: 'Is tipping and driver boarding included in the cost?',
+        a: 'Driver accommodation and meal allowances are 100% covered by Dune Explorer. Voluntary tipping is typically $15-$25 per day for drivers and $10-$20 per day for local guides.',
+      },
+      {
+        q: 'Can a luxury Rajasthan tour be customized to a specific budget?',
+        a: 'Yes. Many guests combine 2-3 nights at flagship palaces like Taj Lake Palace or Rambagh Palace with boutique heritage forts like Samode Palace or Rawla Narlai.',
+      },
+    ],
+  },
+
+  '10-day-luxury-rajasthan-itinerary': {
+    h1: '10-Day Luxury Rajasthan Itinerary: Cities, Hotels and Drive Times',
+    lead: 'Our flagship 10-day Rajasthan itinerary follows a 5-stop loop: Jaipur (Days 1-2), Jodhpur (Days 3-4), Jaisalmer in the Thar Desert (Days 5-6), Ranakpur and the Aravalli Hills (Day 7), and Udaipur (Days 8-10) by private Toyota Innova Crysta chauffeur.',
+    links: [
+      { label: 'Jaipur palace hotels & Amber Fort', to: '/destination/jaipur' },
+      { label: 'Jodhpur Mehrangarh Fort & Blue City', to: '/destination/jodhpur' },
+      { label: 'Jaisalmer Golden Fort & desert glamping', to: '/destination/jaisalmer' },
+      { label: 'Udaipur Lake Pichola palace hotels', to: '/destination/udaipur' },
+      { label: 'Request this 10-day route customized', to: '/plan-journey' },
+    ],
+    table: {
+      caption: '10-Day Luxury Rajasthan Day-by-Day Route Summary',
+      headers: ['Days', 'City / Region', 'Transfer Time', 'Recommended Luxury Hotels'],
+      rows: [
+        ['Day 1 - 2', 'Jaipur (Pink City)', 'Delhi to Jaipur: 4.5h drive or 45m flight', 'Rambagh Palace / Oberoi Rajvilas / Samode Haveli'],
+        ['Day 3 - 4', 'Jodhpur (Blue City)', '5.5h scenic drive via Pushkar', 'Umaid Bhawan Palace / RAAS Jodhpur / Rohet Garh'],
+        ['Day 5 - 6', 'Jaisalmer (Thar Desert)', '4.5h highway drive', 'The Serai (SUJAN) / Suryagarh / Mobile Luxury Camp'],
+        ['Day 7', 'Ranakpur & Aravalli Hills', '5h drive to Aravalli valley', 'Fateh Safari Lodge / Rawla Narlai / Mountbatten Lodge'],
+        ['Day 8 - 10', 'Udaipur (City of Lakes)', '2h mountain drive (UDR departure Day 10)', 'Taj Lake Palace / Oberoi Udaivilas / Leela Palace'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Can this 10-day itinerary run in reverse from Udaipur to Jaipur?',
+        a: 'Yes. Daily flights from Delhi and Mumbai serve both Udaipur (UDR) and Jaipur (JAI), so finishing in Jaipur puts you 4.5 hours from Delhi airport for onward international departures.',
+      },
+      {
+        q: 'Can we add Ranthambore Bengal tiger safaris to the 10-day plan?',
+        a: 'Yes. Add 2 nights in Ranthambore between Jaipur and Jodhpur as a 12-day route, or shorten Jaisalmer to keep it within 10 days.',
+      },
+    ],
+  },
+
+  'best-time-to-visit-rajasthan': {
+    h1: 'Best Time to Visit Rajasthan: Month-by-Month Weather and Safari Guide',
+    lead: 'The best months for a luxury Rajasthan tour are November and February (22C-29C sunny days, cool desert nights). Overall prime season runs October through March, April offers top Ranthambore tiger sightings with lower hotel rates, and July-September brings lush monsoon lake scenery to Udaipur.',
+    links: [
+      { label: 'Explore Ranthambore tiger safari seasons', to: '/luxury-ranthambore-tiger-safari' },
+      { label: 'Plan a Jaisalmer winter desert camp stay', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'See seasonal price changes in our cost guide', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Book your preferred dates', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Rajasthan Month-by-Month Temperatures, Season Status and Highlights',
+      headers: ['Month', 'Temp Range', 'Season Tier', 'Best For & Key Events'],
+      rows: [
+        ['October', '20C - 33C', 'Season Opening', 'Ranthambore reopens Oct 1; pleasant Jaipur & Udaipur evenings'],
+        ['November', '13C - 29C', 'Peak Luxury', 'Pushkar Camel Fair, Diwali, ideal Jaisalmer desert weather'],
+        ['December', '9C - 24C', 'Peak Luxury', 'Christmas & New Year palace galas; chilly desert nights'],
+        ['January', '8C - 22C', 'Peak Luxury', 'Jaipur Literature Festival; comfortable daytime fort walks'],
+        ['February', '11C - 26C', 'Peak Luxury', 'Jaisalmer Desert Festival & Sacred Spirit Festival; honeymoon prime'],
+        ['March', '16C - 32C', 'Spring & Festivals', 'Royal Holi in Udaipur; softer hotel rates late March'],
+        ['April', '23C - 38C', 'Shoulder Season', 'Prime Ranthambore tiger sightings & heritage resort value'],
+        ['May - June', '28C - 43C', 'Summer Heat', 'Peak waterhole tiger sightings; deep palace suite discounts'],
+        ['July - September', '24C - 34C', 'Monsoon Magic', 'Full lakes and green Aravalli hills in Udaipur (core parks closed Jul-Sep)'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'What is the single best month for a luxury Rajasthan tour?',
+        a: 'November and February offer the best balance of sunny 24C-27C days, crisp desert skies, major cultural festivals, and fewer peak holiday surcharges than Christmas week.',
+      },
+      {
+        q: 'When are Ranthambore National Park core tiger zones open?',
+        a: 'Ranthambore is open from October 1 through June 30, and closes during the July-September monsoon season.',
+      },
+    ],
+  },
+
+  'rajasthan-palace-hotel-itinerary': {
+    h1: 'Best Palace Hotels in Rajasthan: Rates, Cities and Splurge Guide',
+    lead: 'Rajasthan flagship palace hotels include Taj Lake Palace in Udaipur ($850-$1,800+/night), Rambagh Palace in Jaipur ($780-$1,750+/night), Umaid Bhawan Palace in Jodhpur ($900-$1,950+/night), and Suryagarh in Jaisalmer ($360-$850/night). Mixing flagship palaces with boutique forts optimizes both heritage atmosphere and total budget.',
+    links: [
+      { label: 'Explore Udaipur Lake Pichola stays', to: '/destination/udaipur' },
+      { label: 'Explore Jaipur palace properties', to: '/destination/jaipur' },
+      { label: 'Compare total Rajasthan trip budgets', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Request palace suite availability', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Rajasthan Landmark Palaces and Boutique Heritage Forts Comparison',
+      headers: ['Property', 'Location', 'Indicative Rate / Night', 'Signature Highlight'],
+      rows: [
+        ['Taj Lake Palace', 'Udaipur', '$850 - $1,800+', '1746 white marble floating palace reached by private boat'],
+        ['Rambagh Palace (Taj)', 'Jaipur', '$780 - $1,750+', 'Former Maharaja residence on 47 acres with Suvarna Mahal dining'],
+        ['Umaid Bhawan Palace', 'Jodhpur', '$900 - $1,950+', '105-foot Art Deco cupola, Zodiac pool & royal residence wing'],
+        ['Suryagarh', 'Jaisalmer', '$360 - $850', 'Sandstone desert fortress with Breakfast with Peacocks'],
+        ['Samode Palace', 'Near Jaipur', '$340 - $580', '475-year-old palace featuring mirrored Sheesh Mahal hall'],
+        ['Rawla Narlai', 'Near Ranakpur', '$230 - $440', '17th-century hunting lodge with 1,000-lamp stepwell dinner'],
+        ['Rohet Garh', 'Near Jodhpur', '$220 - $400', 'Ancestral Rathore estate known for culinary workshops & Marwari horses'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'How far ahead should I book peak-season palace hotel rooms?',
+        a: 'For November through January travel, flagship suites at Taj Lake Palace, Rambagh Palace, and Umaid Bhawan frequently sell out 4 to 6 months ahead.',
+      },
+      {
+        q: 'Should we mix 5-star grand palaces with boutique heritage forts?',
+        a: 'Yes. Pairing 3-4 nights in flagship palaces with 3-4 nights in countryside forts like Samode Palace or Rawla Narlai balances royal grandeur with quieter rural heritage.',
+      },
+    ],
+  },
+
+  'luxury-jaisalmer-desert-camps': {
+    h1: 'Luxury Jaisalmer Desert Camps: Private Thar Glamping vs Sam Dunes',
+    lead: 'Top luxury desert camps near Jaisalmer avoid noisy commercial camps at Sam Sand Dunes in favor of private dunes in Bherwa and Khuri: The Serai by SUJAN ($1,100-$1,950+/night), Suryagarh Desert Pavilions ($500-$990/night), and Dune Explorer Private Mobile Glamping ($360-$650/night).',
+    links: [
+      { label: 'Explore Jaisalmer Golden Fort & desert stays', to: '/destination/jaisalmer' },
+      { label: 'View our Jaisalmer Desert Safari experience', to: '/experience/2' },
+      { label: 'Include Jaisalmer in a custom itinerary', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Luxury Jaisalmer Desert Camps Comparison (Private Concessions)',
+      headers: ['Camp / Experience', 'Location', 'Indicative Rate / Night', 'Best Feature'],
+      rows: [
+        ['The Serai (SUJAN)', 'Bherwa (100-acre estate)', '$1,100 - $1,950+', 'Relais & Chateaux canvas suites with private plunge pools'],
+        ['Suryagarh Desert Pavilions', 'Chhatrayil / Thar Gateway', '$500 - $990', 'Fortress base paired with thousand-candle private dune dinners'],
+        ['Dune Explorer Private Mobile Glamping', 'Secluded Khuri dunes', '$360 - $650', 'Zero commercial crowds, en-suite tents, private chef & stargazing'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Why should luxury travelers avoid commercial Sam Sand Dunes camps?',
+        a: 'Sam Sand Dunes is crowded with noisy generators, loud music, and dune buggies. Private desert concessions in Bherwa and Khuri guarantee dark skies, desert silence, and tailored dining.',
+      },
+      {
+        q: 'How many nights are ideal in Jaisalmer?',
+        a: 'Spend 1 night exploring Jaisalmer Fort and havelis (or at Suryagarh), followed by 1 to 2 nights at a secluded Thar Desert luxury camp.',
+      },
+    ],
+  },
+
+  'luxury-ranthambore-tiger-safari': {
+    h1: 'Luxury Ranthambore Tiger Safari: Lodges, Zones 1-10 and Seasons',
+    lead: 'Ranthambore National Park runs October 1 through June 30 across Zones 1-10, with core Zones 1-5 selling out 90-120 days ahead. Dune Explorer arranges private open-top 4x4 Gypsy safaris paired with luxury tented lodges like Aman-i-Khas ($1,400-$2,300+/night), SUJAN Sher Bagh ($1,150-$2,100/night), and Oberoi Vanyavilas ($950-$1,800/night).',
+    links: [
+      { label: 'Explore Ranthambore wildlife itineraries', to: '/destination/ranthambore' },
+      { label: 'View our Wildlife & Safari experiences', to: '/experience/5' },
+      { label: 'Check monthly tiger safari weather', to: '/best-time-to-visit-rajasthan' },
+      { label: 'Reserve private Gypsy permits early', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Ranthambore Ultra-Luxury Safari Lodges and Zone Overview',
+      headers: ['Property / Zone', 'Location / Scope', 'Rate / Permit Window', 'Key Advantage'],
+      rows: [
+        ['Aman-i-Khas', 'Ranthambore Perimeter (10 tents)', '$1,400 - $2,300+ / night', 'Personal butler, stepwell dining, senior naturalists'],
+        ['SUJAN Sher Bagh', 'Ranthambore Border', '$1,150 - $2,100 / night', 'Relais & Chateaux 1920s safari camp, veteran trackers'],
+        ['Oberoi Vanyavilas', 'Sawai Madhopur (20 acres)', '$950 - $1,800 / night', 'Claw-foot tubs, private gardens, wildlife observation tower'],
+        ['Zones 1 to 5 (Core)', 'Lakes & Ranthambore Fort ruins', 'Book 90 - 120 days ahead', 'Highest historical tiger sighting concentration; private 4x4 Gypsy'],
+        ['Zones 6 to 10 (Buffer)', 'Aravalli hill valleys', 'Book 60 - 90 days ahead', 'Fewer vehicles, leopards, sloth bears, and ridge-line tigers'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'How many game drives should I book to see a Bengal tiger?',
+        a: 'Booking 3 to 4 morning and afternoon drives in a private 4x4 Gypsy with an experienced tracker maximizes sighting odds across core and buffer habitats.',
+      },
+      {
+        q: 'Why choose a private 4x4 Gypsy instead of a shared Canter?',
+        a: 'A private Gypsy seats up to 4-6 guests quietly and navigates narrow jungle tracks, whereas a Canter is an open 20-seat tourist bus with limited agility.',
+      },
+    ],
+  },
+
+  'rajasthan-luxury-honeymoon': {
+    h1: 'Luxury Rajasthan Honeymoon Itinerary: Lake Palaces and Desert Camps',
+    lead: 'An ideal luxury Rajasthan honeymoon runs 7 to 10 days across Udaipur (Taj Lake Palace sunset solar-boat cruises), the Aravalli hills or Jawai (1,000-lamp stepwell dining at Rawla Narlai), and Jaipur (Rambagh Palace & sunrise hot air ballooning), peaking October through March.',
+    links: [
+      { label: 'Explore Udaipur romantic lake palaces', to: '/destination/udaipur' },
+      { label: 'Explore Jaipur palace dining & ballooning', to: '/destination/jaipur' },
+      { label: 'Compare Rajasthan flagship palace hotels', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: 'Design your private honeymoon route', to: '/plan-journey' },
+    ],
+    table: {
+      caption: '8-Day Flagship Luxury Rajasthan Honeymoon Outline',
+      headers: ['Days', 'City / Sanctuary', 'Recommended Stay', 'Signature Couple Experience'],
+      rows: [
+        ['Day 1 - 3', 'Udaipur', 'Taj Lake Palace / Oberoi Udaivilas', 'Private sunset solar-boat charter on Lake Pichola & Sheesh Mahal dinner'],
+        ['Day 4 - 5', 'Aravalli / Jawai', 'Rawla Narlai / SUJAN Jawai', '1,000-lamp private stepwell dinner & granite-hill leopard drive'],
+        ['Day 6 - 8', 'Jaipur', 'Rambagh Palace / Oberoi Rajvilas', 'Sunrise hot air balloon over Amber Fort & royal 1135 AD courtyard dinner'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'What honeymoon privileges can Dune Explorer arrange at palaces?',
+        a: 'We coordinate floral suite turndowns, arrival celebration cakes, chilled champagne toasts, prime lakeside dining tables, and priority suite upgrade requests.',
+      },
+      {
+        q: 'What is the ideal honeymoon length in Rajasthan?',
+        a: 'Seven to ten days gives couples 2 to 3 unhurried nights per destination without consecutive long drives.',
+      },
+    ],
+  },
+
+  'palace-on-wheels-vs-royal-rajasthan': {
+    h1: 'Palace on Wheels vs Royal Rajasthan on Wheels: Luxury Train Guide',
+    lead: 'Palace on Wheels (launched 1982; $7,800-$10,800 per person for 7 nights) focuses on the traditional Rajasthan-Agra circuit including Jaisalmer dunes, while Royal Rajasthan on Wheels (2009; $8,200-$11,500) adds larger cabins, spa carriages, Khajuraho, and Varanasi. For full pace control, many travelers choose a private chauffeured palace circuit instead.',
+    links: [
+      { label: 'Compare costs with a custom private palace tour', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'See our 10-day private chauffeur itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
+      { label: 'Compare flagship Rajasthan palace hotels', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: 'Ask a specialist to compare options', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Palace on Wheels vs Royal Rajasthan on Wheels Side-by-Side',
+      headers: ['Comparison Factor', 'Palace on Wheels (1982)', 'Royal Rajasthan on Wheels (2009)'],
+      rows: [
+        ['Route (7 Nights / 8 Days)', 'Delhi - Jaipur - Ranthambore - Chittorgarh - Udaipur - Jaisalmer - Jodhpur - Bharatpur - Agra', 'Delhi - Jodhpur - Udaipur - Chittorgarh - Ranthambore - Jaipur - Khajuraho - Varanasi - Agra'],
+        ['Cabin Layout', '39 Deluxe Cabins + 2 Super Deluxe Suites, vintage Maharaja saloons', 'Larger Super Deluxe & Deluxe cabins with modern palatial interiors'],
+        ['Dining & Wellness', 'The Maharaja & The Maharani dining cars + bar lounge', 'Sheesh Mahal & Swarn Mahal restaurants + dedicated spa car'],
+        ['Indicative Peak Rate', '$7,800 - $10,800 per person (full board twin share)', '$8,200 - $11,500 per person (full board twin share)'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Why do some travelers prefer a private chauffeur palace tour over a luxury train?',
+        a: 'Trains run on fixed 7 AM group excursion schedules and involve overnight track motion, whereas a private chauffeured palace tour lets you stay 2-3 unhurried nights at Taj Lake Palace and Rambagh Palace at similar or lower cost.',
+      },
+    ],
+  },
+
+  'private-rajasthan-tour-driver-guide': {
+    h1: 'Private Driver and Guide in Rajasthan: Fleet Specs, Costs and Rules',
+    lead: 'Dune Explorer assigns one dedicated English-speaking chauffeur for your full Rajasthan loop in a Toyota Innova Crysta, Toyota Fortuner 4WD, or luxury Tempo Traveller, paired with separate government-licensed city historians in Jaipur, Jodhpur, and Udaipur. Commissioned shopping detours are strictly prohibited.',
+    links: [
+      { label: 'View full vehicle & tour cost percentages', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'See driving times in our 10-day itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
+      { label: 'Book a private chauffeured tour', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Dune Explorer Private Rajasthan Fleet Specifications',
+      headers: ['Vehicle', 'Passenger Capacity', 'Luggage Capacity', 'Best Suited For'],
+      rows: [
+        ['Toyota Innova Crysta', 'Up to 3-4 guests + driver', '3 large bags + 2 cabin bags', 'Couples & small families on paved highway circuits'],
+        ['Toyota Fortuner / Luxury SUV', 'Up to 3-4 guests + driver', '4 large bags + 3 cabin bags', 'Guests wanting higher ride clearance & 4WD desert approaches'],
+        ['Executive Tempo Traveller', 'Up to 6-10 reclining seats', 'Dedicated rear luggage bay', 'Multi-generational families & private small groups'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Does the driver stay at my hotel or arrange his own lodging?',
+        a: 'Drivers never inconvenience guests for rooms or meals; palace hotels provide chauffeur quarters or Dune Explorer covers separate vetted driver lodging and daily allowances.',
+      },
+      {
+        q: 'What are typical tipping guidelines for drivers and guides?',
+        a: 'Tipping is voluntary: roughly $15-$25 per day per party for your multi-day chauffeur and $10-$20 per full day for local city historians.',
+      },
+    ],
+  },
+
+  'luxury-rajasthan-tour-packages-usa': {
+    h1: 'Luxury Rajasthan Tour Packages for US Travelers (USD Pricing)',
+    lead: 'Direct Jaipur-based Rajasthan luxury packages for American travelers range from $3,800-$5,400 (10 days Classic Golden Triangle & Palaces) to $6,600-$9,800 (12 days Palaces & Thar Desert) and $8,500-$13,200 (14 days with Ranthambore & Jawai safaris), billed transparently in USD without US agency markups.',
+    offerRange: { lowPrice: '3800', highPrice: '13200', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour Packages for US Travelers' },
+    links: [
+      { label: 'Explore Jaipur palace options', to: '/destination/jaipur' },
+      { label: 'Explore Ranthambore tiger safaris', to: '/destination/ranthambore' },
+      { label: 'Request your custom USD proposal', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'US Traveler Luxury Rajasthan Packages (Per Person, Double Occupancy)',
+      headers: ['Package', 'Duration', 'USD Rate Range', 'Route'],
+      rows: [
+        ['Classic Golden Triangle & Palaces', '10 Days / 9 Nights', '$3,800 - $5,400', 'Delhi - Agra - Jaipur - Jodhpur - Udaipur'],
+        ['Grand Royal Palaces & Desert Sands', '12 Days / 11 Nights', '$6,600 - $9,800', 'Delhi - Jaipur - Jodhpur - Jaisalmer - Ranakpur - Udaipur'],
+        ['Royal Heritage, Palaces & Tiger Safari', '14 Days / 13 Nights', '$8,500 - $13,200', 'Delhi - Agra - Ranthambore - Jaipur - Jodhpur - Jawai - Udaipur'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Which non-stop US flights connect best to Rajasthan?',
+        a: 'Air India operates 14-16 hour non-stop flights from JFK, EWR, SFO, and ORD to Delhi (DEL), while Emirates, Qatar Airways, United, and Lufthansa connect smoothly via Dubai, Doha, Frankfurt, or Munich.',
+      },
+      {
+        q: 'How do US citizens get an Indian visa and pay invoices?',
+        a: 'US passport holders apply online for a 30-day, 1-year, or 5-year India e-Visa (typically approved in 48-72 hours). Proposals and invoices are issued in USD via wire, ACH, or major US cards.',
+      },
+    ],
+  },
+
+  'luxury-rajasthan-tour-packages-uk': {
+    h1: 'Luxury Rajasthan Tour Packages From the UK and Europe',
+    lead: 'Dune Explorer UK and European luxury Rajasthan packages range from $3,700-$5,100 (10-day Classic Heritage) to $6,400-$9,400 (12-day Grand Palaces & Desert) and $8,300-$12,800 (14-day Palaces & Tiger Safari), eliminating the 25-40% UK high-street agency markup with direct Jaipur curation.',
+    offerRange: { lowPrice: '3700', highPrice: '12800', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour Packages from UK & Europe' },
+    links: [
+      { label: 'Explore Udaipur & Lake Pichola palaces', to: '/destination/udaipur' },
+      { label: 'Explore Jaisalmer luxury desert camps', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'Plan your custom UK/Europe departure', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'UK & Europe Luxury Rajasthan Packages (Per Person, Double Occupancy)',
+      headers: ['Package', 'Duration', 'USD Rate Range', 'Route'],
+      rows: [
+        ['Classic Heritage Circuit', '10 Days / 9 Nights', '$3,700 - $5,100', 'Delhi - Agra - Jaipur - Jodhpur - Udaipur'],
+        ['Grand Royal Palaces & Desert', '12 Days / 11 Nights', '$6,400 - $9,400', 'Delhi - Jaipur - Jodhpur - Jaisalmer - Ranakpur - Udaipur'],
+        ['Royal Palaces & Tiger Safari', '14 Days / 13 Nights', '$8,300 - $12,800', 'Delhi - Agra - Ranthambore - Jaipur - Jodhpur - Jawai - Udaipur'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Which direct UK flights pair best with a private Rajasthan tour?',
+        a: 'British Airways, Virgin Atlantic, and Air India operate 8.5-9 hour non-stop flights from London Heathrow (LHR) to Delhi (DEL) and Mumbai (BOM), plus direct Middle East connections into Jaipur and Ahmedabad.',
+      },
+    ],
+  },
+
+  'luxury-rajasthan-tour-packages-australia': {
+    h1: 'Luxury Rajasthan Tour Packages for Australian Travelers',
+    lead: 'Australian luxury Rajasthan tours start at $3,800-$5,300 (10 days), $6,500-$9,600 (12 days with Thar Desert), and $8,400-$13,000 (14 days with Ranthambore & Jawai wildlife), aligned cleanly with Australian December-January summer holidays and Easter school breaks.',
+    offerRange: { lowPrice: '3800', highPrice: '13000', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour Packages for Australian Travelers' },
+    links: [
+      { label: 'Compare Ranthambore & Jawai wildlife trips', to: '/luxury-ranthambore-tiger-safari' },
+      { label: 'Check monthly Rajasthan weather', to: '/best-time-to-visit-rajasthan' },
+      { label: 'Plan your trip from Australia', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Australian Traveler Luxury Rajasthan Packages (Per Person, Double Occupancy)',
+      headers: ['Package', 'Duration', 'USD Rate Range', 'Route'],
+      rows: [
+        ['Classic Royal Rajasthan & Agra', '10 Days / 9 Nights', '$3,800 - $5,300', 'Delhi - Agra - Jaipur - Jodhpur - Udaipur'],
+        ['Palaces, Thar Desert & Fortresses', '12 Days / 11 Nights', '$6,500 - $9,600', 'Delhi - Jaipur - Jodhpur - Jaisalmer - Ranakpur - Udaipur'],
+        ['Royal Heritage, Palaces & Wildlife', '14 Days / 13 Nights', '$8,400 - $13,000', 'Delhi - Agra - Ranthambore - Jaipur - Jodhpur - Jawai - Udaipur'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Which direct flights connect Sydney and Melbourne to Delhi?',
+        a: 'Air India and Qantas operate 12.5-13 hour non-stop services from Sydney (SYD) and Melbourne (MEL) to Delhi (DEL), while Singapore Airlines connects all major Australian cities via Changi.',
+      },
+    ],
+  },
+
+  'luxury-rajasthan-tour-packages-japan': {
+    h1: 'Luxury Rajasthan Tour Packages for Japanese Travelers',
+    lead: 'Designed for Japanese hospitality expectations with daily vehicle sanitization and optional Japanese-speaking licensed guides, our tours range from $3,600-$5,200 (9 days Classic Palaces) to $6,200-$9,200 (11 days with Jaisalmer Desert) and $8,200-$12,600 (13 days with Tiger Safari) via non-stop Tokyo Haneda/Narita flights.',
+    offerRange: { lowPrice: '3600', highPrice: '12600', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour Packages for Japanese Travelers' },
+    links: [
+      { label: 'Read our private chauffeur standards', to: '/private-rajasthan-tour-driver-guide' },
+      { label: 'Browse Taj and Oberoi palace hotels', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: 'Request a tailored Japan-departure quote', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Japanese Traveler Luxury Rajasthan Packages (Per Person, Double Occupancy)',
+      headers: ['Package', 'Duration', 'USD Rate Range', 'Route'],
+      rows: [
+        ['Classic Golden Triangle & Lake Palaces', '9 Days / 8 Nights', '$3,600 - $5,200', 'Delhi - Agra - Jaipur - Udaipur'],
+        ['Grand Royal Palaces & Desert Wonder', '11 Days / 10 Nights', '$6,200 - $9,200', 'Delhi - Jaipur - Jodhpur - Jaisalmer - Udaipur'],
+        ['Imperial Heritage, Palaces & Tiger Safari', '13 Days / 12 Nights', '$8,200 - $12,600', 'Delhi - Agra - Ranthambore - Jaipur - Jodhpur - Jawai - Udaipur'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Are Japanese-speaking guides and Visa-on-Arrival available?',
+        a: 'Japanese passport holders qualify for both online e-Visa and Visa-on-Arrival at major Indian airports including Delhi. Licensed Japanese-speaking historians in Delhi, Agra, and Jaipur can be reserved in advance.',
+      },
+    ],
+  },
+
+  about: {
+    h1: 'About Dune Explorer: 20 Years of Family-Run Rajasthan Travel',
+    lead: 'Dune Explorer is a family-run luxury travel company in Jaipur built by father, uncles, and son after two decades guiding guests under major hospitality brands including Banyan Tree. Every itinerary runs directly on local relationships, handpicked heritage hotels, and vetted chauffeurs.',
+    links: [
+      { label: 'Read guest travel stories', to: '/stories' },
+      { label: 'Explore our 6 Rajasthan destinations', to: '/destinations' },
+      { label: 'Meet our private chauffeur standards', to: '/private-rajasthan-tour-driver-guide' },
+      { label: 'Start planning your trip', to: '/plan-journey' },
+    ],
+  },
+
+  faq: {
+    h1: 'Frequently Asked Questions About Luxury Rajasthan Tours',
+    lead: 'Find direct answers on booking timelines, palace hotel categories, October-March weather, private chauffeurs, safety, payment deposits, and international flights. Every itinerary starts with a custom proposal delivered in 24 hours with zero upfront payment.',
+    links: [
+      { label: 'Submit a custom itinerary request', to: '/plan-journey' },
+      { label: 'Review transparent daily tour costs', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Read our payment & cancellation policy', to: '/payment-policy' },
+      { label: 'Contact our Jaipur concierge', to: '/contact' },
+    ],
+    faqs: [
+      {
+        q: 'How do I book a journey with Dune Explorer?',
+        a: 'Complete the Plan Your Journey form with your destinations, travel dates, group size, and interests. Our specialists reply within 24 hours with a bespoke itinerary and quote, with no payment due until approval.',
+      },
+      {
+        q: 'Can you customize the itineraries?',
+        a: 'Yes. Every Dune Explorer itinerary is built around your pace, interests, hotel preference, and trip style.',
+      },
+      {
+        q: 'What types of accommodation do you offer?',
+        a: 'We partner with heritage palace hotels, 5-star luxury resorts, restored boutique havelis, and secluded luxury desert camps across Rajasthan.',
+      },
+      {
+        q: 'What is the best time to visit Rajasthan?',
+        a: 'October through March offers the most comfortable sightseeing weather. April-June offers strong tiger sightings and lower rates, while July-September brings lush monsoon greenery to Udaipur.',
+      },
+      {
+        q: 'Do you include flights or international travel?',
+        a: 'All on-ground hotels, transport, guides, and activities inside India are included. Guests book international flights separately with routing guidance from our team.',
+      },
+    ],
+  },
+};
+
+export function getSnapshotForRoute(routePath) {
+  if (ROUTE_SEO_SNAPSHOTS[routePath]) {
+    return ROUTE_SEO_SNAPSHOTS[routePath];
+  }
+
+  if (routePath.startsWith('destination/')) {
+    const cityId = routePath.split('/')[1];
+    const city = destinationsList.find((d) => d.id === cityId);
+    if (city) {
+      return {
+        h1: `${city.name} Luxury Tour and Palace Itinerary (${city.subtitle})`,
+        lead: `${city.name} (${city.subtitle}) is typically explored over ${city.duration}. Dune Explorer arranges private chauffeur transfers, licensed local historians, priority landmark access (${city.highlights.join(', ')}), and stays at flagship properties such as ${city.luxuryHotels.map((h) => h.name).join(', ')}.`,
+        links: [
+          { label: `Plan a custom ${city.name} itinerary`, to: '/plan-journey' },
+          { label: 'View all 6 Rajasthan destinations', to: '/destinations' },
+          { label: 'Include in our 10-day Rajasthan loop', to: '/10-day-luxury-rajasthan-itinerary' },
+          { label: 'Check daily luxury tour costs', to: '/luxury-rajasthan-tour-cost' },
+        ],
+        table: {
+          caption: `${city.name} Luxury Hotels and Suggested Experiences`,
+          headers: ['Palace / Luxury Hotel', 'Category', 'Signature Experience'],
+          rows: city.luxuryHotels.map((h) => [h.name, h.tag, h.desc]),
+        },
+        faqs: [
+          {
+            q: `How many days should I spend in ${city.name}?`,
+            a: `We recommend ${city.duration} in ${city.name} to cover ${city.highlights.join(', ')} at a relaxed luxury pace with private guided walks.`,
+          },
+        ],
+      };
+    }
+  }
+
+  if (routePath.startsWith('experience/')) {
+    const expId = Number(routePath.split('/')[1]);
+    const exp = experiencesData.find((e) => e.id === expId);
+    if (exp) {
+      return {
+        h1: `${exp.title}: ${exp.type} (${exp.duration})`,
+        lead: `${exp.title} is a ${exp.duration} ${exp.type.toLowerCase()} experience curated by Dune Explorer. Highlights include ${(exp.mustExperience || []).slice(0, 5).join(', ')} with private chauffeured transport and vetted local guides.`,
+        links: [
+          { label: `Customize ${exp.title} in your trip`, to: '/plan-journey' },
+          { label: 'Browse all 7 Rajasthan experiences', to: '/experiences' },
+          { label: 'Explore all 6 Rajasthan destinations', to: '/destinations' },
+        ],
+        table: {
+          caption: `${exp.title} Must-Experience Highlights`,
+          headers: ['Activity / Landmark', 'Category', 'Duration'],
+          rows: (exp.mustExperience || []).map((item) => [item, exp.type, exp.duration]),
+        },
+      };
+    }
+  }
+
+  if (routePath.startsWith('styles/')) {
+    const styleId = routePath.split('/')[1];
+    const style = travelStylesData[styleId];
+    if (style) {
+      return {
+        h1: `${style.title} Across Rajasthan`,
+        lead: `${style.subtitle} ${style.paragraphs[0] || ''}`.replace(/\s+/g, ' ').trim(),
+        links: [
+          { label: `Plan a ${style.title} journey`, to: '/plan-journey' },
+          { label: 'Explore all 6 destinations', to: '/destinations' },
+          { label: 'Browse all curated experiences', to: '/experiences' },
+        ],
+      };
+    }
+  }
+
+  return null;
+}
+
+export function generateLlmsTxt(routes) {
+  const destinationBullets = destinationsList
+    .map(
+      (d) =>
+        `- [${d.name} Luxury Tour (${d.subtitle}, ${d.duration})](${BRAND_FACTS.url}/destination/${d.id}): Stays at ${d.luxuryHotels.map((h) => h.name).join(', ')}; highlights ${d.highlights.join(', ')}.`
+    )
+    .join('\n');
+
+  const experienceBullets = experiencesData
+    .map(
+      (e) =>
+        `- [${e.title} (${e.duration})](${BRAND_FACTS.url}/experience/${e.id}): ${e.type} - ${e.subtitle}`
+    )
+    .join('\n');
+
+  const guideRoutes = routes.filter(
+    (r) =>
+      r.path &&
+      !r.path.startsWith('destination/') &&
+      !r.path.startsWith('experience/') &&
+      !r.path.startsWith('styles/') &&
+      !['destinations', 'experiences', 'gallery', 'about', 'contact', 'faq', 'stories', 'plan-journey', 'terms-and-conditions', 'privacy-policy', 'payment-policy', 'guides'].includes(r.path)
+  );
+
+  const guideBullets = guideRoutes
+    .map((g) => `- [${g.title.split('|')[0].trim()}](${BRAND_FACTS.url}/${g.path}): ${g.description}`)
+    .join('\n');
+
+  return `# ${BRAND_FACTS.name} - Luxury Rajasthan Tours & Bespoke Travel`
+    .concat('\n\n')
+    .concat(
+      `> ${BRAND_FACTS.name} is a family-run luxury travel operator based in ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country} with ${BRAND_FACTS.yearsOperating} years of regional hospitality experience. We design private custom circuits across ${BRAND_FACTS.destinationsCount} core destinations and ${BRAND_FACTS.experiencesCount} curated experiences with Toyota Innova Crysta/Fortuner chauffeurs, licensed local historians, palace hotels, desert camps, and Ranthambore safaris. Proposals are returned within ${BRAND_FACTS.responseWindow}.
+
+## Daily Tour Tiers (Verified USD Benchmarks)
+- Boutique Heritage Luxury: $360 - $540 per person/day (4-star & 5-star heritage havelis, private SUV, licensed city guides, Jaisalmer desert camp)
+- Grand Royal Palace Tier: $700 - $1,100 per person/day (Taj Lake Palace, Rambagh Palace, Umaid Bhawan Palace, Lake Pichola charter, priority monument entry)
+- Ultra-Bespoke Signature: $1,400+ per person/day (Presidential Suites, Aman-i-Khas or SUJAN Jawai tented safaris, Jaipur sunrise balloon, 24/7 concierge)
+
+## Core Commercial Pages
+- [Home](${BRAND_FACTS.url}/): Overview of luxury Rajasthan circuits, travel styles, and custom itinerary planning
+- [Destinations (${BRAND_FACTS.destinationsCount} Royal Cities & Reserves)](${BRAND_FACTS.url}/destinations): Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, Pushkar
+- [Curated Experiences (${BRAND_FACTS.experiencesCount} Programs)](${BRAND_FACTS.url}/experiences): Heritage palaces, desert safaris, tiger tracking, and wellness retreats
+- [Travel Guides Hub](${BRAND_FACTS.url}/guides): Planning costs, seasonal calendars, palace reviews, and country packages
+- [Plan Your Journey](${BRAND_FACTS.url}/plan-journey): Request a tailored itinerary and itemized quote in ${BRAND_FACTS.responseWindow}
+- [FAQ](${BRAND_FACTS.url}/faq): Booking, customization, seasons, driver logistics, and payment answers
+
+## ${BRAND_FACTS.destinationsCount} Rajasthan Destinations
+${destinationBullets}
+
+## ${BRAND_FACTS.experiencesCount} Curated Experiences
+${experienceBullets}
+
+## In-Depth Travel Guides & Country Packages
+${guideBullets}
+
+## Contact & Operations
+- Website: ${BRAND_FACTS.url}
+- Email: ${BRAND_FACTS.email}
+- Phone / WhatsApp: ${BRAND_FACTS.phone}
+- Headquarters: ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country}
+`
+    )
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}

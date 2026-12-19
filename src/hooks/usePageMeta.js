@@ -15,7 +15,7 @@ function updateMetaTag(selector, content) {
 }
 
 export const usePageMeta = (metaConfig) => {
-  const { title, description, canonical } = metaConfig || {};
+  const { title, description, canonical, noindex } = metaConfig || {};
 
   useEffect(() => {
     const resolvedTitle = title ? formatSeoTitle(title) : '';
@@ -30,6 +30,8 @@ export const usePageMeta = (metaConfig) => {
       updateMetaTag('property="og:description"', description);
       updateMetaTag('name="twitter:description"', description);
     }
+
+    updateMetaTag('name="robots"', noindex ? 'noindex, nofollow' : 'index, follow');
 
     // Dynamic canonical URL update (slashless for all non-root routes)
     const rawPath = window.location.pathname.replace(/\/+$/, '');
@@ -49,5 +51,5 @@ export const usePageMeta = (metaConfig) => {
     }
     canonicalLink.setAttribute('href', canonicalUrl);
     updateMetaTag('property="og:url"', canonicalUrl);
-  }, [title, description, canonical]);
+  }, [title, description, canonical, noindex]);
 };

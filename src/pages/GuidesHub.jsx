@@ -29,12 +29,12 @@ export const guidesData = [
   },
   {
     slug: 'luxury-rajasthan-tour-cost',
-    title: 'Luxury Rajasthan Tour Cost Guide (2025–2026)',
+    title: 'Luxury Rajasthan Tour Cost Guide (2025-2026)',
     category: 'Costs & Planning',
     badge: 'Pricing & Budget',
     readTime: '7 min read',
     summary: 'Transparent breakdown of 5-star heritage vs ultra-luxury tier pricing, private driver costs, monument VIP entries, and seasonal rate fluctuations.',
-    highlights: ['$3,500 – $14,000+ budget tiers', 'Peak season vs shoulder rates', 'Hidden luxury cost insights'],
+    highlights: ['$3,500 - $14,000+ budget tiers', 'Peak season vs shoulder rates', 'Hidden luxury cost insights'],
     image: '/images/jaipur/DSC_5623-01.jpeg',
   },
   {
@@ -43,7 +43,7 @@ export const guidesData = [
     category: 'Weather & Timing',
     badge: 'Seasonal Timing',
     readTime: '6 min read',
-    summary: 'Detailed climate analysis for winter palace touring (Oct–Mar), wildlife safari prime months, monsoon romance in Udaipur, and avoiding extreme heat.',
+    summary: 'Detailed climate analysis for winter palace touring (Oct-Mar), wildlife safari prime months, monsoon romance in Udaipur, and avoiding extreme heat.',
     highlights: ['Month-by-month temperature guide', 'Desert Festival & Pushkar timing', 'Monsoon lake retreat guide'],
     image: '/images/jodhpur-fort.webp',
   },
@@ -63,8 +63,8 @@ export const guidesData = [
     category: 'Wildlife & Safari',
     badge: 'Royal Wildlife',
     readTime: '7 min read',
-    summary: 'Exclusive safari planning: private 4x4 Gypsy vs Canter bookings, best tiger zones (1–5), and ultra-luxury stays at Aman-i-Khás and Oberoi Vanyavilas.',
-    highlights: ['Private naturalist-guided safaris', 'Aman-i-Khás tented pavilions', 'Zone booking strategy 90 days out'],
+    summary: 'Exclusive safari planning: private 4x4 Gypsy vs Canter bookings, best tiger zones (1-5), and luxury lodges at Aman-i-Khas and Oberoi Vanyavilas.',
+    highlights: ['Private naturalist-guided safaris', 'Aman-i-Khas tented pavilions', 'Zone booking strategy 90 days out'],
     image: '/images/Ranthambore/pexels-amitrai10-37715052.jpg',
   },
   {
@@ -83,7 +83,7 @@ export const guidesData = [
     category: 'Luxury Trains',
     badge: 'Rail Journeys',
     readTime: '8 min read',
-    summary: 'Direct comparison of India’s top luxury heritage trains: cabins, onboard dining, included excursions, routes, and presidential suites.',
+    summary: 'Direct comparison of India\'s top luxury heritage trains: cabins, onboard dining, included excursions, routes, and presidential suites.',
     highlights: ['Palace on Wheels 7-night classic route', 'Maharajas\' Express Heritage of India', 'Butler service & bespoke cabins'],
     image: '/images/Jaisalmer/pexels-axp-photography-500641970-19160088.jpg',
   },
@@ -271,7 +271,17 @@ const GuidesHub = () => {
             </div>
             <h2>Ready to Transform These Ideas Into a Bespoke Journey?</h2>
             <p>
-              Every itinerary we craft is 100% custom-tailored to your timing, preferred palace stays, and personal travel style. Speak with a dedicated Dune Explorer specialist today.
+              Every itinerary we craft is custom-tailored to your timing, preferred{' '}
+              <Link to="/experience/6">palace and fort stays</Link>,{' '}
+              <Link to="/experience/4">desert expeditions</Link>,{' '}
+              <Link to="/experience/7">luxury escapes</Link>, or serene{' '}
+              <Link to="/destination/pushkar">Pushkar retreats</Link>. Explore our{' '}
+              <Link to="/styles/luxury">luxury</Link>,{' '}
+              <Link to="/styles/heritage">heritage</Link>,{' '}
+              <Link to="/styles/desert">desert</Link>,{' '}
+              <Link to="/styles/wildlife">wildlife</Link>,{' '}
+              <Link to="/styles/village">village</Link>, and{' '}
+              <Link to="/styles/local">cultural</Link> travel styles or speak with a Jaipur specialist directly.
             </p>
             <div className="guides-hub-cta-actions">
               <Link to="/plan-journey" className="btn btn-primary">

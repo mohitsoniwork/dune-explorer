@@ -9,23 +9,23 @@ import './Faq.css';
 const faqItems = [
   {
     q: 'How do I book a journey with Dune Explorer?',
-    a: 'Simply head to our Plan Your Journey page and fill out the inquiry form with your preferences — destinations, travel dates, number of travelers and interests. Our travel experts will respond within 24 hours with a personalised itinerary and quote. No payment is required until you approve the final plan.',
+    a: 'Head to our Plan Your Journey page and fill out the inquiry form with your preferences: destinations, travel dates, number of travelers, and interests. Our travel experts reply within 24 hours with a bespoke itinerary and quote, with no payment required until you approve.',
   },
   {
     q: 'Can you customise the itineraries?',
-    a: 'Absolutely. Every Dune Explorer journey is bespoke. We build each itinerary around your pace, interests, budget and travel style — whether you want more heritage, more adventure, a honeymoon, or a family-friendly escape. Just tell us what you love and we\'ll craft the rest.',
+    a: 'Yes. Every Dune Explorer journey is bespoke and built around your pace, interests, budget, and travel style, whether you want royal heritage forts, desert camps, wildlife safaris, or a honeymoon route.',
   },
   {
     q: 'What types of accommodation do you offer?',
-    a: 'We work with a curated selection of heritage palace hotels, 5-star luxury resorts, boutique stays and luxury desert camps across Rajasthan. Tell us your preference and we\'ll match you with handpicked properties that fit your style and budget.',
+    a: 'We work with heritage palace hotels, 5-star luxury resorts, boutique havelis, and luxury desert camps across Rajasthan matched to your preferred tier and budget.',
   },
   {
     q: 'What is the best time to visit Rajasthan?',
-    a: 'The most comfortable months are October through March, when temperatures are pleasant for sightseeing and desert experiences. Summer (April–June) suits travellers seeking fewer crowds and lower rates, while the monsoon (July–September) brings a unique, greener landscape.',
+    a: 'The most comfortable months are October through March, when days are mild for sightseeing and desert camps. April to June brings fewer crowds and strong wildlife sightings, while July to September brings monsoon lakes and green Aravalli hills.',
   },
   {
     q: 'How many travellers can you accommodate?',
-    a: 'We host everyone — from solo explorers and honeymoon couples to large family groups and corporate retreats. Our itineraries are designed to scale gracefully, with private transport and guides arranged to suit your group size.',
+    a: 'We host solo explorers, honeymoon couples, family groups, and private retreats, scaling transport from luxury sedans and SUVs to executive vans with dedicated chauffeurs and licensed guides.',
   },
   {
     q: 'Is it safe to travel with Dune Explorer?',
@@ -33,11 +33,11 @@ const faqItems = [
   },
   {
     q: 'What is your payment and cancellation policy?',
-    a: 'We keep it transparent. A booking deposit confirms your itinerary, with the balance due before departure. For details on instalments and cancellations, please see our Payment Policy — and feel free to ask us directly; we are always flexible when plans change.',
+    a: 'A booking deposit confirms your itinerary, with the balance due before departure. See our Payment Policy for full installment and cancellation terms, or contact us directly if plans shift.',
   },
   {
     q: 'Do you include flights or international travel?',
-    a: 'Our itineraries cover everything within India — accommodation, transport, guides, activities and experiences. International flights are arranged separately, though our team is happy to advise on the best connections and arrival planning.',
+    a: 'Our itineraries cover accommodation, transport, guides, and curated activities within India. International flights are booked separately, and our team advises on optimal connections.',
   },
 ];
 

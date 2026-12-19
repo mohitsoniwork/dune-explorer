@@ -10,9 +10,9 @@ const packageTiers = [
   {
     name: 'Classic Golden Triangle & Palaces (10 Days)',
     duration: '10 Days / 9 Nights',
-    priceUsd: '$3,800 – $5,400',
+    priceUsd: '$3,800 - $5,400',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra (Taj Mahal) – Jaipur – Jodhpur – Udaipur',
+    route: 'Delhi - Agra (Taj Mahal) - Jaipur - Jodhpur - Udaipur',
     features: [
       'Handpicked 5★ heritage palace hotels (The Oberoi, Taj, and boutique royal havelis)',
       'Private dedicated luxury SUV with professional English-speaking chauffeur',
@@ -27,9 +27,9 @@ const packageTiers = [
     duration: '12 Days / 11 Nights',
     badge: 'Most Popular with US Guests',
     featured: true,
-    priceUsd: '$6,600 – $9,800',
+    priceUsd: '$6,600 - $9,800',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Jaipur – Jodhpur – Jaisalmer Desert – Ranakpur – Udaipur',
+    route: 'Delhi - Jaipur - Jodhpur - Jaisalmer Desert - Ranakpur - Udaipur',
     features: [
       'Premier suites at iconic palace hotels (Rambagh Palace, Taj Lake Palace, Umaid Bhawan)',
       '2 Nights luxury secluded desert glamping in Jaisalmer with starlit dune dinner',
@@ -42,9 +42,9 @@ const packageTiers = [
   {
     name: 'Royal Heritage, Palaces & Tiger Safari (14 Days)',
     duration: '14 Days / 13 Nights',
-    priceUsd: '$8,500 – $13,200',
+    priceUsd: '$8,500 - $13,200',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra – Ranthambore Tiger Reserve – Jaipur – Jodhpur – Jawai – Udaipur',
+    route: 'Delhi - Agra - Ranthambore Tiger Reserve - Jaipur - Jodhpur - Jawai - Udaipur',
     features: [
       'Ultra-luxury palace suites and world-renowned tented wilderness lodges',
       '3 Exclusive private 4x4 Gypsy game drives in Ranthambore with senior wildlife naturalist',
@@ -138,7 +138,7 @@ const UsPackages = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>US Tour Packages</span>
           </div>
@@ -155,13 +155,36 @@ const UsPackages = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                For American travelers, India’s royal state of Rajasthan is the ultimate journey into living history. Curated by the destination team at <Link to="/" style={{ color: 'var(--color-sand)', fontWeight: 600 }}>Dune Explorer</Link>, our bespoke routes connect the pink stone courtyards of <Link to="/experience/1" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Jaipur</Link> and the romantic floating palaces of <Link to="/experience/2" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Udaipur</Link> to the rolling dunes of <Link to="/luxury-jaisalmer-desert-camps" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Jaisalmer and the Thar Desert</Link>. Every journey eliminates travel friction with <Link to="/private-rajasthan-tour-driver-guide" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>dedicated private chauffeurs</Link>, <Link to="/rajasthan-palace-hotel-itinerary" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>iconic 5-star palace hotels</Link>, and licensed regional historians.
+                Direct Rajasthan luxury packages for US travelers start at <strong>$3,800-$5,400</strong> (10-day Classic Golden Triangle &amp; Palaces), <strong>$6,600-$9,800</strong> (12-day <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>, <Link to="/destination/jaisalmer">Jaisalmer desert</Link>, and <Link to="/destination/udaipur">Udaipur</Link>), and <strong>$8,500-$13,200</strong> (14-day circuit with <Link to="/destination/ranthambore">Ranthambore tiger safaris</Link>), billed in USD by our local <Link to="/">Dune Explorer</Link> Jaipur team with zero US agency markup. <Link to="/plan-journey">Request a custom USD quote in 24 hours</Link>.
               </p>
 
-              <h2>Curated Luxury Package Tiers in USD ($)</h2>
+              <h2>How much do US luxury Rajasthan tour packages cost?</h2>
               <p>
-                Every Dune Explorer journey is tailored to your schedule, whether you have a 10-day vacation window or an extended 2-week exploration. Below are three signature package blueprints designed for our US guests:
+                Compare our three core USD tiers below, or review our full <Link to="/rajasthan-palace-hotel-itinerary">palace hotel directory</Link> and <Link to="/private-rajasthan-tour-driver-guide">chauffeur standards</Link>.
               </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Package Tier</th>
+                      <th scope="col">Duration</th>
+                      <th scope="col">USD Rate (Per Person)</th>
+                      <th scope="col">Route</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {packageTiers.map((pkg) => (
+                      <tr key={pkg.name}>
+                        <td><strong>{pkg.name}</strong></td>
+                        <td>{pkg.duration}</td>
+                        <td>{pkg.priceUsd}</td>
+                        <td>{pkg.route}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <div className="pricing-tiers-grid">
                 {packageTiers.map((pkg, idx) => (

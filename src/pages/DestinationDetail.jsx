@@ -87,7 +87,7 @@ const DestinationDetail = () => {
         </motion.div>
       </header>
 
-      {/* Seamless Photo Slider Over Boundary */}
+      {/* Photo Slider Over Boundary */}
       <ExperiencePhotoSlider images={destination.images} title={destination.name} />
 
       {/* Main Content Area */}
@@ -227,7 +227,7 @@ const DestinationDetail = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
               >
-                <span className="dest-section-eyebrow">SEAMLESS TRANSIT</span>
+                <span className="dest-section-eyebrow">PRIVATE CHAUFFEUR SERVICE</span>
                 <h2>Private Chauffeur & Luxury Transportation</h2>
                 <p className="dest-section-sub">
                   Every mile is managed by Dune Explorer with dedication, discretion, and total comfort.

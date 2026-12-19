@@ -168,7 +168,7 @@ export const PRERENDER_ROUTES = [
     path: 'contact',
     title: 'Contact Dune Explorer | Plan Your Royal Journey',
     description:
-      'Get in touch with Dune Explorer to plan your dream Rajasthan journey. Email, call, WhatsApp, or send an inquiry — we respond within 24 hours.',
+      'Get in touch with Dune Explorer to plan your dream Rajasthan journey. Email, call, WhatsApp, or send an inquiry; we respond within 24 hours.',
   },
   {
     path: 'faq',
@@ -180,7 +180,7 @@ export const PRERENDER_ROUTES = [
     path: 'stories',
     title: 'Rajasthan Travel Stories & Journals | Dune Explorer',
     description:
-      'The story behind Dune Explorer — why we create journeys, not just holidays, across Rajasthan and India.',
+      'The story behind Dune Explorer: why we create private, tailored journeys across Rajasthan and India.',
   },
   {
     path: 'plan-journey',
@@ -222,7 +222,7 @@ export const PRERENDER_ROUTES = [
     path: 'styles/heritage',
     title: 'Heritage & Architectural Tours Rajasthan | Dune Explorer',
     description:
-      'Explore UNESCO World Heritage forts, intricate havelis, and historic stepwells with licensed regional historians.',
+      'Explore UNESCO World Heritage forts, sculpted havelis, and historic stepwells with licensed regional historians.',
   },
   {
     path: 'styles/village',
@@ -282,7 +282,7 @@ export const PRERENDER_ROUTES = [
     path: 'experience/7',
     title: 'Luxury Escapes & Palace Stays | Dune Explorer',
     description:
-      'Handpicked heritage palaces, world-class luxury resorts, and white-glove chauffeur care with Dune Explorer.',
+      'Handpicked heritage palaces, luxury safari resorts, and white-glove chauffeur care with Dune Explorer.',
   },
   {
     path: 'destination/jaipur',

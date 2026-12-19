@@ -26,7 +26,7 @@ const StyleDetail = () => {
       <div className="style-detail-page">
         <div className="container" style={{ padding: '8rem 1rem', textAlign: 'center' }}>
           <h1>Experience Not Found</h1>
-          <p>The travel style you’re looking for doesn’t exist.</p>
+          <p>The travel style you are looking for does not exist.</p>
           <Link to="/" className="btn btn-primary" style={{ marginTop: '2rem' }}>Back to Home</Link>
         </div>
       </div>

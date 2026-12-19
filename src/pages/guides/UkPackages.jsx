@@ -10,9 +10,9 @@ const packageTiers = [
   {
     name: 'Classic Heritage Circuit (10 Days)',
     duration: '10 Days / 9 Nights',
-    priceUsd: '$3,700 – $5,100',
+    priceUsd: '$3,700 - $5,100',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra (Taj Mahal) – Jaipur – Jodhpur – Udaipur',
+    route: 'Delhi - Agra (Taj Mahal) - Jaipur - Jodhpur - Udaipur',
     features: [
       'Handpicked 4★ & 5★ boutique heritage havelis & royal palaces',
       'Private dedicated Toyota Innova Crysta SUV with professional English-speaking chauffeur',
@@ -27,9 +27,9 @@ const packageTiers = [
     duration: '12 Days / 11 Nights',
     badge: 'Most Popular',
     featured: true,
-    priceUsd: '$6,400 – $9,400',
+    priceUsd: '$6,400 - $9,400',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Jaipur – Jodhpur – Jaisalmer Desert – Ranakpur – Udaipur',
+    route: 'Delhi - Jaipur - Jodhpur - Jaisalmer Desert - Ranakpur - Udaipur',
     features: [
       'Iconic 5★ Palace Hotel stays (Rambagh Palace, Taj Lake Palace, Umaid Bhawan Palace)',
       '2 Nights luxury secluded desert camp stay in Jaisalmer with starlit dinner',
@@ -42,9 +42,9 @@ const packageTiers = [
   {
     name: 'Royal Palaces & Tiger Safari (14 Days)',
     duration: '14 Days / 13 Nights',
-    priceUsd: '$8,300 – $12,800',
+    priceUsd: '$8,300 - $12,800',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra – Ranthambore Tiger Reserve – Jaipur – Jodhpur – Jawai – Udaipur',
+    route: 'Delhi - Agra - Ranthambore Tiger Reserve - Jaipur - Jodhpur - Jawai - Udaipur',
     features: [
       'Premier suites at iconic historic palaces and luxury tented wilderness lodges',
       '3 Exclusive private 4x4 Gypsy game drives in Ranthambore with senior naturalist',
@@ -61,7 +61,7 @@ const flightGuidance = [
     airline: 'British Airways & Virgin Atlantic',
     route: 'London Heathrow (LHR) to Delhi (DEL) or Mumbai (BOM)',
     flightTime: 'Approx. 8.5 to 9 hours non-stop',
-    tip: 'Direct daily overnight flights arrive in Delhi early morning, allowing a seamless same-day domestic transfer to Jaipur or direct private chauffeur pickup.',
+    tip: 'Direct daily overnight flights arrive in Delhi early morning for a same-day transfer to Jaipur or direct private chauffeur pickup.',
   },
   {
     airline: 'Air India',
@@ -72,7 +72,7 @@ const flightGuidance = [
   {
     airline: 'Emirates, Qatar Airways & Etihad',
     route: 'London, Manchester, Birmingham, Edinburgh via Dubai/Doha',
-    flightTime: 'One seamless stopover',
+    flightTime: 'One stopover',
     tip: 'Can fly directly into Ahmedabad or Jaipur, minimizing road transfers if starting from the west.',
   },
 ];
@@ -84,7 +84,7 @@ const ukFaqs = [
   },
   {
     q: 'What are the visa requirements for UK and European citizens traveling to India?',
-    a: 'British and EU citizens can easily apply for an Indian e-Visa online (available for 30 days, 1 year, or 5 years). The online process takes 15 minutes, with electronic approvals typically issued within 72 hours. Our concierge team assists you with itinerary invitation vouchers and step-by-step guidance.',
+    a: 'British and EU citizens apply online for an Indian e-Visa (30 days, 1 year, or 5 years). The online application takes about 15 minutes, with electronic approvals typically issued within 72 hours. Our concierge assists with itinerary invitation vouchers and step-by-step guidance.',
   },
   {
     q: 'Are international flights included in Dune Explorer package quotes?',
@@ -138,7 +138,7 @@ const UkPackages = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Tour Packages</span>
           </div>
@@ -155,13 +155,36 @@ const UkPackages = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                For travelers from the UK and Europe, Rajasthan represents the quintessential royal escape. Curated directly on the ground by <Link to="/" style={{ color: 'var(--color-sand)', fontWeight: 600 }}>Dune Explorer</Link>, our bespoke routes connect direct flights into Delhi with <Link to="/rajasthan-palace-hotel-itinerary" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>legendary palace hotels</Link>, <Link to="/luxury-jaisalmer-desert-camps" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Thar Desert glamping</Link>, and <Link to="/private-rajasthan-tour-driver-guide" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>private chauffeur-driven travel</Link>.
+                Direct Rajasthan luxury packages from the UK and Europe range from <strong>$3,700-$5,100</strong> (10-day Classic Heritage), <strong>$6,400-$9,400</strong> (12-day <Link to="/rajasthan-palace-hotel-itinerary">Palaces</Link> &amp; <Link to="/luxury-jaisalmer-desert-camps">Thar Desert</Link>), and <strong>$8,300-$12,800</strong> (14-day with <Link to="/destination/ranthambore">Ranthambore tiger safaris</Link>), removing the 25-40% UK agency markup via our Jaipur team (<Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/udaipur">Udaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>). <Link to="/plan-journey">Request a bespoke quote</Link>.
               </p>
 
-              <h2>Curated Luxury Package Tiers in USD ($)</h2>
+              <h2>What is included in UK luxury Rajasthan tour packages?</h2>
               <p>
-                Every Dune Explorer journey is tailored to your dates and preferences. Below are three signature package tiers designed for our international guests:
+                Compare our three land package tiers below; all include <Link to="/private-rajasthan-tour-driver-guide">private Innova Crysta chauffeur travel</Link>, daily breakfast, licensed guides, and monument tickets.
               </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Package Tier</th>
+                      <th scope="col">Duration</th>
+                      <th scope="col">USD Rate (Per Person)</th>
+                      <th scope="col">Route</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {packageTiers.map((pkg) => (
+                      <tr key={pkg.name}>
+                        <td><strong>{pkg.name}</strong></td>
+                        <td>{pkg.duration}</td>
+                        <td>{pkg.priceUsd}</td>
+                        <td>{pkg.route}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <div className="pricing-tiers-grid">
                 {packageTiers.map((pkg, idx) => (

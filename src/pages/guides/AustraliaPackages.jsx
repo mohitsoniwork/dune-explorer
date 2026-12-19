@@ -10,9 +10,9 @@ const packageTiers = [
   {
     name: 'Classic Royal Rajasthan & Agra (10 Days)',
     duration: '10 Days / 9 Nights',
-    priceUsd: '$3,800 – $5,300',
+    priceUsd: '$3,800 - $5,300',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra (Taj Mahal) – Jaipur – Jodhpur – Udaipur',
+    route: 'Delhi - Agra (Taj Mahal) - Jaipur - Jodhpur - Udaipur',
     features: [
       'Handpicked 5★ heritage palace hotels and luxury boutique havelis',
       'Private dedicated Toyota Innova Crysta SUV with professional English-speaking chauffeur',
@@ -27,9 +27,9 @@ const packageTiers = [
     duration: '12 Days / 11 Nights',
     badge: 'Popular with Australian Guests',
     featured: true,
-    priceUsd: '$6,500 – $9,600',
+    priceUsd: '$6,500 - $9,600',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Jaipur – Jodhpur – Jaisalmer Desert – Ranakpur – Udaipur',
+    route: 'Delhi - Jaipur - Jodhpur - Jaisalmer Desert - Ranakpur - Udaipur',
     features: [
       'Iconic palace stays: Taj Lake Palace, Rambagh Palace, and Umaid Bhawan Palace',
       '2 Nights luxury secluded desert camp stay in Jaisalmer with candlelit dune dinner',
@@ -42,9 +42,9 @@ const packageTiers = [
   {
     name: 'Royal Heritage, Palaces & Wildlife Safari (14 Days)',
     duration: '14 Days / 13 Nights',
-    priceUsd: '$8,400 – $13,000',
+    priceUsd: '$8,400 - $13,000',
     perPerson: 'per person (double occupancy)',
-    route: 'Delhi – Agra – Ranthambore Tiger Reserve – Jaipur – Jodhpur – Jawai – Udaipur',
+    route: 'Delhi - Agra - Ranthambore Tiger Reserve - Jaipur - Jodhpur - Jawai - Udaipur',
     features: [
       'Premier suites at historic royal palaces and luxury tented wilderness lodges',
       '3 Exclusive private 4x4 Gypsy game drives in Ranthambore with senior tiger naturalist',
@@ -67,13 +67,13 @@ const flightGuidance = [
     airline: 'Singapore Airlines',
     route: 'Sydney, Melbourne, Brisbane, Perth, Adelaide via Singapore (SIN) to Delhi or Mumbai',
     flightTime: 'One comfortable connection at Changi',
-    tip: 'Award-winning service with seamless transfers through Singapore. Flights connect directly into Delhi, Mumbai, or Ahmedabad, offering flexible entry points into Western India.',
+    tip: 'Smooth transfers through Singapore Changi with direct flights into Delhi, Mumbai, or Ahmedabad for flexible entry into Western India.',
   },
   {
     airline: 'Qantas Airways',
     route: 'Sydney & Melbourne non-stop to Delhi or Bengaluru (BLR)',
     flightTime: 'Direct non-stop service',
-    tip: 'Popular choice for Australian frequent flyers, with seamless domestic connections from Brisbane, Adelaide, and Perth.',
+    tip: 'Popular choice for Australian frequent flyers with direct domestic connections from Brisbane, Adelaide, and Perth.',
   },
 ];
 
@@ -88,7 +88,7 @@ const ausFaqs = [
   },
   {
     q: 'How does the Australian holiday calendar align with Rajasthan travel seasons?',
-    a: 'The Australian summer break (December to January) perfectly matches Rajasthan’s peak winter season, when desert days are sunny and comfortable (22°C to 26°C) and evenings are cool. The Easter and Autumn school holidays (March to April) also offer prime wildlife conditions for spotting Bengal tigers in Ranthambore.',
+    a: 'The Australian summer break (December to January) matches Rajasthan peak winter season, when desert days stay sunny and mild (22C to 26C) and evenings are cool. Easter and Autumn school holidays (March to April) align with prime tiger viewing in Ranthambore.',
   },
   {
     q: 'What health, food safety, and drinking water measures are in place?',
@@ -138,7 +138,7 @@ const AustraliaPackages = () => {
           <div className="guide-breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/stories">Guides</Link>
+            <Link to="/guides">Guides</Link>
             <span>/</span>
             <span>Australia Tour Packages</span>
           </div>
@@ -155,13 +155,36 @@ const AustraliaPackages = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                For Australian travelers seeking an extraordinary cultural contrast, Rajasthan offers an immersive world of royal history, desert wonder, and warm hospitality. Curated directly on the ground by <Link to="/" style={{ color: 'var(--color-sand)', fontWeight: 600 }}>Dune Explorer</Link>, direct flights from Sydney and Melbourne place you within easy reach of <Link to="/rajasthan-palace-hotel-itinerary" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>magnificent lake palaces</Link>, <Link to="/luxury-ranthambore-tiger-safari" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>private Bengal tiger safaris</Link>, and <Link to="/luxury-jaisalmer-desert-camps" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>Thar Desert glamping</Link>, all experienced with <Link to="/private-rajasthan-tour-driver-guide" style={{ color: 'var(--color-sand)', textDecoration: 'underline' }}>chauffeured luxury SUVs</Link>.
+                Luxury Rajasthan packages for Australian travelers start at <strong>$3,800-$5,300</strong> (10-day Classic), <strong>$6,500-$9,600</strong> (12-day Palaces &amp; Thar Desert), and <strong>$8,400-$13,000</strong> (14-day with Ranthambore safaris), pairing non-stop Sydney/Melbourne flights with <Link to="/rajasthan-palace-hotel-itinerary">iconic palace hotels</Link>, <Link to="/destination/ranthambore">Ranthambore tiger safaris</Link>, and <Link to="/private-rajasthan-tour-driver-guide">private SUVs</Link>. <Link to="/plan-journey">Plan your December-January or school-break dates</Link>.
               </p>
 
-              <h2>Curated Luxury Package Tiers in USD ($)</h2>
+              <h2>How much do Rajasthan luxury packages cost from Australia?</h2>
               <p>
-                Every Dune Explorer journey is tailored to your schedule, whether you are planning a holiday around the December–January summer break or an autumn wildlife journey in March. Below are three signature blueprints:
+                Explore all three Australian circuit blueprints across <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>, <Link to="/destination/jaisalmer">Jaisalmer</Link>, and <Link to="/destination/udaipur">Udaipur</Link> below.
               </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Package Tier</th>
+                      <th scope="col">Duration</th>
+                      <th scope="col">USD Rate (Per Person)</th>
+                      <th scope="col">Route</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {packageTiers.map((pkg) => (
+                      <tr key={pkg.name}>
+                        <td><strong>{pkg.name}</strong></td>
+                        <td>{pkg.duration}</td>
+                        <td>{pkg.priceUsd}</td>
+                        <td>{pkg.route}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
               <div className="pricing-tiers-grid">
                 {packageTiers.map((pkg, idx) => (

@@ -72,13 +72,13 @@ export const PRERENDER_ROUTES = [
     path: 'luxury-rajasthan-tour-packages-australia',
     title: 'Rajasthan Luxury Tours from Australia | Dune Explorer',
     description:
-      'Curated luxury Rajasthan tour packages for Australian travelers. Palace hotel stays, private chauffeured SUVs, direct Sydney/Melbourne flight advice, and transparent pricing.',
+      'Luxury Rajasthan tours from Australia with private palace stays, chauffeured SUVs, Sydney & Melbourne flight tips, and clear AUD/USD pricing from Jaipur experts.',
   },
   {
     path: 'luxury-rajasthan-tour-packages-japan',
     title: 'Luxury Rajasthan Tours from Japan | Dune Explorer',
     description:
-      'Curated luxury Rajasthan tour packages for travelers from Japan. Direct flights from Tokyo Haneda, 5-star palace hotels, private chauffeured SUVs, and bespoke care.',
+      'Luxury Rajasthan tours from Japan featuring Haneda flight guidance, 5-star palace hotels, private chauffeured SUVs, and dedicated Jaipur planning support.',
   },
   {
     path: '10-day-luxury-rajasthan-itinerary',
@@ -162,7 +162,7 @@ export const PRERENDER_ROUTES = [
     path: 'about',
     title: 'About Dune Explorer | Rajasthan Travel Specialists',
     description:
-      'Our family has been showing visitors around Rajasthan for two decades. Discover the story of Dune Explorer: private palace stays, desert camps, and custom journeys.',
+      'Family-run Jaipur luxury tour operator with 20+ years across Rajasthan. Private palace stays, Thar Desert camps, and vetted chauffeurs. Request a quote.',
   },
   {
     path: 'contact',
@@ -180,7 +180,7 @@ export const PRERENDER_ROUTES = [
     path: 'stories',
     title: 'Rajasthan Travel Stories & Journals | Dune Explorer',
     description:
-      'The story behind Dune Explorer: why we create private, tailored journeys across Rajasthan and India.',
+      'Read field journals, bespoke client memories, and travel dispatches from our Jaipur specialists exploring Rajasthan palaces, dunes, and wildlife reserves.',
   },
   {
     path: 'plan-journey',
@@ -192,19 +192,19 @@ export const PRERENDER_ROUTES = [
     path: 'terms-and-conditions',
     title: 'Terms & Conditions | Dune Explorer',
     description:
-      'Review our terms of service, booking policies, and luxury travel agreements for Dune Explorer journeys.',
+      'Read Dune Explorer terms and conditions covering private tour bookings, chauffeured transport responsibilities, hotel allocations, and travel insurance.',
   },
   {
     path: 'privacy-policy',
     title: 'Privacy Policy | Dune Explorer',
     description:
-      'Understand how Dune Explorer protects and respects your personal information and travel booking details.',
+      'Learn how Dune Explorer handles traveler inquiry details, custom itinerary data protection, cookies, and privacy requests under Indian and global norms.',
   },
   {
     path: 'payment-policy',
     title: 'Booking & Payment Policy | Dune Explorer',
     description:
-      'Transparent payment terms, deposit schedules, international wire transfer details, and cancellation policies.',
+      'Review Dune Explorer booking deposits, international wire and card terms, palace hotel cancellation timelines, and refund policies for Rajasthan journeys.',
   },
   {
     path: 'styles/luxury',
@@ -216,79 +216,79 @@ export const PRERENDER_ROUTES = [
     path: 'styles/desert',
     title: 'Thar Desert Luxury Safaris & Glamping | Dune Explorer',
     description:
-      'Private desert camps, starlit dune dinners, and camel expeditions in the royal sands of Jaisalmer.',
+      'Discover private Thar Desert luxury camp journeys in Jaisalmer with canvas tent suites, isolated sand dunes, camel treks, and bespoke cultural dining.',
   },
   {
     path: 'styles/heritage',
     title: 'Heritage & Architectural Tours Rajasthan | Dune Explorer',
     description:
-      'Explore UNESCO World Heritage forts, sculpted havelis, and historic stepwells with licensed regional historians.',
+      'Explore UNESCO World Heritage hill forts, royal cenotaphs, carved sandstone havelis, and medieval stepwells across Rajasthan with architectural scholars.',
   },
   {
     path: 'styles/village',
     title: 'Rural Rajasthan & Royal Village Stays | Dune Explorer',
     description:
-      'Authentic village encounters, pastoral landscapes, and restored rural fort retreats across Rajasthan.',
+      'Experience rural Rajasthan at restored thikana fort retreats, Bisnoi potter villages, and tranquil Aravalli estates curated for unhurried slow travel.',
   },
   {
     path: 'styles/local',
     title: 'Authentic Cultural Immersion & Artisans | Dune Explorer',
     description:
-      'Meet master gem cutters, block printers, and royal culinary artisans on private behind-the-scenes walks.',
+      'Go beyond tourist routes to meet Bagru block printers, Jaipur gem artisans, brass craftsmen, and heritage home cooks on private immersive Rajasthan walks.',
   },
   {
     path: 'styles/wildlife',
     title: 'Luxury Wildlife Safaris: Tigers & Leopards | Dune Explorer',
     description:
-      'Private 4x4 game drives in Ranthambore and Jawai leopard country with senior wildlife naturalists.',
+      'Explore Rajasthan wildlife travel styles: Ranthambore Bengal tigers, Jawai leopards, boutique jungle lodges, and bespoke multi-reserve private circuits.',
   },
   {
     path: 'experience/1',
     title: 'Royal Jaipur: Forts & Palaces Tour | Dune Explorer',
     description:
-      'Discover the Pink City with private Amber Fort exploration, City Palace, and historic Johari Bazaar walks.',
+      'Explore a curated 3-day Royal Jaipur tour covering Amber Fort, City Palace, Jantar Mantar, heritage palace stays, and licensed historian-led bazaar walks.',
   },
   {
     path: 'experience/2',
     title: 'Jaisalmer Desert Safari & Dunes | Dune Explorer',
     description:
-      'Experience the thrill of the Golden Desert in Jaisalmer with luxury glamping and private sunset dune safaris.',
+      'Book a 2-day Jaisalmer Thar Desert escape featuring private sunset camel rides, starlit dune dining, luxury tented camps, and Sonar Fort exploration.',
   },
   {
     path: 'experience/3',
     title: 'Udaipur Luxury Palaces & Wellness | Dune Explorer',
     description:
-      'Experience royal living amidst the timeless beauty of Udaipur, Lake Pichola solar-boat cruises, and Taj Lake Palace.',
+      'Spend 4 days in Udaipur with Taj Lake Palace or Oberoi Udaivilas stays, sunset Lake Pichola boat charters, City Palace tours, and Aravalli spa retreats.',
   },
   {
     path: 'experience/4',
     title: 'Desert Adventures & Thar Glamping | Dune Explorer',
     description:
-      'Experience the magic of the Thar Desert with sunset camel safaris, luxury dunes glamping, and starlit camps.',
+      'Curated 3 to 5-day Thar Desert adventures across Jaisalmer dunes with luxury canvas suites, folk evenings under the stars, and private 4x4 safaris.',
   },
   {
     path: 'experience/5',
     title: 'Wildlife & Safari: Tigers & Leopards | Dune Explorer',
     description:
-      'Private 4x4 game drives in Ranthambore and Jawai leopard country with senior wildlife naturalists.',
+      'Private 4x4 tiger and leopard safaris in Ranthambore and Jawai with senior naturalists, tented luxury lodges at Sher Bagh or Sujan, and private transfers.',
   },
   {
     path: 'experience/6',
     title: 'Heritage & Palaces Tour Rajasthan | Dune Explorer',
     description:
-      'Explore majestic forts, royal palaces, and historic shekhawati havelis across Rajasthan.',
+      'Spend 5 to 7 days exploring Rajasthan hilltop forts, Shekhawati painted havelis, royal palaces, and boutique heritage estates with a private chauffeur.',
   },
   {
     path: 'experience/7',
     title: 'Luxury Escapes & Palace Stays | Dune Explorer',
     description:
-      'Handpicked heritage palaces, luxury safari resorts, and white-glove chauffeur care with Dune Explorer.',
+      'Designed 4 to 6-day Rajasthan luxury escapes combining Taj and Oberoi palace suites, private wellness rituals, champagne cruises, and chauffeur service.',
   },
   {
     path: 'destination/jaipur',
     title: 'Jaipur Luxury Tour: The Pink City | Dune Explorer',
     description:
-      'Bespoke Jaipur travel itinerary, Rambagh Palace stays, private chauffeur transfers, and royal Amber Fort access.',
+      'Private Jaipur luxury tours featuring Rambagh Palace & Oberoi Rajvilas stays, Amber Fort priority access, artisan walks, and chauffeured SUVs. Plan today.',
   },
   {
     path: 'destination/udaipur',
@@ -300,7 +300,7 @@ export const PRERENDER_ROUTES = [
     path: 'destination/jodhpur',
     title: 'Jodhpur Luxury Tour: The Blue City | Dune Explorer',
     description:
-      'Historic Jodhpur travel itinerary, Umaid Bhawan Palace stays, Mehrangarh Fort VIP access, and private desert transfers.',
+      'Private Jodhpur luxury itineraries covering Umaid Bhawan Palace & RAAS stays, Mehrangarh Fort tours, Bishnoi village drives, and desert transfers.',
   },
   {
     path: 'destination/jaisalmer',

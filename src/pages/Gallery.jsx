@@ -232,7 +232,9 @@ const CitySliderTrack = ({ cityKey, onPhotoClick }) => {
               <div className="photo-card-inner">
                 <img
                   src={item.src}
-                  alt={`${meta.name} photograph`}
+                  alt={`${meta.name} heritage photography ${item.originalIndex + 1}`}
+                  width={isLandscape ? 660 : 344}
+                  height={isLandscape ? 440 : 574}
                   className="photo-card-img"
                   loading={globalIdx < 3 ? 'eager' : 'lazy'}
                   fetchPriority={globalIdx === 0 ? 'high' : 'auto'}
@@ -459,6 +461,8 @@ const Gallery = () => {
               <img
                 src={lightboxData.src}
                 alt="Enlarged view"
+                width="1200"
+                height="800"
                 className="lightbox-zoom-img"
                 style={{
                   transform: `scale(${zoom}) translate(${pan.x / zoom}px, ${pan.y / zoom}px)`,

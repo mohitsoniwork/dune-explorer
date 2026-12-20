@@ -144,16 +144,22 @@ const Testimonials = () => {
             </div>
             
             <div className="minimal-input-group">
+              <label htmlFor="testimonial-name" className="sr-only">Your Name</label>
               <input 
+                id="testimonial-name"
                 type="text" 
                 placeholder="Your Name" 
+                aria-label="Your Name"
                 className="minimal-input"
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 required
               />
+              <label htmlFor="testimonial-quote" className="sr-only">Your Experience</label>
               <textarea 
+                id="testimonial-quote"
                 placeholder="Tell us about your experience..." 
+                aria-label="Your Experience"
                 className="minimal-input minimal-textarea"
                 rows="2"
                 value={formData.quote}

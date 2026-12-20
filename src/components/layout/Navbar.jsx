@@ -215,7 +215,7 @@ const Navbar = () => {
         {/* Left: Brand Logo */}
         <div className="navbar-logo-col">
           <Link to="/" className="navbar-logo" aria-label="Dune Explorer — home">
-            <img src="/logo.png" alt="Dune Explorer" className="navbar-logo-img" />
+            <img src="/logo.png" alt="Dune Explorer" width="51" height="58" className="navbar-logo-img" />
           </Link>
         </div>
 

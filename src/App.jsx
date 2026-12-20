@@ -12,7 +12,7 @@ import StickyMobileCta from './components/ui/StickyMobileCta';
 import ErrorBoundary from './components/ui/ErrorBoundary';
 import './App.css';
 
-const Home = lazy(() => import('./pages/Home'));
+import Home from './pages/Home';
 const PlanJourney = lazy(() => import('./pages/PlanJourney'));
 const Destinations = lazy(() => import('./pages/Destinations'));
 const DestinationDetail = lazy(() => import('./pages/DestinationDetail'));

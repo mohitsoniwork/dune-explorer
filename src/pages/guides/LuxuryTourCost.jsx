@@ -131,6 +131,9 @@ const LuxuryTourCost = () => {
         <img
           src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Palace Stays and Tours"
+          width="1920"
+          height="1280"
+          fetchPriority="high"
           className="guide-hero-img"
         />
         <div className="guide-hero-overlay"></div>
@@ -380,7 +383,7 @@ const LuxuryTourCost = () => {
 
           <div className="related-guides-grid">
             <Link to="/best-time-to-visit-rajasthan" className="related-card">
-              <img src="/images/jodhpur-fort.webp" alt="Jodhpur Fort Rajasthan" className="related-card-img" />
+              <img src="/images/jodhpur-fort.webp" alt="Jodhpur Fort Rajasthan" width="424" height="180" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Best Time to Visit Rajasthan for Luxury Travel</h3>
                 <span className="related-card-tag">Seasonal Planning</span>
@@ -390,7 +393,7 @@ const LuxuryTourCost = () => {
             </Link>
 
             <Link to="/destinations" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Jaipur Palace and Forts" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Jaipur Palace and Forts" width="424" height="180" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Royal Cities: Jaipur, Jodhpur & Udaipur</h3>
                 <span className="related-card-tag">Destinations</span>
@@ -400,7 +403,7 @@ const LuxuryTourCost = () => {
             </Link>
 
             <Link to="/experiences" className="related-card">
-              <img src="/images/jaisalmer-dunes.jpg" alt="Thar Desert Jaisalmer" className="related-card-img" />
+              <img src="/images/jaisalmer-dunes.jpg" alt="Thar Desert Jaisalmer" width="424" height="180" className="related-card-img" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Signature Desert & Heritage Journeys</h3>
                 <span className="related-card-tag">Experiences</span>

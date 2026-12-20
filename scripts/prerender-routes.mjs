@@ -269,7 +269,10 @@ for (const r of routes) {
     </header>
     <main style="max-width: 960px; margin: 2rem auto; padding: 0 1.5rem; font-family: sans-serif; color: #3C3A33;">
       <h1 style="color: #1A1A1A;">${escapeHtml(h1Text)}</h1>
-      <p style="font-size: 1.1rem; line-height: 1.65;">${escapeHtml(leadText)}</p>${tableHtml}${linksHtml}${faqsHtml}
+      <p style="font-size: 1.1rem; line-height: 1.65;">${escapeHtml(leadText)}</p>
+      <figure style="margin: 1.25rem 0;">
+        <img src="/images/home-hero.webp" alt="${escapeHtml(h1Text)} — Dune Explorer Rajasthan" width="1500" height="1000" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 8px; display: block;" />
+      </figure>${tableHtml}${linksHtml}${faqsHtml}
       <section style="margin-top: 2.5rem; border-top: 1px solid #e2dbd0; padding-top: 1.5rem;">
         <h2 style="color: #1A1A1A; font-size: 1.3rem;">Explore All Rajasthan Luxury Travel Guides and Itineraries</h2>
         <ul style="line-height: 2; margin-top: 1rem;">

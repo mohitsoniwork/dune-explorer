@@ -726,7 +726,7 @@ export function generateLlmsTxt(routes) {
     .concat(
       `> ${BRAND_FACTS.name} is a family-run luxury travel operator based in ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country} with ${BRAND_FACTS.yearsOperating} years of regional hospitality experience. We design private custom circuits across ${BRAND_FACTS.destinationsCount} core destinations and ${BRAND_FACTS.experiencesCount} curated experiences with Toyota Innova Crysta/Fortuner chauffeurs, licensed local historians, palace hotels, desert camps, and Ranthambore safaris. Proposals are returned within ${BRAND_FACTS.responseWindow}.
 
-## Daily Tour Tiers (Verified USD Benchmarks)
+Daily Tour Tiers (Verified USD Benchmarks):
 - Boutique Heritage Luxury: $360 - $540 per person/day (4-star & 5-star heritage havelis, private SUV, licensed city guides, Jaisalmer desert camp)
 - Grand Royal Palace Tier: $700 - $1,100 per person/day (Taj Lake Palace, Rambagh Palace, Umaid Bhawan Palace, Lake Pichola charter, priority monument entry)
 - Ultra-Bespoke Signature: $1,400+ per person/day (Presidential Suites, Aman-i-Khas or SUJAN Jawai tented safaris, Jaipur sunrise balloon, 24/7 concierge)
@@ -749,10 +749,8 @@ ${experienceBullets}
 ${guideBullets}
 
 ## Contact & Operations
-- Website: ${BRAND_FACTS.url}
-- Email: ${BRAND_FACTS.email}
-- Phone / WhatsApp: ${BRAND_FACTS.phone}
-- Headquarters: ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country}
+- [Dune Explorer Official Website](${BRAND_FACTS.url}/): Bespoke luxury Rajasthan tours and itinerary inquiries
+- [Contact Concierge & WhatsApp (${BRAND_FACTS.phone})](${BRAND_FACTS.url}/contact): Jaipur operations desk (${BRAND_FACTS.email} | ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country})
 `
     )
     .normalize('NFD')

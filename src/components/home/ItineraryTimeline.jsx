@@ -133,6 +133,8 @@ const ItineraryTimeline = () => {
             <img
               src="/images/home/golden-triangle-map.jpg"
               alt="Illustrated vintage map of Northern India showing New Delhi, Agra, and Jaipur"
+              width="1152"
+              height="864"
               className="golden-map-bg"
               decoding="async"
             />

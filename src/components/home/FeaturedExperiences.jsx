@@ -211,6 +211,8 @@ const FeaturedExperiences = () => {
                   <img
                     src={exp.heroImage}
                     alt={exp.title}
+                    width="343"
+                    height="520"
                     className="experience-slide-img"
                     loading={index < 4 ? 'eager' : 'lazy'}
                     draggable={false}

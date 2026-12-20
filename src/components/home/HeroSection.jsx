@@ -50,10 +50,12 @@ const HeroSection = () => {
             key={currentIndex}
             src={heroImages[currentIndex]}
             alt="Rajasthan destination showcase"
+            width="1920"
+            height="1080"
             className="hero-image"
             fetchPriority="high"
             decoding="async"
-            initial={{ opacity: 0 }}
+            initial={currentIndex === 0 ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 1.2, ease: 'easeInOut' }}

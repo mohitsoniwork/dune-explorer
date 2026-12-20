@@ -40,7 +40,7 @@ const Footer = () => {
       <div className="container footer-container">
         <div className="footer-brand">
           <div className="footer-logo-box">
-            <img src="/logo.png" alt="Dune Explorer" className="footer-logo-img" />
+            <img src="/logo.png" alt="Dune Explorer" width="157" height="180" className="footer-logo-img" />
           </div>
           <div className="footer-socials">
             <a

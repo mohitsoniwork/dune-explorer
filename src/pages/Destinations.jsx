@@ -36,6 +36,9 @@ const Destinations = () => {
         <img
           src="/images/home-hero.webp"
           alt="Rajasthan Architecture"
+          width="1500"
+          height="1000"
+          fetchPriority="high"
           className="destinations-hero-img"
         />
         <div className="destinations-hero-overlay"></div>

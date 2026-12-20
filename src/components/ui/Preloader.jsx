@@ -172,6 +172,8 @@ const Preloader = ({ isLoading, onComplete }) => {
                         key={currentDestination.id}
                         src={currentDestination.image}
                         alt={currentDestination.alt}
+                        width="210"
+                        height="280"
                         className="preloader-photo-img"
                         initial={
                           prefersReducedMotion

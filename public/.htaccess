@@ -1,13 +1,21 @@
+ErrorDocument 404 /index.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
-  # Keep root index untouched
+  # Keep root and index untouched
+  RewriteRule ^$ - [L]
   RewriteRule ^index\.html$ - [L]
 
   # Redirect non-root trailing-slash URLs to slashless canonical (avoids Apache DirectorySlash canonical mismatch)
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Return real HTTP 404 for nonexistent discovery/feed/data files (avoids SPA 200 soft-404s)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(\.well-known/|.*\.(xml|json|md|txt|ya?ml)$) - [R=404,L]
 
   # Internally serve prerendered flat HTML files for clean extensionless routes
   RewriteCond %{REQUEST_FILENAME} !-f
@@ -15,10 +23,14 @@
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.+?)/?$ /$1.html [L]
 
-  # SPA fallback for dynamic or unmatched routes
+  # SPA fallback for valid React alias routes not in prerender list
+  RewriteCond %{REQUEST_URI} ^/(blog|destinations/[^/]+)$
+  RewriteRule . /index.html [L]
+
+  # Return real HTTP 404 (rendering React NotFound via ErrorDocument) for unknown paths
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+  RewriteRule . - [R=404,L]
 </IfModule>
 
 # UTF-8 default encoding for plain-text endpoints (llms.txt, robots.txt)
@@ -26,14 +38,21 @@ AddDefaultCharset UTF-8
 
 # Security and caching headers
 <IfModule mod_headers.c>
+  # Security hardening headers
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
   # Cache static assets
   <FilesMatch "\.(css|js|webp|avif|jpg|jpeg|png|svg|woff2|woff|ttf)$">
     Header set Cache-Control "max-age=31536000, public, immutable"
   </FilesMatch>
 
-  # HTML, XML and JSON should revalidate
+  # HTML, XML, JSON and TXT revalidate without blocking browser bfcache
   <FilesMatch "\.(html|xml|json|txt)$">
-    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Cache-Control "public, max-age=0, must-revalidate"
   </FilesMatch>
 </IfModule>
 

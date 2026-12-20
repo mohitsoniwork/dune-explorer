@@ -142,6 +142,8 @@ const WhyChooseUs = () => {
               <img
                 src="/images/jodhpur-fort.webp"
                 alt="Mehrangarh Fort rising over the Blue City of Jodhpur"
+                width="562"
+                height="1000"
                 className="why-image"
                 loading="eager"
                 fetchPriority="high"

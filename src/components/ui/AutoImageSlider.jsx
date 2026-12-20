@@ -48,6 +48,8 @@ const AutoImageSlider = ({ images, alt, className = '' }) => {
           key={currentIndex}
           src={currentSrc}
           alt={`${alt} - view ${currentIndex + 1}`}
+          width="640"
+          height="480"
           className="auto-slider-image"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}

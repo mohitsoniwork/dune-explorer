@@ -36,6 +36,14 @@ const faqItems = [
     a: 'A booking deposit confirms your itinerary, with the balance due before departure. See our Payment Policy for full installment and cancellation terms, or contact us directly if plans shift.',
   },
   {
+    q: 'Does a private Rajasthan driver quote include fuel, state permits, tolls, and driver lodging?',
+    a: 'Yes. Every Dune Explorer luxury tour package covers fuel, highway tolls, interstate permits across Delhi, Agra, and Rajasthan, parking fees, and separate driver lodging and meal allowances in writing.',
+  },
+  {
+    q: 'How does Dune Explorer guarantee zero commissioned shopping stops in Jaipur?',
+    a: 'We pay our vetted chauffeurs fair retainers rather than relying on shop kickbacks, and enforce a strict written no-shopping-detour policy so you never face pressured gem or carpet emporiums.',
+  },
+  {
     q: 'Do you include flights or international travel?',
     a: 'Our itineraries cover accommodation, transport, guides, and curated activities within India. International flights are booked separately, and our team advises on optimal connections.',
   },

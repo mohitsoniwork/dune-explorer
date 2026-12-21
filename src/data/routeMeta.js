@@ -52,9 +52,9 @@ function truncateAtBoundary(text, maxLength) {
 export const PRERENDER_ROUTES = [
   {
     path: '',
-    title: 'Luxury Rajasthan Tours & Tailored Holidays | Dune Explorer',
+    title: 'Luxury Rajasthan Tours & Tour Packages | Dune Explorer',
     description:
-      'Bespoke luxury Rajasthan tours. Private palace stays, royal desert camps, and chauffeured itineraries curated for discerning travellers. Enquire today.',
+      'Bespoke luxury Rajasthan tour packages & private tours. Palace hotels, Jaisalmer desert camps, and chauffeured SUVs curated in Jaipur.',
   },
   {
     path: 'luxury-rajasthan-tour-packages-usa',
@@ -72,7 +72,7 @@ export const PRERENDER_ROUTES = [
     path: 'luxury-rajasthan-tour-packages-australia',
     title: 'Rajasthan Luxury Tours from Australia | Dune Explorer',
     description:
-      'Luxury Rajasthan tours from Australia with private palace stays, chauffeured SUVs, Sydney & Melbourne flight tips, and clear AUD/USD pricing from Jaipur experts.',
+      'Luxury Rajasthan tours from Australia with palace stays, private SUVs, Sydney & Melbourne flight tips, and clear USD pricing from Jaipur.',
   },
   {
     path: 'luxury-rajasthan-tour-packages-japan',
@@ -106,9 +106,9 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: 'luxury-jaisalmer-desert-camps',
-    title: 'Luxury Jaisalmer Desert Camps Guide | Dune Explorer',
+    title: 'Luxury Desert Camp in Jaisalmer (2026) | Dune Explorer',
     description:
-      'Compare the finest Thar Desert luxury camps, private dune glamping, and royal desert safaris in Jaisalmer by Dune Explorer.',
+      'Compare top luxury desert camps in Jaisalmer: The Serai, Suryagarh, and private Khuri dune camps with camel safaris and starlit dining.',
   },
   {
     path: 'luxury-ranthambore-tiger-safari',
@@ -136,15 +136,15 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: 'guides',
-    title: 'Luxury Rajasthan Travel Guides & Tips | Dune Explorer',
+    title: 'Rajasthan Tour Packages & Travel Guides | Dune Explorer',
     description:
-      'Expert Rajasthan luxury travel guides. Explore palace hotel itineraries, seasonal tour costs, desert glamping, and private chauffeur guidance by Dune Explorer.',
+      'Explore bespoke Rajasthan tour packages, palace hotel itineraries, Jaisalmer camp rates, safari comparisons, and private chauffeur guides.',
   },
   {
     path: 'destinations',
-    title: 'Custom Golden Triangle & Rajasthan Stays | Dune Explorer',
+    title: 'Rajasthan Tour Packages & Royal Stays | Dune Explorer',
     description:
-      'Explore the royal cities of Jaipur, Udaipur, Jodhpur, Jaisalmer, and Ranthambore with bespoke private journeys by Dune Explorer.',
+      'Explore private Rajasthan tour packages across Jaipur, Udaipur, Jodhpur, Jaisalmer desert camps, Ranthambore, and Pushkar with private SUVs.',
   },
   {
     path: 'experiences',
@@ -250,9 +250,9 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: 'experience/2',
-    title: 'Jaisalmer Desert Safari & Dunes | Dune Explorer',
+    title: 'Jaisalmer Luxury Desert Camp & Safari | Dune Explorer',
     description:
-      'Book a 2-day Jaisalmer Thar Desert escape featuring private sunset camel rides, starlit dune dining, luxury tented camps, and Sonar Fort exploration.',
+      'Book a 2-day Jaisalmer luxury desert camp escape with sunset camel rides, starlit dune dining, luxury tented suites, and Sonar Fort tours.',
   },
   {
     path: 'experience/3',
@@ -304,9 +304,9 @@ export const PRERENDER_ROUTES = [
   },
   {
     path: 'destination/jaisalmer',
-    title: 'Jaisalmer Luxury Tour: Golden Desert | Dune Explorer',
+    title: 'Jaisalmer Luxury Desert Camp & Tour | Dune Explorer',
     description:
-      'Private Jaisalmer travel itinerary, Suryagarh and luxury desert camp glamping, living golden fort walks, and private dune safaris.',
+      'Private Jaisalmer tour packages, luxury desert camp stays in Bherwa and Khuri, Suryagarh glamping, living fort walks, and dune safaris.',
   },
   {
     path: 'destination/ranthambore',
@@ -319,6 +319,36 @@ export const PRERENDER_ROUTES = [
     title: 'Pushkar Luxury Tour: Sacred Oasis | Dune Explorer',
     description:
       'Serene Pushkar travel itinerary, luxury pool villas, private Vedic sunset aarti blessings, and sacred desert lake walks.',
+  },
+  {
+    path: 'golden-triangle-with-rajasthan-luxury-tour',
+    title: 'Golden Triangle & Rajasthan Luxury Tour | Dune Explorer',
+    description:
+      'Private Golden Triangle tour packages linking Delhi, Agra Taj Mahal, Jaipur, and Udaipur with palace hotels and a Toyota Innova Crysta chauffeur.',
+  },
+  {
+    path: 'jawai-leopard-safari-rajasthan',
+    title: 'Jawai Leopard Safari vs Ranthambore | Dune Explorer',
+    description:
+      'Compare Jawai leopard safaris and Ranthambore tiger safaris in Rajasthan: SUJAN Jawai camps, open-year sightings, best routes, and private 4x4 rates.',
+  },
+  {
+    path: '7-day-rajasthan-luxury-tour',
+    title: '7-Day Luxury Rajasthan Tour Package | Dune Explorer',
+    description:
+      'A 7-day luxury Rajasthan tour package covering Jaipur, Jodhpur, and Udaipur or Jaisalmer by private chauffeur SUV, palace hotels, and custom quote.',
+  },
+  {
+    path: '14-day-grand-rajasthan-luxury-itinerary',
+    title: '14-Day Grand Rajasthan Tour Package | Dune Explorer',
+    description:
+      'The complete 14-day luxury Rajasthan tour package covering Delhi, Agra, Ranthambore, Jaipur, Jodhpur, Jaisalmer desert camps, Jawai, and Udaipur.',
+  },
+  {
+    path: 'rajasthan-private-driver-safety-tipping-guide',
+    title: 'Rajasthan Safety, Tipping & Driver FAQ | Dune Explorer',
+    description:
+      'Honest guide to Rajasthan travel safety, solo female & senior comfort, avoiding Jaipur shopping scams, tipping private drivers, and all-in car quotes.',
   },
 ];
 

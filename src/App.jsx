@@ -40,6 +40,11 @@ const UkPackages = lazy(() => import('./pages/guides/UkPackages'));
 const UsPackages = lazy(() => import('./pages/guides/UsPackages'));
 const AustraliaPackages = lazy(() => import('./pages/guides/AustraliaPackages'));
 const JapanPackages = lazy(() => import('./pages/guides/JapanPackages'));
+const GoldenTriangleRajasthan = lazy(() => import('./pages/guides/GoldenTriangleRajasthan'));
+const JawaiLeopardSafari = lazy(() => import('./pages/guides/JawaiLeopardSafari'));
+const SevenDayItinerary = lazy(() => import('./pages/guides/SevenDayItinerary'));
+const FourteenDayItinerary = lazy(() => import('./pages/guides/FourteenDayItinerary'));
+const RajasthanSafetyTippingGuide = lazy(() => import('./pages/guides/RajasthanSafetyTippingGuide'));
 const GuidesHub = lazy(() => import('./pages/GuidesHub'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
@@ -72,6 +77,11 @@ function AnimatedRoutes() {
         <Route path="/luxury-rajasthan-tour-packages-usa" element={<UsPackages />} />
         <Route path="/luxury-rajasthan-tour-packages-australia" element={<AustraliaPackages />} />
         <Route path="/luxury-rajasthan-tour-packages-japan" element={<JapanPackages />} />
+        <Route path="/golden-triangle-with-rajasthan-luxury-tour" element={<GoldenTriangleRajasthan />} />
+        <Route path="/jawai-leopard-safari-rajasthan" element={<JawaiLeopardSafari />} />
+        <Route path="/7-day-rajasthan-luxury-tour" element={<SevenDayItinerary />} />
+        <Route path="/14-day-grand-rajasthan-luxury-itinerary" element={<FourteenDayItinerary />} />
+        <Route path="/rajasthan-private-driver-safety-tipping-guide" element={<RajasthanSafetyTippingGuide />} />
         <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/payment-policy" element={<PaymentPolicy />} />

@@ -258,9 +258,9 @@ const BestTimeToVisit = () => {
               </div>
 
               <div className="guide-callout" style={{ borderLeftColor: 'var(--color-forest)' }}>
-                <h4>2. For Tiger Safaris in Ranthambore (November to May)</h4>
+                <h4>2. For Tiger &amp; Leopard Safaris (Ranthambore &amp; Jawai)</h4>
                 <p>
-                  Park reopens October 1st. Mild weather runs November to February. Highest photographic sighting frequency happens March to May when heat draws tigers to prominent water holes.
+                  Ranthambore reopens October 1st through June 30 (March to May offers top waterhole tiger frequency). Traveling July to September? Compare <Link to="/jawai-leopard-safari-rajasthan">Jawai leopard safaris vs Ranthambore</Link> since Jawai stays open year-round, or browse <Link to="/7-day-rajasthan-luxury-tour">7-day luxury Rajasthan tour packages</Link>.
                 </p>
               </div>
 

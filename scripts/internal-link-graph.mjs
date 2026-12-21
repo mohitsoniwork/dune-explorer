@@ -41,6 +41,11 @@ const GUIDE_SLUGS = {
   'src/pages/guides/TigerSafari.jsx': '/luxury-ranthambore-tiger-safari',
   'src/pages/guides/UkPackages.jsx': '/luxury-rajasthan-tour-packages-uk',
   'src/pages/guides/UsPackages.jsx': '/luxury-rajasthan-tour-packages-usa',
+  'src/pages/guides/GoldenTriangleRajasthan.jsx': '/golden-triangle-with-rajasthan-luxury-tour',
+  'src/pages/guides/JawaiLeopardSafari.jsx': '/jawai-leopard-safari-rajasthan',
+  'src/pages/guides/SevenDayItinerary.jsx': '/7-day-rajasthan-luxury-tour',
+  'src/pages/guides/FourteenDayItinerary.jsx': '/14-day-grand-rajasthan-luxury-itinerary',
+  'src/pages/guides/RajasthanSafetyTippingGuide.jsx': '/rajasthan-private-driver-safety-tipping-guide',
 };
 
 const PAGE_SLUGS = {

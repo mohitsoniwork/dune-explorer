@@ -69,6 +69,14 @@ const benefitsList = [
 
 const driverFaqs = [
   {
+    q: 'Does a private Rajasthan driver quote include fuel, state permits, tolls, and driver lodging?',
+    a: 'Yes. Every Dune Explorer chauffeur quote includes fuel, interstate border taxes between Delhi, Agra, and Rajasthan, highway FASTag tolls, parking fees, and separate driver lodging/meals in writing.',
+  },
+  {
+    q: 'How do private tour operators guarantee no commission-shopping stops in Jaipur?',
+    a: 'Commission traps occur when drivers take discounted fares and chase emporium kickbacks. Dune Explorer pays vetted drivers fair retainers and enforces a strict zero-shopping-detour clause on every route (see our Safety & Tipping Standards guide).',
+  },
+  {
     q: 'Does the driver stay in the same hotels as the guests?',
     a: 'No. Premier luxury palace hotels and boutique havelis provide dedicated driver quarters, or Dune Explorer arranges separate vetted driver accommodation and daily meal allowances nearby. You never need to manage or pay for driver lodging.',
   },
@@ -314,6 +322,18 @@ const PrivateDriverGuide = () => {
                 </p>
                 <Link to="/10-day-luxury-rajasthan-itinerary" style={{ color: 'var(--color-sand)', fontWeight: 600, textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
                   View 10-Day Route <ArrowRight size={15} />
+                </Link>
+              </div>
+
+              <div className="sidebar-card">
+                <h4 style={{ fontFamily: 'var(--font-heading)', marginTop: 0, marginBottom: '0.4rem' }}>
+                  Safety, Scams &amp; Tipping Rules
+                </h4>
+                <p style={{ fontSize: '0.88rem', color: 'var(--color-text-dim)', marginBottom: '1rem' }}>
+                  Read solo female safety advice, tipping tables in USD/INR, and scam avoidance checks.
+                </p>
+                <Link to="/rajasthan-private-driver-safety-tipping-guide" style={{ color: 'var(--color-sand)', fontWeight: 600, textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+                  Read Protection Guide <ArrowRight size={15} />
                 </Link>
               </div>
 

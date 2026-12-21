@@ -123,6 +123,11 @@ for (const r of routes) {
     html = html.replace('</head>', `\n    <meta property="og:url" content="${url}" />\n  </head>`);
   }
 
+  // Keep WebSite site-name schema on the homepage only per Google guidelines
+  if (r.path) {
+    html = html.replace(/\s*<!-- JSON-LD: WebSite \(Site Name for Google Search\) -->\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/i, '');
+  }
+
   // Structured JSON-LD schemas
   const schemasToInject = [];
   const cleanTitle = (snapshot?.h1 || r.title.split('|')[0]).trim();
@@ -173,6 +178,7 @@ for (const r of routes) {
       r.path.includes('safari') ||
       r.path.includes('camps') ||
       r.path.includes('honeymoon') ||
+      r.path.includes('luxury-tour') ||
       r.path.startsWith('destination/') ||
       r.path.startsWith('experience/')
     ) {

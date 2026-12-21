@@ -35,8 +35,8 @@ const desertCampsList = [
 
 const desertFaqs = [
   {
-    q: 'Why should luxury travelers avoid the commercial Sam Sand Dunes?',
-    a: 'Sam Sand Dunes has become heavily commercialised with hundreds of noisy tourist camps, loud generators, dune buggies, and crowded camel rides. For a genuine luxury and romantic experience, you must stay in private desert conservancies or secluded dunes (such as Bherwa, Khuri, or private concessions) where peace, silence, and dark starlit skies prevail.',
+    q: 'Which area is best for a luxury desert camp in Jaisalmer: Khuri, Bherwa, or Sam Sand Dunes?',
+    a: 'For a peaceful Jaisalmer luxury desert camp, choose private desert reserves in Bherwa or secluded Khuri dunes rather than crowded Sam Sand Dunes, which suffers from loud generators, dune buggies, and mass tourist rows.',
   },
   {
     q: 'How cold does the Thar Desert get at night?',
@@ -44,7 +44,7 @@ const desertFaqs = [
   },
   {
     q: 'Do luxury desert tents have private en-suite bathrooms and running hot water?',
-    a: 'Yes. True luxury glamping tents are built with solid permanent or semi-permanent en-suite stone/canvas bathrooms featuring flushing toilets, walk-in showers with pressurized running hot water, luxury toiletries, and plush bathrobes.',
+    a: 'Yes. True luxury glamping tents at any reputable luxury camp in Jaisalmer feature stone/canvas en-suite bathrooms, flushing toilets, pressurized hot showers, and personalized Khidmatgar butler service.',
   },
   {
     q: 'How many nights should I spend in a Jaisalmer desert camp?',
@@ -81,9 +81,9 @@ const DesertCamps = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9 }}
         >
-          <h1>Luxury Jaisalmer Desert Camp Stay: Where to Sleep Under the Dunes</h1>
+          <h1>Luxury Desert Camp in Jaisalmer: Best Private Thar Camps</h1>
           <p className="guide-hero-sub">
-            How to experience the timeless magic of the Thar Desert in absolute luxury: comparing private camps, tent styles, sunset camel safaris, and dining under the stars.
+            Compare top luxury camps in Jaisalmer away from crowded Sam Dunes: private Bherwa and Khuri tents, sunset camel safaris, and starlit dining.
           </p>
         </motion.div>
       </header>
@@ -111,7 +111,7 @@ const DesertCamps = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                For a quiet luxury desert camp in <Link to="/destination/jaisalmer">Jaisalmer</Link>, skip crowded Sam Sand Dunes and book private desert areas in Bherwa or Khuri: <Link to="/experience/2">The Serai by SUJAN ($1,100-$1,950+/night)</Link>, Suryagarh Desert Pavilions ($500-$990/night), or Dune Explorer Mobile Glamping ($360-$650/night). <Link to="/plan-journey">Reserve your private Thar Desert camp</Link>.
+                For a quiet luxury desert camp in <Link to="/destination/jaisalmer">Jaisalmer</Link>, skip crowded Sam Sand Dunes and book private dunes in Bherwa or Khuri: <Link to="/experience/2">The Serai by SUJAN ($1,100-$1,950+/night)</Link>, Suryagarh Desert Pavilions ($500-$990/night), or Dune Explorer Mobile Glamping ($360-$650/night). Pair your stay with a <Link to="/7-day-rajasthan-luxury-tour">7-day</Link> or <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-day tour</Link>, or <Link to="/plan-journey">reserve your Jaisalmer camp</Link>.
               </p>
 
               <h2>Which Jaisalmer luxury desert camp is best for you?</h2>

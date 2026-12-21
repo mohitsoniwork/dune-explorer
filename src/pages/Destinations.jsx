@@ -48,7 +48,7 @@ const Destinations = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          <h1>Boutique Heritage Palaces & Rajasthan Destinations</h1>
+          <h1>Rajasthan Tour Packages &amp; Heritage Destinations</h1>
           <p>{rajasthanOverview.description}</p>
         </motion.div>
       </header>

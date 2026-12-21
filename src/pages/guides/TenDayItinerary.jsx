@@ -242,9 +242,9 @@ const TenDayItinerary = () => {
                 Navigating Rajasthan with a dedicated private driver transforms travel days into relaxed scenic excursions. Instead of waiting at railway stations or navigating domestic security lines, you travel in a spacious, climate-controlled luxury SUV with chilled bottled water and mobile Wi-Fi.
               </p>
               <div className="guide-callout">
-                <h4>Flexible En-Route Stops</h4>
+                <h4>Flexible En-Route Stops &amp; Alternative Lengths</h4>
                 <p>
-                  Having a private chauffeur means you can stop at <Link to="/destination/pushkar">sacred Lake Pushkar</Link> between Jaipur and Jodhpur, meet artisans for <Link to="/styles/local">authentic local experiences</Link>, plan a secluded <Link to="/experience/2">Jaisalmer desert safari</Link>, or reserve <Link to="/experience/4">private Thar Desert adventures</Link> along quiet dunes.
+                  Having a private chauffeur means you can stop at <Link to="/destination/pushkar">sacred Lake Pushkar</Link>, join <Link to="/styles/local">authentic cultural walks</Link>, reserve <Link to="/experience/4">private Thar Desert adventures</Link>, or book a <Link to="/experience/2">Jaisalmer luxury desert camp</Link>. Looking for a shorter or longer trip? Compare our <Link to="/7-day-rajasthan-luxury-tour">7-day Rajasthan tour packages</Link>, <Link to="/golden-triangle-with-rajasthan-luxury-tour">Golden Triangle extensions</Link>, or the <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-day grand itinerary</Link>.
                 </p>
               </div>
 

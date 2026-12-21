@@ -1,6 +1,6 @@
 import { useRef, useState, useEffect } from 'react';
 import { motion, useScroll, useTransform, useReducedMotion } from 'framer-motion';
-import { ShieldCheck, Users, Star, Award, BadgeCheck, Headset } from 'lucide-react';
+import { Scissors, Compass, UserCheck, ShieldCheck, Award, BadgeCheck, Headset } from 'lucide-react';
 import './WhyChooseUs.css';
 
 const WhyChooseUs = () => {
@@ -28,19 +28,24 @@ const WhyChooseUs = () => {
 
   const features = [
     {
+      icon: <Scissors className="feature-icon" size={24} aria-hidden="true" />,
+      title: '100% Tailor Made',
+      desc: 'Designed around your travel dates, private pace, heritage palaces or Jaisalmer desert camps, with an itemized quote in 24 hours.'
+    },
+    {
+      icon: <Compass className="feature-icon" size={24} aria-hidden="true" />,
+      title: 'Expert Local Knowledge',
+      desc: 'Family-run Jaipur specialists with 20+ years across Rajasthan; one dedicated planner handles your trip from arrival to departure.'
+    },
+    {
+      icon: <UserCheck className="feature-icon" size={24} aria-hidden="true" />,
+      title: 'Vetted Guides & Chauffeurs',
+      desc: 'Reference-checked licensed historians, multi-language guides on request, Toyota Crysta drivers, and strict zero-shopping-detour rules.'
+    },
+    {
       icon: <ShieldCheck className="feature-icon" size={24} aria-hidden="true" />,
-      title: 'Secure & Trusted',
-      desc: 'Certified guides and safe travels'
-    },
-    {
-      icon: <Users className="feature-icon" size={24} aria-hidden="true" />,
-      title: 'Local Experts',
-      desc: 'Authentic stories from Rajasthan'
-    },
-    {
-      icon: <Star className="feature-icon" size={24} aria-hidden="true" />,
-      title: 'Premium Service',
-      desc: '24/7 concierge support on your trip'
+      title: 'Trusted Direct Service',
+      desc: '24/7 WhatsApp concierge, direct Jaipur pricing with no middleman markup, and all tolls, state permits, fuel, and driver lodging included.'
     }
   ];
 
@@ -66,7 +71,7 @@ const WhyChooseUs = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             >
-              We don't just show you Rajasthan; we let you live it. Our team of local experts
+              We don't just show you Rajasthan, we let you live it. Our team of local experts
               curates journeys that go beyond the guidebooks, offering exclusive access to
               hidden gems, private palaces, and authentic cultural encounters.
             </motion.p>

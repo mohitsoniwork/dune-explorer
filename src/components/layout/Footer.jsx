@@ -135,39 +135,41 @@ const Footer = () => {
               <WhatsAppIcon />
             </button>
           </div>
-          <div className="footer-tripadvisor-badge">
-            <div id="TA_rated883" className="TA_rated">
-              <ul id="fwLYIhEFGclE" className="TA_links EZq958">
-                <li id="QrFARfIBkW0a" className="Pxsu0It">
-                  <a
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
-                  >
-                    <img
-                      src="https://www.tripadvisor.com/img/cdsi/img2/badges/ollie-11424-2.gif"
-                      alt="TripAdvisor"
-                      width="37"
-                      height="22"
-                    />
-                  </a>
-                </li>
-              </ul>
+          <div className="footer-badges">
+            <div className="footer-tripadvisor-badge">
+              <div id="TA_rated883" className="TA_rated">
+                <ul id="fwLYIhEFGclE" className="TA_links EZq958">
+                  <li id="QrFARfIBkW0a" className="Pxsu0It">
+                    <a
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
+                    >
+                      <img
+                        src="https://www.tripadvisor.com/img/cdsi/img2/badges/ollie-11424-2.gif"
+                        alt="TripAdvisor"
+                        width="37"
+                        height="22"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
             </div>
+            <a
+              href="https://tourist.com/p/130271?s=website"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-tourist-badge"
+            >
+              <img
+                src="https://badge.tourist.com/badge/130271.svg?variant=offer&theme=dark&msg=discount&lang=en&v=2"
+                width="280"
+                height="84"
+                alt="Tourist Friendly – special offers for Tourist Card holders"
+              />
+            </a>
           </div>
-          <a
-            href="https://tourist.com/p/130271?s=website"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="footer-tourist-badge"
-          >
-            <img
-              src="https://badge.tourist.com/badge/130271.svg?variant=offer&theme=dark&msg=discount&lang=en&v=2"
-              width="280"
-              height="84"
-              alt="Tourist Friendly – special offers for Tourist Card holders"
-            />
-          </a>
         </div>
 
         <div className="footer-links">
@@ -175,26 +177,20 @@ const Footer = () => {
             <h3>Explore</h3>
             <Link to="/destinations">Destinations</Link>
             <Link to="/experiences">Experiences</Link>
+            <Link to="/stories">Stories</Link>
+            <Link to="/guides">Travel Guides</Link>
             <Link to="/about">About Us</Link>
             <Link to="/plan-journey">Plan Your Journey</Link>
           </div>
-          <div className="footer-column footer-column-guides">
-            <h3>Guides</h3>
-            <div className="footer-guides-grid">
-              <Link to="/guides">All Travel Guides Hub</Link>
-              <Link to="/luxury-rajasthan-tour-packages-usa">US Tour Packages</Link>
-              <Link to="/luxury-rajasthan-tour-packages-uk">UK Tour Packages</Link>
-              <Link to="/luxury-rajasthan-tour-packages-australia">Australia Packages</Link>
-              <Link to="/luxury-rajasthan-tour-packages-japan">Japan Packages</Link>
-              <Link to="/10-day-luxury-rajasthan-itinerary">10-Day Luxury Route</Link>
-              <Link to="/rajasthan-palace-hotel-itinerary">Palace Hotels Guide</Link>
-              <Link to="/luxury-jaisalmer-desert-camps">Desert Camps Guide</Link>
-              <Link to="/luxury-ranthambore-tiger-safari">Tiger Safari Guide</Link>
-              <Link to="/rajasthan-luxury-honeymoon">Honeymoon Tours</Link>
-              <Link to="/palace-on-wheels-vs-royal-rajasthan">Luxury Trains Guide</Link>
-              <Link to="/private-rajasthan-tour-driver-guide">Driver &amp; Guide Info</Link>
-              <Link to="/luxury-rajasthan-tour-cost">Tour Cost Guide</Link>
-              <Link to="/best-time-to-visit-rajasthan">Best Time to Visit</Link>
+          <div className="footer-column footer-column-destinations">
+            <h3>Destinations</h3>
+            <div className="footer-destinations-list">
+              <Link to="/destination/jaipur">Jaipur Tours</Link>
+              <Link to="/destination/udaipur">Udaipur Tours</Link>
+              <Link to="/destination/jodhpur">Jodhpur Tours</Link>
+              <Link to="/destination/jaisalmer">Jaisalmer Desert</Link>
+              <Link to="/destination/ranthambore">Ranthambore Safari</Link>
+              <Link to="/destination/pushkar">Pushkar Oasis</Link>
             </div>
           </div>
           <div className="footer-column footer-column-support">
@@ -221,8 +217,32 @@ const Footer = () => {
               +91 63750 60566
             </a>
           </p>
+          <p className="footer-contact-row">
+            <span>Based in:</span> <span>Jaipur, Rajasthan, India</span>
+          </p>
         </div>
       </div>
+      <nav className="container footer-guides-spread" aria-label="Rajasthan Tour Packages and Travel Guides">
+        <Link to="/guides">Rajasthan Tour Packages &amp; Guides</Link>
+        <Link to="/7-day-rajasthan-luxury-tour">7-Day Luxury Rajasthan Tour Package</Link>
+        <Link to="/10-day-luxury-rajasthan-itinerary">10-Day Luxury Rajasthan Itinerary</Link>
+        <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-Day Grand Rajasthan Tour Package</Link>
+        <Link to="/golden-triangle-with-rajasthan-luxury-tour">Golden Triangle With Rajasthan Tour</Link>
+        <Link to="/luxury-jaisalmer-desert-camps">Luxury Desert Camp in Jaisalmer</Link>
+        <Link to="/rajasthan-palace-hotel-itinerary">Best Palace Hotels in Rajasthan</Link>
+        <Link to="/jawai-leopard-safari-rajasthan">Jawai Leopard Safari vs Ranthambore</Link>
+        <Link to="/luxury-ranthambore-tiger-safari">Luxury Ranthambore Tiger Safari</Link>
+        <Link to="/rajasthan-luxury-honeymoon">Rajasthan Luxury Honeymoon Tour</Link>
+        <Link to="/palace-on-wheels-vs-royal-rajasthan">Palace on Wheels vs Royal Rajasthan</Link>
+        <Link to="/private-rajasthan-tour-driver-guide">Private Rajasthan Driver &amp; Guide</Link>
+        <Link to="/rajasthan-private-driver-safety-tipping-guide">Rajasthan Safety, Scams &amp; Tipping</Link>
+        <Link to="/luxury-rajasthan-tour-cost">Luxury Rajasthan Tour Cost</Link>
+        <Link to="/best-time-to-visit-rajasthan">Best Time to Visit Rajasthan</Link>
+        <Link to="/luxury-rajasthan-tour-packages-usa">Rajasthan Tour Packages USA</Link>
+        <Link to="/luxury-rajasthan-tour-packages-uk">Rajasthan Tour Packages UK</Link>
+        <Link to="/luxury-rajasthan-tour-packages-australia">Rajasthan Tours Australia</Link>
+        <Link to="/luxury-rajasthan-tour-packages-japan">Rajasthan Tours Japan</Link>
+      </nav>
       <div className="footer-bottom text-center">
         <p>&copy; {new Date().getFullYear()} Dune Explorer. All rights reserved.</p>
       </div>

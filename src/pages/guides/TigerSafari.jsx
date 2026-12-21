@@ -58,6 +58,10 @@ const safariFaqs = [
     a: 'Ranthambore safari permits are heavily restricted by the Rajasthan Forest Department to protect wildlife. Core zones (1 to 5) routinely sell out 90 to 120 days in advance. We recommend booking your journey 3 to 4 months ahead so we can secure premium zones and top naturalists.',
   },
   {
+    q: 'Are Ranthambore private Gypsy safaris guaranteed Zones 1-5 with permits included?',
+    a: 'Yes, when reserved 90 to 120 days ahead: Dune Explorer secures official Rajasthan Forest Department private Gypsy permits prioritizing core lake Zones 1-5 inside your itemized safari quote with naturalist fees covered.',
+  },
+  {
     q: 'How many safaris should I do for a guaranteed tiger sighting?',
     a: 'While wildlife in the wild can never be 100% guaranteed, doing 3 to 4 game drives (a mix of early morning and late afternoon safaris) with expert trackers gives our guests a greater than 90% chance of observing Bengal tigers in their natural habitat.',
   },
@@ -258,6 +262,18 @@ const TigerSafari = () => {
                 >
                   <MessageCircle size={17} /> Ask Safari Specialist
                 </a>
+              </div>
+
+              <div className="sidebar-card">
+                <h4 style={{ fontFamily: 'var(--font-heading)', marginTop: 0, marginBottom: '0.4rem' }}>
+                  Jawai vs Ranthambore
+                </h4>
+                <p style={{ fontSize: '0.88rem', color: 'var(--color-text-dim)', marginBottom: '1rem' }}>
+                  Compare Bengal tiger Zones 1-10 with year-round granite-hill leopard drives in Jawai.
+                </p>
+                <Link to="/jawai-leopard-safari-rajasthan" style={{ color: 'var(--color-sand)', fontWeight: 600, textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+                  Compare Safaris <ArrowRight size={15} />
+                </Link>
               </div>
 
               <div className="sidebar-card">

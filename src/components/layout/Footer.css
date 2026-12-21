@@ -3,24 +3,25 @@
 .footer {
   background-color: var(--color-bg-dark);
   color: var(--color-ivory);
-  padding-top: var(--spacing-xl);
+  padding-top: 3.5rem;
   border-top: 1px solid var(--color-border-subtle);
 }
 
 .footer-container {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 2fr) minmax(0, 1fr);
-  gap: var(--spacing-lg);
-  margin-bottom: var(--spacing-lg);
+  grid-template-columns: minmax(220px, auto) minmax(0, 1fr) minmax(220px, auto);
+  gap: 2.5rem;
+  align-items: start;
+  margin-bottom: 2rem;
 }
 
 .footer-logo-box {
   display: inline-block;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
 }
 
 .footer-logo-img {
-  height: 180px;
+  height: 156px;
   width: auto;
   object-fit: contain;
   display: block;
@@ -145,9 +146,17 @@
   transform: scale(0.98);
 }
 
+.footer-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+}
+
 .footer-tripadvisor-badge {
-  margin-top: 20px;
-  max-width: 190px;
+  margin-top: 0;
+  max-width: 160px;
 }
 
 .footer-tripadvisor-badge .TA_rated {
@@ -174,14 +183,14 @@
 
 .footer-tourist-badge {
   display: inline-block;
-  margin-top: 14px;
+  margin-top: 0;
   max-width: 100%;
   border-radius: 8px;
 }
 
 .footer-tourist-badge img {
   display: block;
-  width: 190px;
+  width: 160px;
   max-width: 100%;
   height: auto;
   border: 0;
@@ -193,8 +202,15 @@
 }
 
 .footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  justify-items: start;
+}
+
+.footer-destinations-list {
   display: flex;
-  justify-content: space-around;
+  flex-direction: column;
 }
 
 .footer-column h3 {
@@ -317,17 +333,49 @@
   cursor: not-allowed;
 }
 
+.footer-guides-spread {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem 1.35rem;
+  margin: 0 auto 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border-dark-subtle);
+  text-align: center;
+}
+
+.footer-guides-spread a {
+  color: var(--color-ivory);
+  opacity: 0.78;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-guides-spread a:hover {
+  color: var(--color-gold);
+  opacity: 1;
+}
+
+.footer-guides-spread a:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.footer-guides-spread a:active {
+  transform: scale(0.98);
+}
+
 .footer-bottom {
   padding: var(--spacing-md) 0;
   border-top: 1px solid var(--color-border-dark-subtle);
   color: var(--color-ivory);
   opacity: 0.8;
   font-size: var(--fs-small);
-}
-
-.footer-guides-grid {
-  display: flex;
-  flex-direction: column;
 }
 
 @media (max-width: 56.25rem) {
@@ -366,17 +414,21 @@
     grid-row: 2;
   }
 
-  .footer-column-guides {
+  .footer-column-destinations {
     grid-column: 1 / -1;
     grid-row: 3;
     padding-top: 8px;
     border-top: 1px solid var(--color-border-dark-subtle);
   }
 
-  .footer-guides-grid {
+  .footer-destinations-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 20px;
+  }
+
+  .footer-guides-spread {
+    gap: 0.45rem 1rem;
   }
 }
 
@@ -391,12 +443,30 @@
     padding: 0 16px;
   }
 
+  .footer-guides-spread {
+    padding-top: 16px;
+    margin-bottom: 18px;
+    gap: 0.45rem 0.9rem;
+  }
+
+  .footer-guides-spread a {
+    font-size: 0.76rem;
+    white-space: normal;
+  }
+
   .footer-logo-img {
     height: 124px;
   }
 
+  .footer-badges {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 12px;
+  }
+
   .footer-tripadvisor-badge {
-    margin-top: 16px;
+    margin-top: 0;
     max-width: 130px;
   }
 
@@ -423,7 +493,7 @@
   }
 
   .footer-tourist-badge {
-    margin-top: 12px;
+    margin-top: 0;
   }
 
   .footer-tourist-badge img {
@@ -460,8 +530,12 @@
 
   .footer-column-explore,
   .footer-column-support,
-  .footer-column-guides {
+  .footer-column-destinations {
     grid-row: auto;
+  }
+
+  .footer-guides-spread a {
+    white-space: normal;
   }
 }
 
@@ -480,6 +554,7 @@
 @media (prefers-reduced-motion: reduce) {
   .footer-socials a,
   .footer-column a,
+  .footer-guides-spread a,
   .whatsapp-btn {
     transition: none;
     transform: none;

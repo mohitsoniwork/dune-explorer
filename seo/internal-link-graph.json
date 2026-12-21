@@ -1,27 +1,26 @@
-{
-  "generatedAt": "2026-12-17T10:58:29.222Z",
+﻿{
+  "generatedAt": "2026-12-21T19:50:42.013Z",
   "orphanMoneyPages": [],
   "underlinkedMoneyPages": [
-    "/contact",
     "/experiences",
     "/experience/1",
     "/experience/2",
     "/experience/5",
     "/styles/desert",
-    "/destination/pushkar",
+    "/contact",
     "/experience/3",
     "/experience/4",
     "/experience/7",
     "/styles/luxury",
-    "/styles/heritage",
     "/styles/village",
     "/styles/local",
+    "/destination/pushkar",
+    "/styles/heritage",
     "/styles/wildlife",
-    "/experience/6",
     "/destinations",
-    "/destination/ranthambore",
-    "/destination/jodhpur",
-    "/destination/jaisalmer"
+    "/experience/6",
+    "/destination/jaisalmer",
+    "/destination/ranthambore"
   ],
   "pages": [
     {
@@ -65,14 +64,6 @@
       "money": false
     },
     {
-      "route": "/stories",
-      "file": "src/pages/Stories.jsx",
-      "contextualInbound": 0,
-      "linkedFrom": [],
-      "inNavOrFooter": true,
-      "money": false
-    },
-    {
       "route": "/styles/[styleId]",
       "file": "src/pages/StyleDetail.jsx",
       "contextualInbound": 0,
@@ -81,25 +72,35 @@
       "money": false
     },
     {
-      "route": "/rajasthan-luxury-honeymoon",
-      "file": "src/pages/guides/HoneymoonTour.jsx",
-      "contextualInbound": 2,
+      "route": "/stories",
+      "file": "src/pages/Stories.jsx",
+      "contextualInbound": 1,
       "linkedFrom": [
-        "/guides",
-        "/luxury-rajasthan-tour-packages-uk"
+        "/rajasthan-private-driver-safety-tipping-guide"
       ],
       "inNavOrFooter": true,
       "money": false
     },
     {
-      "route": "/payment-policy",
-      "file": "src/pages/PaymentPolicy.jsx",
+      "route": "/golden-triangle-with-rajasthan-luxury-tour",
+      "file": "src/pages/guides/GoldenTriangleRajasthan.jsx",
       "contextualInbound": 2,
       "linkedFrom": [
-        "/privacy-policy",
-        "/terms-and-conditions"
+        "/10-day-luxury-rajasthan-itinerary",
+        "/guides"
       ],
-      "inNavOrFooter": true,
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/rajasthan-private-driver-safety-tipping-guide",
+      "file": "src/pages/guides/RajasthanSafetyTippingGuide.jsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/guides",
+        "/private-rajasthan-tour-driver-guide"
+      ],
+      "inNavOrFooter": false,
       "money": false
     },
     {
@@ -125,18 +126,6 @@
       "money": false
     },
     {
-      "route": "/contact",
-      "file": "src/pages/Contact.jsx",
-      "contextualInbound": 3,
-      "linkedFrom": [
-        "/about",
-        "/faq",
-        "/guides"
-      ],
-      "inNavOrFooter": true,
-      "money": true
-    },
-    {
       "route": "/experiences",
       "file": "src/pages/Experiences.jsx",
       "contextualInbound": 3,
@@ -149,6 +138,18 @@
       "money": true
     },
     {
+      "route": "/rajasthan-luxury-honeymoon",
+      "file": "src/pages/guides/HoneymoonTour.jsx",
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/guides",
+        "/jawai-leopard-safari-rajasthan",
+        "/luxury-rajasthan-tour-packages-uk"
+      ],
+      "inNavOrFooter": true,
+      "money": false
+    },
+    {
       "route": "/palace-on-wheels-vs-royal-rajasthan",
       "file": "src/pages/guides/LuxuryTrains.jsx",
       "contextualInbound": 3,
@@ -156,6 +157,18 @@
         "/guides",
         "/luxury-rajasthan-tour-packages-japan",
         "/rajasthan-palace-hotel-itinerary"
+      ],
+      "inNavOrFooter": true,
+      "money": false
+    },
+    {
+      "route": "/payment-policy",
+      "file": "src/pages/PaymentPolicy.jsx",
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/privacy-policy",
+        "/rajasthan-private-driver-safety-tipping-guide",
+        "/terms-and-conditions"
       ],
       "inNavOrFooter": true,
       "money": false
@@ -209,6 +222,19 @@
       "money": true
     },
     {
+      "route": "/contact",
+      "file": "src/pages/Contact.jsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/about",
+        "/faq",
+        "/guides",
+        "/rajasthan-private-driver-safety-tipping-guide"
+      ],
+      "inNavOrFooter": true,
+      "money": true
+    },
+    {
       "route": "/luxury-rajasthan-tour-packages-australia",
       "file": "src/pages/guides/AustraliaPackages.jsx",
       "contextualInbound": 4,
@@ -219,6 +245,19 @@
         "/luxury-rajasthan-tour-packages-usa"
       ],
       "inNavOrFooter": true,
+      "money": false
+    },
+    {
+      "route": "/14-day-grand-rajasthan-luxury-itinerary",
+      "file": "src/pages/guides/FourteenDayItinerary.jsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/10-day-luxury-rajasthan-itinerary",
+        "/7-day-rajasthan-luxury-tour",
+        "/guides",
+        "/luxury-jaisalmer-desert-camps"
+      ],
+      "inNavOrFooter": false,
       "money": false
     },
     {
@@ -235,16 +274,16 @@
       "money": false
     },
     {
-      "route": "/luxury-ranthambore-tiger-safari",
-      "file": "src/pages/guides/TigerSafari.jsx",
+      "route": "/7-day-rajasthan-luxury-tour",
+      "file": "src/pages/guides/SevenDayItinerary.jsx",
       "contextualInbound": 4,
       "linkedFrom": [
+        "/10-day-luxury-rajasthan-itinerary",
+        "/best-time-to-visit-rajasthan",
         "/guides",
-        "/luxury-rajasthan-tour-cost",
-        "/luxury-rajasthan-tour-packages-australia",
-        "/luxury-rajasthan-tour-packages-usa"
+        "/luxury-jaisalmer-desert-camps"
       ],
-      "inNavOrFooter": true,
+      "inNavOrFooter": false,
       "money": false
     },
     {
@@ -272,19 +311,6 @@
       ],
       "inNavOrFooter": true,
       "money": false
-    },
-    {
-      "route": "/destination/pushkar",
-      "file": "dynamic-route",
-      "contextualInbound": 4,
-      "linkedFrom": [
-        "/10-day-luxury-rajasthan-itinerary",
-        "/best-time-to-visit-rajasthan",
-        "/guides",
-        "/stories"
-      ],
-      "inNavOrFooter": false,
-      "money": true
     },
     {
       "route": "/experience/3",
@@ -339,19 +365,6 @@
       "money": true
     },
     {
-      "route": "/styles/heritage",
-      "file": "dynamic-route",
-      "contextualInbound": 4,
-      "linkedFrom": [
-        "/guides",
-        "/palace-on-wheels-vs-royal-rajasthan",
-        "/rajasthan-palace-hotel-itinerary",
-        "/stories"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
       "route": "/styles/village",
       "file": "dynamic-route",
       "contextualInbound": 4,
@@ -378,27 +391,70 @@
       "money": true
     },
     {
-      "route": "/styles/wildlife",
-      "file": "dynamic-route",
-      "contextualInbound": 4,
+      "route": "/jawai-leopard-safari-rajasthan",
+      "file": "src/pages/guides/JawaiLeopardSafari.jsx",
+      "contextualInbound": 5,
       "linkedFrom": [
-        "/about",
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/7-day-rajasthan-luxury-tour",
+        "/best-time-to-visit-rajasthan",
         "/guides",
-        "/luxury-ranthambore-tiger-safari",
+        "/luxury-ranthambore-tiger-safari"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/luxury-ranthambore-tiger-safari",
+      "file": "src/pages/guides/TigerSafari.jsx",
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/guides",
+        "/jawai-leopard-safari-rajasthan",
+        "/luxury-rajasthan-tour-cost",
+        "/luxury-rajasthan-tour-packages-australia",
+        "/luxury-rajasthan-tour-packages-usa"
+      ],
+      "inNavOrFooter": true,
+      "money": false
+    },
+    {
+      "route": "/destination/pushkar",
+      "file": "dynamic-route",
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/10-day-luxury-rajasthan-itinerary",
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/best-time-to-visit-rajasthan",
+        "/guides",
         "/stories"
       ],
       "inNavOrFooter": false,
       "money": true
     },
     {
-      "route": "/experience/6",
+      "route": "/styles/heritage",
       "file": "dynamic-route",
       "contextualInbound": 5,
       "linkedFrom": [
+        "/golden-triangle-with-rajasthan-luxury-tour",
         "/guides",
-        "/luxury-rajasthan-tour-cost",
         "/palace-on-wheels-vs-royal-rajasthan",
         "/rajasthan-palace-hotel-itinerary",
+        "/stories"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/styles/wildlife",
+      "file": "dynamic-route",
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/about",
+        "/guides",
+        "/jawai-leopard-safari-rajasthan",
+        "/luxury-ranthambore-tiger-safari",
         "/stories"
       ],
       "inNavOrFooter": false,
@@ -420,10 +476,27 @@
       "money": true
     },
     {
-      "route": "/luxury-jaisalmer-desert-camps",
-      "file": "src/pages/guides/DesertCamps.jsx",
+      "route": "/experience/6",
+      "file": "dynamic-route",
       "contextualInbound": 6,
       "linkedFrom": [
+        "/golden-triangle-with-rajasthan-luxury-tour",
+        "/guides",
+        "/luxury-rajasthan-tour-cost",
+        "/palace-on-wheels-vs-royal-rajasthan",
+        "/rajasthan-palace-hotel-itinerary",
+        "/stories"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/luxury-jaisalmer-desert-camps",
+      "file": "src/pages/guides/DesertCamps.jsx",
+      "contextualInbound": 8,
+      "linkedFrom": [
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/golden-triangle-with-rajasthan-luxury-tour",
         "/guides",
         "/luxury-rajasthan-tour-packages-uk",
         "/luxury-rajasthan-tour-packages-usa",
@@ -437,61 +510,51 @@
     {
       "route": "/private-rajasthan-tour-driver-guide",
       "file": "src/pages/guides/PrivateDriverGuide.jsx",
-      "contextualInbound": 6,
+      "contextualInbound": 8,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
+        "/golden-triangle-with-rajasthan-luxury-tour",
         "/guides",
         "/luxury-rajasthan-tour-packages-australia",
         "/luxury-rajasthan-tour-packages-japan",
         "/luxury-rajasthan-tour-packages-uk",
-        "/luxury-rajasthan-tour-packages-usa"
+        "/luxury-rajasthan-tour-packages-usa",
+        "/rajasthan-private-driver-safety-tipping-guide"
       ],
       "inNavOrFooter": true,
       "money": false
     },
     {
-      "route": "/destination/ranthambore",
-      "file": "dynamic-route",
-      "contextualInbound": 6,
-      "linkedFrom": [
-        "/best-time-to-visit-rajasthan",
-        "/luxury-rajasthan-tour-packages-australia",
-        "/luxury-rajasthan-tour-packages-japan",
-        "/luxury-rajasthan-tour-packages-uk",
-        "/luxury-rajasthan-tour-packages-usa",
-        "/luxury-ranthambore-tiger-safari"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
-      "route": "/destination/jodhpur",
-      "file": "dynamic-route",
-      "contextualInbound": 7,
-      "linkedFrom": [
-        "/10-day-luxury-rajasthan-itinerary",
-        "/luxury-rajasthan-tour-packages-australia",
-        "/luxury-rajasthan-tour-packages-japan",
-        "/luxury-rajasthan-tour-packages-uk",
-        "/luxury-rajasthan-tour-packages-usa",
-        "/private-rajasthan-tour-driver-guide",
-        "/rajasthan-palace-hotel-itinerary"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
       "route": "/destination/jaisalmer",
       "file": "dynamic-route",
-      "contextualInbound": 7,
+      "contextualInbound": 8,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
+        "/7-day-rajasthan-luxury-tour",
         "/best-time-to-visit-rajasthan",
         "/luxury-jaisalmer-desert-camps",
         "/luxury-rajasthan-tour-packages-australia",
         "/luxury-rajasthan-tour-packages-japan",
         "/luxury-rajasthan-tour-packages-usa",
         "/rajasthan-palace-hotel-itinerary"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/destination/ranthambore",
+      "file": "dynamic-route",
+      "contextualInbound": 9,
+      "linkedFrom": [
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/best-time-to-visit-rajasthan",
+        "/golden-triangle-with-rajasthan-luxury-tour",
+        "/jawai-leopard-safari-rajasthan",
+        "/luxury-rajasthan-tour-packages-australia",
+        "/luxury-rajasthan-tour-packages-japan",
+        "/luxury-rajasthan-tour-packages-uk",
+        "/luxury-rajasthan-tour-packages-usa",
+        "/luxury-ranthambore-tiger-safari"
       ],
       "inNavOrFooter": false,
       "money": true
@@ -518,8 +581,9 @@
     {
       "route": "/10-day-luxury-rajasthan-itinerary",
       "file": "src/pages/guides/TenDayItinerary.jsx",
-      "contextualInbound": 10,
+      "contextualInbound": 11,
       "linkedFrom": [
+        "/7-day-rajasthan-luxury-tour",
         "/guides",
         "/luxury-jaisalmer-desert-camps",
         "/luxury-rajasthan-tour-packages-australia",
@@ -535,39 +599,21 @@
       "money": false
     },
     {
-      "route": "/destination/jaipur",
+      "route": "/destination/jodhpur",
       "file": "dynamic-route",
-      "contextualInbound": 10,
+      "contextualInbound": 11,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
-        "/best-time-to-visit-rajasthan",
-        "/luxury-rajasthan-tour-cost",
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/7-day-rajasthan-luxury-tour",
+        "/jawai-leopard-safari-rajasthan",
         "/luxury-rajasthan-tour-packages-australia",
         "/luxury-rajasthan-tour-packages-japan",
         "/luxury-rajasthan-tour-packages-uk",
         "/luxury-rajasthan-tour-packages-usa",
         "/private-rajasthan-tour-driver-guide",
-        "/rajasthan-luxury-honeymoon",
-        "/rajasthan-palace-hotel-itinerary"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
-      "route": "/destination/udaipur",
-      "file": "dynamic-route",
-      "contextualInbound": 10,
-      "linkedFrom": [
-        "/10-day-luxury-rajasthan-itinerary",
-        "/best-time-to-visit-rajasthan",
-        "/luxury-rajasthan-tour-cost",
-        "/luxury-rajasthan-tour-packages-australia",
-        "/luxury-rajasthan-tour-packages-japan",
-        "/luxury-rajasthan-tour-packages-uk",
-        "/luxury-rajasthan-tour-packages-usa",
-        "/private-rajasthan-tour-driver-guide",
-        "/rajasthan-luxury-honeymoon",
-        "/rajasthan-palace-hotel-itinerary"
+        "/rajasthan-palace-hotel-itinerary",
+        "/rajasthan-private-driver-safety-tipping-guide"
       ],
       "inNavOrFooter": false,
       "money": true
@@ -575,9 +621,10 @@
     {
       "route": "/best-time-to-visit-rajasthan",
       "file": "src/pages/guides/BestTimeToVisit.jsx",
-      "contextualInbound": 11,
+      "contextualInbound": 12,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
+        "/14-day-grand-rajasthan-luxury-itinerary",
         "/guides",
         "/luxury-jaisalmer-desert-camps",
         "/luxury-rajasthan-tour-cost",
@@ -593,14 +640,14 @@
       "money": false
     },
     {
-      "route": "/luxury-rajasthan-tour-cost",
-      "file": "src/pages/guides/LuxuryTourCost.jsx",
+      "route": "/guides",
+      "file": "src/pages/GuidesHub.jsx",
       "contextualInbound": 13,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
         "/best-time-to-visit-rajasthan",
-        "/guides",
         "/luxury-jaisalmer-desert-camps",
+        "/luxury-rajasthan-tour-cost",
         "/luxury-rajasthan-tour-packages-australia",
         "/luxury-rajasthan-tour-packages-japan",
         "/luxury-rajasthan-tour-packages-uk",
@@ -615,14 +662,15 @@
       "money": false
     },
     {
-      "route": "/guides",
-      "file": "src/pages/GuidesHub.jsx",
-      "contextualInbound": 13,
+      "route": "/luxury-rajasthan-tour-cost",
+      "file": "src/pages/guides/LuxuryTourCost.jsx",
+      "contextualInbound": 14,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
+        "/14-day-grand-rajasthan-luxury-itinerary",
         "/best-time-to-visit-rajasthan",
+        "/guides",
         "/luxury-jaisalmer-desert-camps",
-        "/luxury-rajasthan-tour-cost",
         "/luxury-rajasthan-tour-packages-australia",
         "/luxury-rajasthan-tour-packages-japan",
         "/luxury-rajasthan-tour-packages-uk",
@@ -661,11 +709,61 @@
       "money": false
     },
     {
-      "route": "/plan-journey",
-      "file": "src/pages/PlanJourney.jsx",
-      "contextualInbound": 22,
+      "route": "/destination/jaipur",
+      "file": "dynamic-route",
+      "contextualInbound": 15,
       "linkedFrom": [
         "/10-day-luxury-rajasthan-itinerary",
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/7-day-rajasthan-luxury-tour",
+        "/best-time-to-visit-rajasthan",
+        "/golden-triangle-with-rajasthan-luxury-tour",
+        "/jawai-leopard-safari-rajasthan",
+        "/luxury-rajasthan-tour-cost",
+        "/luxury-rajasthan-tour-packages-australia",
+        "/luxury-rajasthan-tour-packages-japan",
+        "/luxury-rajasthan-tour-packages-uk",
+        "/luxury-rajasthan-tour-packages-usa",
+        "/private-rajasthan-tour-driver-guide",
+        "/rajasthan-luxury-honeymoon",
+        "/rajasthan-palace-hotel-itinerary",
+        "/rajasthan-private-driver-safety-tipping-guide"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/destination/udaipur",
+      "file": "dynamic-route",
+      "contextualInbound": 15,
+      "linkedFrom": [
+        "/10-day-luxury-rajasthan-itinerary",
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/7-day-rajasthan-luxury-tour",
+        "/best-time-to-visit-rajasthan",
+        "/golden-triangle-with-rajasthan-luxury-tour",
+        "/jawai-leopard-safari-rajasthan",
+        "/luxury-rajasthan-tour-cost",
+        "/luxury-rajasthan-tour-packages-australia",
+        "/luxury-rajasthan-tour-packages-japan",
+        "/luxury-rajasthan-tour-packages-uk",
+        "/luxury-rajasthan-tour-packages-usa",
+        "/private-rajasthan-tour-driver-guide",
+        "/rajasthan-luxury-honeymoon",
+        "/rajasthan-palace-hotel-itinerary",
+        "/rajasthan-private-driver-safety-tipping-guide"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/plan-journey",
+      "file": "src/pages/PlanJourney.jsx",
+      "contextualInbound": 27,
+      "linkedFrom": [
+        "/10-day-luxury-rajasthan-itinerary",
+        "/14-day-grand-rajasthan-luxury-itinerary",
+        "/7-day-rajasthan-luxury-tour",
         "/about",
         "/best-time-to-visit-rajasthan",
         "/destination/[id]",
@@ -673,7 +771,9 @@
         "/experiences",
         "/faq",
         "/gallery",
+        "/golden-triangle-with-rajasthan-luxury-tour",
         "/guides",
+        "/jawai-leopard-safari-rajasthan",
         "/luxury-jaisalmer-desert-camps",
         "/luxury-rajasthan-tour-cost",
         "/luxury-rajasthan-tour-packages-australia",
@@ -685,6 +785,7 @@
         "/private-rajasthan-tour-driver-guide",
         "/rajasthan-luxury-honeymoon",
         "/rajasthan-palace-hotel-itinerary",
+        "/rajasthan-private-driver-safety-tipping-guide",
         "/stories",
         "/styles/[styleId]"
       ],

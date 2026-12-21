@@ -19,13 +19,14 @@ export const BRAND_FACTS = {
 
 export const ROUTE_SEO_SNAPSHOTS = {
   '': {
-    h1: 'Luxury Rajasthan Tours and Tailored Private Holidays',
-    lead: `Dune Explorer is a family-run luxury tour operator in Jaipur with ${BRAND_FACTS.yearsOperating} years on the ground across Rajasthan. We arrange private palace hotel stays, Thar Desert camps, tiger safaris, and Toyota Innova Crysta chauffeurs across ${BRAND_FACTS.destinationsCount} destinations, with custom quotes delivered in ${BRAND_FACTS.responseWindow}.`,
+    h1: 'Luxury Rajasthan Tours and Custom Rajasthan Tour Packages',
+    lead: `Dune Explorer is a family-run luxury tour operator in Jaipur with ${BRAND_FACTS.yearsOperating} years on the ground across Rajasthan. We craft private Rajasthan tour packages with Taj and Oberoi palace stays, secluded luxury desert camps in Jaisalmer, tiger and leopard safaris, and Toyota Innova Crysta chauffeurs across ${BRAND_FACTS.destinationsCount} destinations, with custom quotes delivered in ${BRAND_FACTS.responseWindow}.`,
     links: [
-      { label: 'Explore 6 luxury Rajasthan destinations', to: '/destinations' },
-      { label: 'Browse 7 curated Rajasthan experiences', to: '/experiences' },
+      { label: 'Explore 6 luxury Rajasthan destinations & packages', to: '/destinations' },
+      { label: 'Compare 7-day, 10-day & 14-day Rajasthan tour packages', to: '/7-day-rajasthan-luxury-tour' },
+      { label: 'Book a luxury desert camp in Jaisalmer', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'Golden Triangle with Rajasthan luxury tour', to: '/golden-triangle-with-rajasthan-luxury-tour' },
       { label: 'Compare Rajasthan luxury tour costs ($360 to $1,400+/day)', to: '/luxury-rajasthan-tour-cost' },
-      { label: 'Read the 10-day luxury Rajasthan itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
       { label: 'Request a custom itinerary in 24 hours', to: '/plan-journey' },
     ],
     table: {
@@ -69,14 +70,15 @@ export const ROUTE_SEO_SNAPSHOTS = {
   },
 
   destinations: {
-    h1: 'Luxury Rajasthan Destinations and Golden Triangle Stays',
-    lead: `Our private Rajasthan circuits cover ${BRAND_FACTS.destinationsCount} core royal hubs: Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, and Pushkar. Every destination route includes a private air-conditioned Toyota Innova Crysta or Fortuner, vetted palace or boutique stays, and licensed regional guides.`,
+    h1: 'Rajasthan Tour Packages and Royal Destinations',
+    lead: `Our luxury Rajasthan tour packages span ${BRAND_FACTS.destinationsCount} core royal destinations: Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, and Pushkar. Every private itinerary includes a dedicated Toyota Innova Crysta or Fortuner chauffeur, handpicked heritage palace hotels or secluded Jaisalmer desert camps, and zero-commission regional historians.`,
     links: [
       { label: 'Jaipur luxury palace stays & Amber Fort', to: '/destination/jaipur' },
       { label: 'Udaipur Lake Pichola palace hotels', to: '/destination/udaipur' },
       { label: 'Jodhpur Mehrangarh Fort & Blue City', to: '/destination/jodhpur' },
-      { label: 'Jaisalmer Golden Fort & Thar Desert camps', to: '/destination/jaisalmer' },
-      { label: 'Ranthambore private Bengal tiger safaris', to: '/destination/ranthambore' },
+      { label: 'Jaisalmer Golden Fort & luxury desert camp stays', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'Ranthambore & Jawai private wildlife safaris', to: '/jawai-leopard-safari-rajasthan' },
+      { label: 'Golden Triangle + Rajasthan tour packages', to: '/golden-triangle-with-rajasthan-luxury-tour' },
       { label: 'Plan a multi-city Rajasthan route', to: '/plan-journey' },
     ],
     table: {
@@ -157,13 +159,16 @@ export const ROUTE_SEO_SNAPSHOTS = {
   },
 
   guides: {
-    h1: 'Luxury Rajasthan Travel Guides, Itineraries and Cost Breakdowns',
-    lead: 'Explore 13 detailed Rajasthan planning guides written by our Jaipur-based team: transparent daily tour pricing, palace hotel comparisons, Ranthambore tiger safari zone rules, Jaisalmer desert glamping advice, luxury train comparisons, and country-specific flight guides for the US, UK, Australia, and Japan.',
+    h1: 'Luxury Rajasthan Tour Packages, Itineraries and Travel Guides',
+    lead: 'Explore 18 detailed Rajasthan planning guides by our Jaipur team: 7-day, 10-day, and 14-day luxury Rajasthan tour packages, Golden Triangle extensions, luxury desert camps in Jaisalmer, Jawai vs Ranthambore safaris, safety and driver tipping rules, palace reviews, and international flight planning.',
     links: [
+      { label: '7-Day Luxury Rajasthan Tour Package', to: '/7-day-rajasthan-luxury-tour' },
       { label: '10-Day Luxury Rajasthan Itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
-      { label: 'Luxury Rajasthan Tour Cost Guide', to: '/luxury-rajasthan-tour-cost' },
-      { label: 'Best Time to Visit Rajasthan', to: '/best-time-to-visit-rajasthan' },
-      { label: 'Best Palace Hotels in Rajasthan', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: '14-Day Grand Rajasthan Tour Package', to: '/14-day-grand-rajasthan-luxury-itinerary' },
+      { label: 'Golden Triangle With Rajasthan Luxury Tour', to: '/golden-triangle-with-rajasthan-luxury-tour' },
+      { label: 'Luxury Desert Camp in Jaisalmer Guide', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'Jawai Leopard vs Ranthambore Tiger Safari', to: '/jawai-leopard-safari-rajasthan' },
+      { label: 'Safety, Tipping & Zero-Scam Driver Standards', to: '/rajasthan-private-driver-safety-tipping-guide' },
       { label: 'Plan a Custom Journey', to: '/plan-journey' },
     ],
     table: {
@@ -321,30 +326,37 @@ export const ROUTE_SEO_SNAPSHOTS = {
   },
 
   'luxury-jaisalmer-desert-camps': {
-    h1: 'Luxury Jaisalmer Desert Camps: Private Thar Glamping vs Sam Dunes',
-    lead: 'Top luxury desert camps near Jaisalmer avoid noisy commercial camps at Sam Sand Dunes in favor of private dunes in Bherwa and Khuri: The Serai by SUJAN ($1,100-$1,950+/night), Suryagarh Desert Pavilions ($500-$990/night), and Dune Explorer Private Mobile Glamping ($360-$650/night).',
+    h1: 'Luxury Desert Camp in Jaisalmer: Best Private Thar Camps (2026)',
+    lead: 'Looking for a quiet luxury desert camp in Jaisalmer? Skip commercial Sam Sand Dunes camps and book private desert concessions in Bherwa or Khuri: The Serai by SUJAN ($1,100-$1,950+/night), Suryagarh Desert Pavilions ($500-$990/night), or Dune Explorer Mobile Glamping ($360-$650/night) with en-suite heated tents and stargazing.',
+    offerRange: { lowPrice: '360', highPrice: '1950', priceCurrency: 'USD', name: 'Luxury Desert Camp in Jaisalmer (Per Night)' },
     links: [
       { label: 'Explore Jaisalmer Golden Fort & desert stays', to: '/destination/jaisalmer' },
       { label: 'View our Jaisalmer Desert Safari experience', to: '/experience/2' },
-      { label: 'Include Jaisalmer in a custom itinerary', to: '/plan-journey' },
+      { label: 'Include a Jaisalmer desert camp in a 7-day tour', to: '/7-day-rajasthan-luxury-tour' },
+      { label: 'Include Jaisalmer in a 10-day Rajasthan route', to: '/10-day-luxury-rajasthan-itinerary' },
+      { label: 'Reserve your luxury desert camp stay', to: '/plan-journey' },
     ],
     table: {
-      caption: 'Luxury Jaisalmer Desert Camps Comparison (Private Concessions)',
-      headers: ['Camp / Experience', 'Location', 'Indicative Rate / Night', 'Best Feature'],
+      caption: 'Best Luxury Desert Camps in Jaisalmer (Private Dunes vs Commercial Sam)',
+      headers: ['Jaisalmer Luxury Camp', 'Desert Location', 'Indicative Nightly Rate', 'Key Highlight'],
       rows: [
-        ['The Serai (SUJAN)', 'Bherwa (100-acre estate)', '$1,100 - $1,950+', 'Relais & Chateaux canvas suites with private plunge pools'],
-        ['Suryagarh Desert Pavilions', 'Chhatrayil / Thar Gateway', '$500 - $990', 'Fortress base paired with thousand-candle private dune dinners'],
-        ['Dune Explorer Private Mobile Glamping', 'Secluded Khuri dunes', '$360 - $650', 'Zero commercial crowds, en-suite tents, private chef & stargazing'],
+        ['The Serai (SUJAN)', 'Bherwa (100-acre private estate)', '$1,100 - $1,950+', 'Relais & Chateaux canvas suites with heated plunge pools'],
+        ['Suryagarh Desert Pavilions', 'Chhatrayil / Thar Gateway', '$500 - $990', 'Sandstone fortress base paired with thousand-candle dune dinners'],
+        ['Dune Explorer Private Mobile Glamping', 'Secluded Khuri dunes', '$360 - $650', 'Zero crowds, private chef bonfire banquet, en-suite canvas tents'],
       ],
     },
     faqs: [
       {
-        q: 'Why should luxury travelers avoid commercial Sam Sand Dunes camps?',
-        a: 'Sam Sand Dunes is crowded with noisy generators, loud music, and dune buggies. Private desert concessions in Bherwa and Khuri guarantee dark skies, desert silence, and tailored dining.',
+        q: 'Which area is best for a luxury desert camp in Jaisalmer: Khuri, Bherwa, or Sam Sand Dunes?',
+        a: 'Choose Bherwa or secluded Khuri dunes for quiet luxury camping away from generator noise, dune buggies, and loudspeakers. Sam Sand Dunes is heavily crowded with mass tourist camps.',
       },
       {
-        q: 'How many nights are ideal in Jaisalmer?',
-        a: 'Spend 1 night exploring Jaisalmer Fort and havelis (or at Suryagarh), followed by 1 to 2 nights at a secluded Thar Desert luxury camp.',
+        q: 'Do luxury camps in Jaisalmer include camel safaris, meals, and heated tents?',
+        a: 'Yes. Luxury desert camp packages include sunset camel or 4x4 dune excursions, multi-course Rajasthani bonfire dinners, acoustic Manganiyar music, en-suite hot showers, and winter tent heating (Nov-Feb).',
+      },
+      {
+        q: 'How many nights are ideal in a Jaisalmer desert camp?',
+        a: 'Spend 1 night exploring Jaisalmer Fort and carved havelis (or at Suryagarh), followed by 1 to 2 tranquil nights in a private Thar Desert camp.',
       },
     ],
   },
@@ -377,6 +389,10 @@ export const ROUTE_SEO_SNAPSHOTS = {
       {
         q: 'Why choose a private 4x4 Gypsy instead of a shared Canter?',
         a: 'A private Gypsy seats up to 4-6 guests quietly and navigates narrow jungle tracks, whereas a Canter is an open 20-seat tourist bus with limited agility.',
+      },
+      {
+        q: 'Are Ranthambore private Gypsy safaris guaranteed Zones 1-5 with permits included?',
+        a: 'Yes, when booked 90 to 120 days ahead: Dune Explorer reserves official Rajasthan Forest Department Gypsy permits (targeting core Zones 1-5 first) inside your itemized safari quote with naturalist fees covered.',
       },
     ],
   },
@@ -456,6 +472,14 @@ export const ROUTE_SEO_SNAPSHOTS = {
       ],
     },
     faqs: [
+      {
+        q: 'Does a private Rajasthan driver quote include fuel, state permits, tolls, and driver lodging?',
+        a: 'Yes. Every Dune Explorer chauffeur quote covers fuel, UP/Delhi/Rajasthan state border permits, highway FASTag tolls, parking, and driver lodging/meal allowances in writing.',
+      },
+      {
+        q: 'How do private tour operators guarantee no commission-shopping stops in Jaipur?',
+        a: 'Commission traps happen when drivers work on discounted day rates and chase shop kickbacks. We pay vetted chauffeurs fair retainers and prohibit unrequested emporium stops on every itinerary.',
+      },
       {
         q: 'Does the driver stay at my hotel or arrange his own lodging?',
         a: 'Drivers never inconvenience guests for rooms or meals; palace hotels provide chauffeur quarters or Dune Explorer covers separate vetted driver lodging and daily allowances.',
@@ -601,20 +625,166 @@ export const ROUTE_SEO_SNAPSHOTS = {
         a: 'Complete the Plan Your Journey form with your destinations, travel dates, group size, and interests. Our specialists reply within 24 hours with a bespoke itinerary and quote, with no payment due until approval.',
       },
       {
-        q: 'Can you customize the itineraries?',
-        a: 'Yes. Every Dune Explorer itinerary is built around your pace, interests, hotel preference, and trip style.',
+        q: 'Can you customize Rajasthan tour packages for couples, families, or solo travelers?',
+        a: 'Yes. Every Dune Explorer tour package is built around your pace, interests, hotel tier, and trip style, from 7-day highlights to 14-day grand circuits.',
       },
       {
-        q: 'What types of accommodation do you offer?',
-        a: 'We partner with heritage palace hotels, 5-star luxury resorts, restored boutique havelis, and secluded luxury desert camps across Rajasthan.',
+        q: 'Does a private Rajasthan driver quote include fuel, state permits, tolls, and driver lodging?',
+        a: 'Yes. All fuel, highway tolls, interstate tourist permits, parking, and chauffeur lodging/meals are covered in your written proposal.',
       },
       {
-        q: 'What is the best time to visit Rajasthan?',
-        a: 'October through March offers the most comfortable sightseeing weather. April-June offers strong tiger sightings and lower rates, while July-September brings lush monsoon greenery to Udaipur.',
+        q: 'How does Dune Explorer prevent commission-shopping detours in Jaipur?',
+        a: 'All itineraries enforce a strict zero-commission rule: guides and drivers never divert guests to gem, carpet, or textile factories.',
+      },
+    ],
+  },
+
+  'golden-triangle-with-rajasthan-luxury-tour': {
+    h1: 'Golden Triangle With Rajasthan Luxury Tour: Routes, Stays and Pricing',
+    lead: 'Our private Golden Triangle with Rajasthan tour packages link Delhi, Agra (Taj Mahal sunrise), and Jaipur before continuing into Udaipur lake palaces, Ranthambore tiger safaris, or Jaisalmer luxury desert camps ($360 to $1,400+ per person/day with private SUV chauffeur).',
+    offerRange: { lowPrice: '2520', highPrice: '9800', priceCurrency: 'USD', name: 'Golden Triangle With Rajasthan Luxury Tour Packages' },
+    links: [
+      { label: 'Compare 7-day Rajasthan tour packages', to: '/7-day-rajasthan-luxury-tour' },
+      { label: 'See the 14-day grand Rajasthan circuit', to: '/14-day-grand-rajasthan-luxury-itinerary' },
+      { label: 'Review private driver safety & zero-scam standards', to: '/rajasthan-private-driver-safety-tipping-guide' },
+      { label: 'Request a Golden Triangle proposal', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Golden Triangle With Rajasthan Private Tour Packages (USD)',
+      headers: ['Circuit Option', 'Night-by-Night Route', 'Indicative Total (Per Person)', 'Best Fit'],
+      rows: [
+        ['Classic Golden Triangle + Ranthambore (7 Days)', 'Delhi (2N) - Agra (1N) - Ranthambore (2N) - Jaipur (2N)', '$2,520 - $4,900+', 'Taj Mahal heritage + Bengal tiger safaris'],
+        ['Golden Triangle with Udaipur (8 Days)', 'Delhi (2N) - Agra (1N) - Jaipur (2N) - Udaipur (3N)', '$2,880 - $6,400+', 'Couples pairing Taj Mahal with Lake Pichola'],
+        ['Grand Golden Triangle + Full Rajasthan (12 Days)', 'Delhi - Agra - Jaipur - Jodhpur - Jaisalmer Camp - Udaipur', '$4,320 - $9,800+', 'Complete palace, fort, and Thar Desert loop'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'How many days do you need for the Golden Triangle with Rajasthan?',
+        a: 'Six to seven days covers Delhi, Agra, Jaipur, and Ranthambore comfortably, while 8 to 12 days adds Udaipur lake palaces, Jodhpur, and a secluded Jaisalmer desert camp.',
       },
       {
-        q: 'Do you include flights or international travel?',
-        a: 'All on-ground hotels, transport, guides, and activities inside India are included. Guests book international flights separately with routing guidance from our team.',
+        q: 'What day is the Taj Mahal closed?',
+        a: 'The Taj Mahal is closed every Friday. We sequence your Delhi-Agra-Jaipur route so Agra falls between Saturday and Thursday for sunrise entry.',
+      },
+    ],
+  },
+
+  'jawai-leopard-safari-rajasthan': {
+    h1: 'Jawai Leopard Safari vs Ranthambore: Which Rajasthan Safari Fits Best?',
+    lead: 'Choose a Jawai leopard safari between Jodhpur and Udaipur (SUJAN Jawai $1,200-$2,200+/night; Rawla Narlai $260-$580/night) for year-round granite-hill leopard drives with zero lottery limits, or choose Ranthambore (Oct-Jun) near Jaipur for Bengal tigers in Zones 1-10.',
+    links: [
+      { label: 'Explore Ranthambore tiger safari zones & lodges', to: '/luxury-ranthambore-tiger-safari' },
+      { label: 'Combine tigers and leopards in 14 days', to: '/14-day-grand-rajasthan-luxury-itinerary' },
+      { label: 'Browse curated wildlife safari packages', to: '/experience/5' },
+      { label: 'Plan a private Jawai or Ranthambore tour', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Jawai Leopard Hills vs Ranthambore Tiger Reserve Comparison',
+      headers: ['Planning Factor', 'Jawai Leopard Hills', 'Ranthambore Tiger Reserve'],
+      rows: [
+        ['Primary Wildlife', 'Free-roaming Indian leopards across granite caves', 'Royal Bengal tigers near forts and lakes'],
+        ['Open Season', 'Open year-round (prime Oct-Apr)', 'Open Oct 1 to June 30 (closed Jul-Sep)'],
+        ['Permit Structure', 'Private 4x4 camp concessions (no park lottery)', 'Forest Dept Zones 1-10; core zones fill 90-120 days ahead'],
+        ['Best Route Fit', 'Directly between Jodhpur (2.5h) & Udaipur (2.5h)', 'Between Agra (4.5h) & Jaipur (3.5h)'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Should I pick Jawai or Ranthambore on a 10-day Rajasthan tour?',
+        a: 'Pick Ranthambore when departing Delhi/Agra for Bengal tigers, or Jawai when traveling between Jodhpur and Udaipur for uncrowded leopard tracking without long detours.',
+      },
+      {
+        q: 'Is Jawai open during monsoon months when Ranthambore closes?',
+        a: 'Yes. Jawai remains accessible year-round even during July to September when core tiger reserves close for monsoon.',
+      },
+    ],
+  },
+
+  '7-day-rajasthan-luxury-tour': {
+    h1: '7-Day Luxury Rajasthan Tour Package: Three One-Week Private Routes',
+    lead: 'Our 7-day luxury Rajasthan tour packages focus on three hubs so mornings belong to forts and palaces rather than highways: Option A Jaipur-Jodhpur-Udaipur ($2,520-$6,900+/person), Option B Jaipur-Jodhpur-Jaisalmer Luxury Desert Camp ($2,450-$6,200+/person), or Option C Golden Triangle + Ranthambore.',
+    offerRange: { lowPrice: '2450', highPrice: '6900', priceCurrency: 'USD', name: '7-Day Luxury Rajasthan Tour Packages' },
+    links: [
+      { label: 'Compare with our 10-day classic Rajasthan itinerary', to: '/10-day-luxury-rajasthan-itinerary' },
+      { label: 'See Golden Triangle + Rajasthan combinations', to: '/golden-triangle-with-rajasthan-luxury-tour' },
+      { label: 'Explore Jaisalmer luxury desert camps', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'Request a custom 7-day tour quote', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Three 7-Day Luxury Rajasthan Tour Packages Compared (USD)',
+      headers: ['1-Week Package', 'Night Split', 'Indicative Total / Person', 'Highlights'],
+      rows: [
+        ['Option A: Royal Triangle', '2N Jaipur - 2N Jodhpur - 3N Udaipur', '$2,520 - $6,900+', 'Rambagh Palace, Mehrangarh Fort, Lake Pichola sunset boat'],
+        ['Option B: Pink City & Thar Camp', '2N Jaipur - 2N Jodhpur - 2N Jaisalmer Camp - 1N Out', '$2,450 - $6,200+', 'Heritage forts + secluded luxury desert camp in Jaisalmer'],
+        ['Option C: Golden Triangle & Tigers', '2N Delhi - 1N Agra - 2N Ranthambore - 2N Jaipur', '$2,520 - $5,800+', 'Taj Mahal sunrise, Bengal tiger Gypsy drives, Amber Fort'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Is 7 days enough for a luxury Rajasthan tour package?',
+        a: 'Yes, when structured as a 3-city route with open-jaw flight arrival in Delhi/Jaipur and departure from Udaipur or Jaisalmer.',
+      },
+    ],
+  },
+
+  '14-day-grand-rajasthan-luxury-itinerary': {
+    h1: '14-Day Grand Rajasthan Tour Package: Palaces, Desert and Safaris',
+    lead: 'Our 14-day grand Rajasthan luxury tour package links Delhi, Agra (Taj Mahal), Ranthambore Bengal tigers, Jaipur, Pushkar, Jodhpur, Jaisalmer luxury desert camps, Jawai leopards, and Udaipur lake palaces with a dedicated SUV chauffeur ($8,300-$13,200+ flagship palace tier).',
+    offerRange: { lowPrice: '5040', highPrice: '13200', priceCurrency: 'USD', name: '14-Day Grand Rajasthan Luxury Tour Package' },
+    links: [
+      { label: 'Compare Jawai leopard vs Ranthambore tiger stops', to: '/jawai-leopard-safari-rajasthan' },
+      { label: 'Choose your Jaisalmer luxury desert camp', to: '/luxury-jaisalmer-desert-camps' },
+      { label: 'Compare flagship Rajasthan palace hotels', to: '/rajasthan-palace-hotel-itinerary' },
+      { label: 'Request your 14-day custom itinerary', to: '/plan-journey' },
+    ],
+    table: {
+      caption: '14-Day Grand Rajasthan Route Schedule and Stays',
+      headers: ['Days', 'Region', 'Private Drive / Flight', 'Flagship Stay Options'],
+      rows: [
+        ['Days 1 - 3', 'Delhi & Agra', 'DEL arrival + 3.5h Expressway', 'Oberoi New Delhi & Oberoi Amarvilas'],
+        ['Days 4 - 5', 'Ranthambore National Park', '4.5h private SUV drive', 'Aman-i-Khas / SUJAN Sher Bagh / Oberoi Vanyavilas'],
+        ['Days 6 - 7', 'Jaipur (Pink City)', '3.5h drive', 'Rambagh Palace / Oberoi Rajvilas'],
+        ['Days 8 - 9', 'Jodhpur & Pushkar', '5.5h drive via Pushkar', 'Umaid Bhawan Palace / RAAS Jodhpur'],
+        ['Days 10 - 11', 'Jaisalmer Thar Desert', '4.5h highway drive', 'The Serai (SUJAN) / Suryagarh / Khuri Private Camp'],
+        ['Days 12 - 14', 'Jawai & Udaipur', '4.5h to Jawai + 2.5h to Udaipur', 'SUJAN Jawai + Taj Lake Palace / Oberoi Udaivilas'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Why is 14 days ideal for a complete Rajasthan luxury tour package?',
+        a: 'Two weeks allows minimum 2-night stays at eight iconic stops covering Taj Mahal heritage, twin safaris (tigers + leopards), Thar Desert glamping, and floating lake palaces without consecutive long drives.',
+      },
+    ],
+  },
+
+  'rajasthan-private-driver-safety-tipping-guide': {
+    h1: 'Rajasthan Safety, Scams, Tipping and Private Driver Standards',
+    lead: 'Dune Explorer protects solo female travelers, families, and seniors with vetted English-speaking chauffeurs, all-in vehicle pricing ($80-$150/day covering fuel, highway tolls, state permits, and driver lodging), clear tipping guidelines ($15-$25/day driver; $10-$20/day historian), and zero commissioned shopping stops in writing.',
+    links: [
+      { label: 'Inspect our Toyota Innova Crysta & Fortuner fleet', to: '/private-rajasthan-tour-driver-guide' },
+      { label: 'View transparent tour pricing ratios', to: '/luxury-rajasthan-tour-cost' },
+      { label: 'Review booking & cancellation protections', to: '/payment-policy' },
+      { label: 'Plan a zero-scam private tour', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'Rajasthan Tipping Guidelines (Discretionary USD and INR Benchmarks)',
+      headers: ['Service Role', 'Customary USD Range', 'Equivalent INR', 'When to Present'],
+      rows: [
+        ['Multi-Day Private Chauffeur', '$15 - $25 / day per party', 'INR 1,300 - 2,100 / day', 'Sealed envelope on final departure day'],
+        ['Licensed City Historian', '$10 - $20 / full day', 'INR 850 - 1,700 / day', 'End of city tour (Jaipur, Agra, Udaipur)'],
+        ['Safari Naturalist & Tracker', '$10 - $15 / game drive', 'INR 800 - 1,200 / drive', 'End of Ranthambore or Jawai safari'],
+        ['Palace Hotel Bellhops', '$2 - $5 per service', 'INR 200 - 400 / service', 'Luggage handling & check-out'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Is Rajasthan safe for solo female travelers and senior visitors?',
+        a: 'Yes, when booked with pre-vetted private drivers, verified heritage/palace hotels, and 24/7 local operations support handling airport meet-and-greets and lobby transfers.',
+      },
+      {
+        q: 'How does Dune Explorer prevent commission shopping scams in Jaipur?',
+        a: 'Chauffeurs run on fair luxury retainers rather than below-cost taxi rates, and every itinerary includes a strict written no-shopping-detour policy.',
       },
     ],
   },

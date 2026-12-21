@@ -1,11 +1,8 @@
-import { useState } from 'react';
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { MessageCircle, Lock } from 'lucide-react';
 import './Footer.css';
 
 const CONTACT_KEY = 0x5a;
-const ENCODED_EMAIL = [51, 52, 60, 53, 26, 62, 47, 52, 63, 63, 34, 42, 54, 53, 40, 63, 40, 116, 57, 53, 55];
-const ENCODED_PHONE = [113, 99, 107, 122, 108, 105, 109, 111, 106, 122, 108, 106, 111, 108, 108];
 const ENCODED_WA = [99, 107, 108, 105, 109, 111, 106, 108, 106, 111, 108, 108];
 
 const decodeContact = (bytes) => String.fromCharCode(...bytes.map((b) => b ^ CONTACT_KEY));
@@ -18,17 +15,55 @@ const InstagramIcon = ({ size = 20 }) => (
   </svg>
 );
 
+const WhatsAppIcon = ({ size = 22 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <circle cx="12" cy="12" r="11" fill="#25D366" />
+    <path
+      d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"
+      fill="#ffffff"
+    />
+  </svg>
+);
+
 const Footer = () => {
-  const [revealedEmail, setRevealedEmail] = useState(null);
-  const [revealedPhone, setRevealedPhone] = useState(null);
+  useEffect(() => {
+    const widgetUrls = [
+      {
+        key: '883',
+        src: 'https://www.tripadvisor.com/WidgetEmbed-rated?lang=en_US&locationId=34884828&display_version=2&uniq=883',
+      },
+      {
+        key: '644',
+        src: 'https://www.tripadvisor.com/WidgetEmbed-socialButtonIcon?lang=en_US&locationId=34884828&color=green&size=rect&display_version=2&uniq=644',
+      },
+    ];
 
-  const handleRevealEmail = () => {
-    setRevealedEmail(decodeContact(ENCODED_EMAIL));
-  };
+    const injectWidgets = () => {
+      widgetUrls.forEach(({ key, src }) => {
+        const existing = document.querySelector(`script[data-ta-embed="${key}"]`);
+        if (existing) existing.remove();
 
-  const handleRevealPhone = () => {
-    setRevealedPhone(decodeContact(ENCODED_PHONE));
-  };
+        const embedScript = document.createElement('script');
+        embedScript.async = true;
+        embedScript.src = src;
+        embedScript.setAttribute('data-ta-embed', key);
+        embedScript.onload = () => {
+          if (document.readyState === 'complete' && typeof window.taValidate === 'function') {
+            try {
+              window.taValidate();
+              window.taValIndex = 0;
+            } catch {
+              // Ignore widget re-init errors
+            }
+          }
+        };
+        document.body.appendChild(embedScript);
+      });
+    };
+
+    const runTimer = setTimeout(injectWidgets, 0);
+    return () => clearTimeout(runTimer);
+  }, []);
 
   const handleWhatsAppClick = () => {
     const waNumber = decodeContact(ENCODED_WA);
@@ -48,9 +83,77 @@ const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
+              data-tooltip="Instagram"
+              className="footer-social-tooltip"
             >
               <InstagramIcon />
             </a>
+            <div className="footer-social-tooltip" data-tooltip="TripAdvisor">
+              <div id="TA_socialButtonIcon644" className="TA_socialButtonIcon">
+                <ul id="whX70PZgiO" className="TA_links YjcTYXmwESV">
+                  <li id="UHlzzEHrwr" className="pHzzeyA">
+                    <a
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="TripAdvisor"
+                      href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
+                    >
+                      <img
+                        src="https://static.tacdn.com/img2/brand_refresh/Tripadvisor_logomark.svg"
+                        alt="TripAdvisor"
+                        width="20"
+                        height="20"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <a
+              href="https://tourist.com/p/130271"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Tourist.com"
+              data-tooltip="Tourist.com"
+              className="footer-tourist-social-link footer-social-tooltip"
+            >
+              <img
+                src="https://badge.tourist.com/img/badges/tourist-social-dark.svg"
+                width="44"
+                height="44"
+                alt="Tourist Friendly – verified partner on Tourist.com"
+                className="footer-tourist-social-img"
+              />
+            </a>
+            <button
+              type="button"
+              className="footer-social-wa-btn footer-social-tooltip"
+              onClick={handleWhatsAppClick}
+              aria-label="WhatsApp"
+              data-tooltip="WhatsApp"
+            >
+              <WhatsAppIcon />
+            </button>
+          </div>
+          <div className="footer-tripadvisor-badge">
+            <div id="TA_rated883" className="TA_rated">
+              <ul id="fwLYIhEFGclE" className="TA_links EZq958">
+                <li id="QrFARfIBkW0a" className="Pxsu0It">
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
+                  >
+                    <img
+                      src="https://www.tripadvisor.com/img/cdsi/img2/badges/ollie-11424-2.gif"
+                      alt="TripAdvisor"
+                      width="37"
+                      height="22"
+                    />
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
           <a
             href="https://tourist.com/p/130271?s=website"
@@ -108,45 +211,16 @@ const Footer = () => {
           <h3>Contact Us</h3>
           <p className="footer-contact-row">
             <span>Email:</span>{' '}
-            {revealedEmail ? (
-              <a href={`mailto:${revealedEmail}`} className="footer-contact-link">
-                {revealedEmail}
-              </a>
-            ) : (
-              <button
-                type="button"
-                className="footer-reveal-btn"
-                onClick={handleRevealEmail}
-                aria-label="Reveal protected email address"
-              >
-                <Lock size={13} aria-hidden="true" /> Click to reveal
-              </button>
-            )}
+            <a href="mailto:info@duneexplorer.com" className="footer-contact-link">
+              info@duneexplorer.com
+            </a>
           </p>
           <p className="footer-contact-row">
             <span>Phone:</span>{' '}
-            {revealedPhone ? (
-              <a href={`tel:${revealedPhone.replace(/\s+/g, '')}`} className="footer-contact-link">
-                {revealedPhone}
-              </a>
-            ) : (
-              <button
-                type="button"
-                className="footer-reveal-btn"
-                onClick={handleRevealPhone}
-                aria-label="Reveal protected phone number"
-              >
-                <Lock size={13} aria-hidden="true" /> Click to reveal
-              </button>
-            )}
+            <a href="tel:+916375060566" className="footer-contact-link">
+              +91 63750 60566
+            </a>
           </p>
-          <button
-            type="button"
-            className="btn whatsapp-btn"
-            onClick={handleWhatsAppClick}
-          >
-            <MessageCircle size={18} aria-hidden="true" /> Chat on WhatsApp
-          </button>
         </div>
       </div>
       <div className="footer-bottom text-center">

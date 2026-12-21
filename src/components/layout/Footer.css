@@ -30,12 +30,101 @@
 
 .footer-socials {
   display: flex;
+  align-items: center;
   gap: var(--spacing-sm);
+  line-height: 1;
 }
 
-.footer-socials a {
+.footer-socials .TA_socialButtonIcon,
+.footer-socials .TA_links,
+.footer-socials li {
+  display: inline-flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.footer-socials .TA_socialButtonIcon > div,
+.footer-socials .socialWidgetCore {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+}
+
+.footer-socials a,
+.footer-social-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
   color: var(--color-ivory);
   transition: var(--transition-smooth);
+}
+
+.footer-social-wa-btn:hover {
+  transform: translateY(-2px);
+}
+
+.footer-social-wa-btn:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  border-radius: 50%;
+}
+
+.footer-social-wa-btn:active {
+  transform: scale(0.98);
+}
+
+.footer-social-tooltip {
+  position: relative;
+}
+
+.footer-social-tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: rgba(23, 20, 16, 0.96);
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  color: var(--color-ivory);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 30;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+}
+
+.footer-social-tooltip:hover::after,
+.footer-social-tooltip:focus-visible::after,
+.footer-social-tooltip:focus-within::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.footer-tourist-social-img {
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  display: block;
 }
 
 .footer-socials a:hover {
@@ -56,9 +145,36 @@
   transform: scale(0.98);
 }
 
+.footer-tripadvisor-badge {
+  margin-top: 20px;
+  max-width: 190px;
+}
+
+.footer-tripadvisor-badge .TA_rated {
+  max-width: 100%;
+}
+
+.footer-tripadvisor-badge .widFRR {
+  margin: 0 !important;
+  max-width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.footer-tripadvisor-badge .TA_links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-tripadvisor-badge img {
+  max-width: 100%;
+}
+
 .footer-tourist-badge {
   display: inline-block;
-  margin-top: 24px;
+  margin-top: 14px;
   max-width: 100%;
   border-radius: 8px;
 }
@@ -279,8 +395,35 @@
     height: 124px;
   }
 
+  .footer-tripadvisor-badge {
+    margin-top: 16px;
+    max-width: 130px;
+  }
+
+  .footer-tripadvisor-badge .widFRR {
+    width: 130px !important;
+    min-width: 0 !important;
+    padding: 4px !important;
+  }
+
+  .footer-tripadvisor-badge .widFRR .widFRRData,
+  .footer-tripadvisor-badge .widFRR .top-background,
+  .footer-tripadvisor-badge .widFRR .widFRRHeadline,
+  .footer-tripadvisor-badge .widFRR dl,
+  .footer-tripadvisor-badge .widFRR dt,
+  .footer-tripadvisor-badge .widFRR dd {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 2px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+  }
+
   .footer-tourist-badge {
-    margin-top: 20px;
+    margin-top: 12px;
   }
 
   .footer-tourist-badge img {

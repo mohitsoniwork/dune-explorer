@@ -6,8 +6,8 @@ const PlanJourney = () => {
   usePageMeta(getRouteMeta('plan-journey'));
 
   return (
-    <div className="section container" style={{ paddingTop: 'var(--header-height)', paddingBottom: '80px', minHeight: '80vh' }}>
-      <div className="text-center" style={{ marginBottom: '3rem' }}>
+    <div className="container" style={{ paddingTop: 'calc(var(--header-height) + 2.25rem)', paddingBottom: '3.5rem' }}>
+      <div className="text-center" style={{ marginBottom: '2rem' }}>
         <h1 style={{ fontSize: 'clamp(2.2rem, 4vw, 3.25rem)', color: 'var(--color-ivory)', fontFamily: 'var(--font-heading)', textWrap: 'balance' }}>
           Design Your Custom Rajasthan Tour
         </h1>

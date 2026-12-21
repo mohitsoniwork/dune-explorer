@@ -495,37 +495,29 @@
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* State 1 CTA Button (Transparent Header) */
-.navbar.navbar-transparent .nav-cta-pill {
-  background: rgba(26, 21, 16, 0.85);
-  color: #FFFDF0;
-  border: 1px solid rgba(217, 164, 65, 0.6);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
-}
-
-.navbar.navbar-transparent .nav-cta-pill:hover {
-  background: var(--color-camel);
-  border-color: var(--color-camel);
-  color: #FFF;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 22px rgba(217, 164, 65, 0.4);
-}
-
-/* State 2 CTA Button (Scrolled Header) */
+/* State 1 & State 2 CTA Button (Consistent Signature Pink Pill across Transparent & Scrolled Headers) */
+.navbar.navbar-transparent .nav-cta-pill,
 .navbar.navbar-scrolled .nav-cta-pill {
-  background: var(--color-camel);
-  color: #FFF;
-  border: 1px solid var(--color-camel);
-  box-shadow: 0 4px 16px rgba(140, 90, 16, 0.35);
+  background-color: var(--color-maroon);
+  color: var(--color-oxblood);
+  border: 1px solid transparent;
+  box-shadow: 0 4px 0 var(--btn-3d-primary-edge), 0 8px 18px var(--btn-3d-primary-shadow);
 }
 
+.navbar.navbar-transparent .nav-cta-pill:hover,
 .navbar.navbar-scrolled .nav-cta-pill:hover {
-  background: var(--color-maroon);
-  border-color: var(--color-maroon);
+  background-color: var(--color-ivory);
+  border-color: transparent;
   color: var(--color-oxblood);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(140, 90, 16, 0.45);
+  box-shadow: 0 6px 0 var(--btn-3d-primary-edge), 0 12px 24px var(--btn-3d-primary-shadow);
+}
+
+.navbar.navbar-transparent .nav-cta-pill:active,
+.navbar.navbar-scrolled .nav-cta-pill:active {
+  background-color: var(--color-pink-active, var(--color-maroon));
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--btn-3d-primary-edge), 0 3px 6px var(--btn-3d-primary-shadow);
 }
 
 /* Mobile Menu Toggle Button */

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { LOADER_DESTINATIONS } from '../../data/loaderDestinations';
+import { JharokhaArchDefs, JharokhaArchBorder } from './JharokhaArch';
 import './Preloader.css';
 
 /**
@@ -102,6 +103,7 @@ const Preloader = ({ isLoading, onComplete }) => {
         >
           {/* Subtle noise and warm vignette overlay */}
           <div className="preloader-overlay" aria-hidden="true" />
+          <JharokhaArchDefs />
 
           {/* Top Editorial Bar */}
           <header className="preloader-top-bar" aria-hidden="true">
@@ -190,8 +192,8 @@ const Preloader = ({ isLoading, onComplete }) => {
                       />
                     </AnimatePresence>
                     <div className="preloader-photo-film-tint" />
-                    <div className="preloader-photo-border" />
                   </div>
+                  <JharokhaArchBorder className="preloader-arch-border" />
                 </motion.div>
 
                 {/* Destination Location Caption beneath Photo */}

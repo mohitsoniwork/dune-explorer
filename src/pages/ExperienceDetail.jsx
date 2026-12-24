@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, Navigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { experiencesData } from '../data/experiences';
 import { usePageMeta } from '../hooks/usePageMeta';
@@ -9,10 +9,15 @@ import ExperiencePhotoSlider from '../components/common/ExperiencePhotoSlider';
 import './ExperienceDetail.css';
 
 const ExperienceDetail = () => {
-  const { id } = useParams();
-  const experience = experiencesData.find(exp => exp.id === parseInt(id));
+  const { slug } = useParams();
+  const experienceBySlug = experiencesData.find((exp) => exp.slug === slug);
+  const legacyNumericExperience =
+    !experienceBySlug && /^\d+$/.test(String(slug || ''))
+      ? experiencesData.find((exp) => String(exp.id) === String(slug))
+      : null;
+  const experience = experienceBySlug || legacyNumericExperience;
 
-  const experienceMeta = experience ? getRouteMeta(`experience/${experience.id}`) : null;
+  const experienceMeta = experience ? getRouteMeta(`experience/${experience.slug}`) : null;
 
   usePageMeta({
     title: experienceMeta?.title || (experience ? `${experience.title} | Dune Explorer` : 'Experience | Dune Explorer'),
@@ -21,7 +26,11 @@ const ExperienceDetail = () => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [id]);
+  }, [slug]);
+
+  if (legacyNumericExperience) {
+    return <Navigate to={`/experience/${legacyNumericExperience.slug}`} replace />;
+  }
 
   if (!experience) {
     return (

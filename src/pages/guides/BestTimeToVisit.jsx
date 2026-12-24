@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Sun, Calendar, Clock, Compass, ShieldCheck, MessageCircle, Thermometer, Sparkles } from 'lucide-react';
+import { ChevronDown, ArrowRight, Calendar, Clock, MessageCircle, Thermometer, Sparkles } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -267,7 +267,7 @@ const BestTimeToVisit = () => {
               <div className="guide-callout" style={{ borderLeftColor: 'var(--color-gold)' }}>
                 <h4>3. For Palace Architecture, Cultural Fairs &amp; Safaris (October to March)</h4>
                 <p>
-                  Clear blue skies highlight the golden sandstone of Jaisalmer, <Link to="/destination/pushkar">Pushkar Camel Fair</Link>, <Link to="/styles/local">artisan craft walks</Link>, <Link to="/styles/village">rural village visits</Link>, <Link to="/experience/1">Royal Jaipur forts</Link>, <Link to="/experience/3">Udaipur lake wellness</Link>, and <Link to="/experience/5">Ranthambore tiger safaris</Link>.
+                  Clear blue skies highlight the golden sandstone of Jaisalmer, <Link to="/destination/pushkar">Pushkar Camel Fair</Link>, <Link to="/styles/local">artisan craft walks</Link>, <Link to="/styles/village">rural village visits</Link>, <Link to="/experience/royal-jaipur-forts-palaces">Royal Jaipur forts</Link>, <Link to="/experience/udaipur-luxury-wellness">Udaipur lake wellness</Link>, and <Link to="/experience/ranthambore-wildlife-safari">Ranthambore tiger safaris</Link>.
                 </p>
               </div>
 

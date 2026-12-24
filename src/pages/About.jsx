@@ -161,7 +161,7 @@ const About = () => {
           >
             <h2>Come travel with us</h2>
             <p className="about-closing-text">
-              After twenty years, we still love this land and the people who come to see it. If you'd like a Rajasthan journey that's luxurious, personal, and tailored for you, <Link to="/contact">get in touch</Link> or plan your route directly.
+              After twenty years, we still love this land and the people who come to see it. If you'd like a Rajasthan journey that's luxurious, personal, and tailored for you, <Link to="/contact">get in touch</Link>, explore our <Link to="/gallery">Rajasthan gallery</Link>, check our <Link to="/faq">travel FAQs</Link>, or plan your route directly.
             </p>
 
             <div className="about-closing-actions">
@@ -181,7 +181,14 @@ const About = () => {
             </div>
 
             <p className="about-closing-colophon">
-              Dune Explorer: twenty years of Rajasthan, curated by family.
+              Dune Explorer · Jaipur, Rajasthan, India · Verified on{' '}
+              <a
+                href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                TripAdvisor
+              </a>
             </p>
           </motion.div>
         </div>

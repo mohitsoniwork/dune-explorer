@@ -179,6 +179,7 @@ const Footer = () => {
             <Link to="/experiences">Experiences</Link>
             <Link to="/stories">Stories</Link>
             <Link to="/guides">Travel Guides</Link>
+            <Link to="/gallery">Photo Gallery</Link>
             <Link to="/about">About Us</Link>
             <Link to="/plan-journey">Plan Your Journey</Link>
           </div>
@@ -242,6 +243,11 @@ const Footer = () => {
         <Link to="/luxury-rajasthan-tour-packages-uk">Rajasthan Tour Packages UK</Link>
         <Link to="/luxury-rajasthan-tour-packages-australia">Rajasthan Tours Australia</Link>
         <Link to="/luxury-rajasthan-tour-packages-japan">Rajasthan Tours Japan</Link>
+        <Link to="/visit-india-for-a-week">Visit India for a Week</Link>
+        <Link to="/india-evisa-guide-for-tourists">India e-Visa Guide</Link>
+        <Link to="/jaipur-vs-udaipur-vs-jodhpur">Jaipur vs Udaipur vs Jodhpur</Link>
+        <Link to="/rajasthan-festivals-calendar">Rajasthan Festivals Calendar</Link>
+        <Link to="/jaipur-to-ranthambore-travel-guide">Jaipur to Ranthambore Guide</Link>
       </nav>
       <div className="footer-bottom text-center">
         <p>&copy; {new Date().getFullYear()} Dune Explorer. All rights reserved.</p>

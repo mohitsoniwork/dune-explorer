@@ -9,6 +9,7 @@ import SkipLink from './components/ui/SkipLink';
 import Preloader from './components/ui/Preloader';
 import FloatingWhatsApp from './components/ui/FloatingWhatsApp';
 import StickyMobileCta from './components/ui/StickyMobileCta';
+import ConsultationPopup from './components/form/ConsultationPopup';
 import ErrorBoundary from './components/ui/ErrorBoundary';
 import './App.css';
 
@@ -45,6 +46,11 @@ const JawaiLeopardSafari = lazy(() => import('./pages/guides/JawaiLeopardSafari'
 const SevenDayItinerary = lazy(() => import('./pages/guides/SevenDayItinerary'));
 const FourteenDayItinerary = lazy(() => import('./pages/guides/FourteenDayItinerary'));
 const RajasthanSafetyTippingGuide = lazy(() => import('./pages/guides/RajasthanSafetyTippingGuide'));
+const VisitIndiaOneWeek = lazy(() => import('./pages/guides/VisitIndiaOneWeek'));
+const IndiaEvisaGuide = lazy(() => import('./pages/guides/IndiaEvisaGuide'));
+const CityComparisonGuide = lazy(() => import('./pages/guides/CityComparisonGuide'));
+const RajasthanFestivalsCalendar = lazy(() => import('./pages/guides/RajasthanFestivalsCalendar'));
+const JaipurToRanthambore = lazy(() => import('./pages/guides/JaipurToRanthambore'));
 const GuidesHub = lazy(() => import('./pages/GuidesHub'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
@@ -59,7 +65,7 @@ function AnimatedRoutes() {
         <Route path="/destination/:id" element={<DestinationDetail />} />
         <Route path="/destinations/:id" element={<DestinationDetail />} />
         <Route path="/styles/:styleId" element={<StyleDetail />} />
-        <Route path="/experience/:id" element={<ExperienceDetail />} />
+        <Route path="/experience/:slug" element={<ExperienceDetail />} />
         <Route path="/about" element={<About />} />
         <Route path="/blog" element={<Stories />} />
         <Route path="/stories" element={<Stories />} />
@@ -82,6 +88,11 @@ function AnimatedRoutes() {
         <Route path="/7-day-rajasthan-luxury-tour" element={<SevenDayItinerary />} />
         <Route path="/14-day-grand-rajasthan-luxury-itinerary" element={<FourteenDayItinerary />} />
         <Route path="/rajasthan-private-driver-safety-tipping-guide" element={<RajasthanSafetyTippingGuide />} />
+        <Route path="/visit-india-for-a-week" element={<VisitIndiaOneWeek />} />
+        <Route path="/india-evisa-guide-for-tourists" element={<IndiaEvisaGuide />} />
+        <Route path="/jaipur-vs-udaipur-vs-jodhpur" element={<CityComparisonGuide />} />
+        <Route path="/rajasthan-festivals-calendar" element={<RajasthanFestivalsCalendar />} />
+        <Route path="/jaipur-to-ranthambore-travel-guide" element={<JaipurToRanthambore />} />
         <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/payment-policy" element={<PaymentPolicy />} />
@@ -189,6 +200,7 @@ function App() {
             <Footer />
             <FloatingWhatsApp />
             <StickyMobileCta />
+            <ConsultationPopup isAppLoading={isLoading} />
           </div>
         </ErrorBoundary>
       </Router>

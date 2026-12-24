@@ -109,7 +109,7 @@ const JawaiLeopardSafari = () => (
         desc: 'Zones 1-5 permit windows, private 4x4 Gypsies, and Aman-i-Khas reviews.',
       },
       {
-        to: '/experience/5',
+        to: '/experience/ranthambore-wildlife-safari',
         image: '/images/experiences/wildlife-safari/tiger-water-safari.jpg',
         alt: 'Rajasthan Wildlife and Safari Experiences',
         title: 'Curated Wildlife & Safari Packages',

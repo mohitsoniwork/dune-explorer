@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
+import { ChevronDown, ArrowRight, Check, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -11,6 +11,7 @@ const packageTiers = [
     name: 'Classic Royal Rajasthan & Agra (10 Days)',
     duration: '10 Days / 9 Nights',
     priceUsd: '$3,800 - $5,300',
+    priceAud: '~AUD $5,800 - $8,100',
     perPerson: 'per person (double occupancy)',
     route: 'Delhi - Agra (Taj Mahal) - Jaipur - Jodhpur - Udaipur',
     features: [
@@ -28,6 +29,7 @@ const packageTiers = [
     badge: 'Popular with Australian Guests',
     featured: true,
     priceUsd: '$6,500 - $9,600',
+    priceAud: '~AUD $9,950 - $14,700',
     perPerson: 'per person (double occupancy)',
     route: 'Delhi - Jaipur - Jodhpur - Jaisalmer Desert - Ranakpur - Udaipur',
     features: [
@@ -43,6 +45,7 @@ const packageTiers = [
     name: 'Royal Heritage, Palaces & Wildlife Safari (14 Days)',
     duration: '14 Days / 13 Nights',
     priceUsd: '$8,400 - $13,000',
+    priceAud: '~AUD $12,850 - $19,900',
     perPerson: 'per person (double occupancy)',
     route: 'Delhi - Agra - Ranthambore Tiger Reserve - Jaipur - Jodhpur - Jawai - Udaipur',
     features: [
@@ -158,9 +161,9 @@ const AustraliaPackages = () => {
                 Luxury Rajasthan packages for Australian travelers start at <strong>$3,800-$5,300</strong> (10-day Classic), <strong>$6,500-$9,600</strong> (12-day Palaces &amp; Thar Desert), and <strong>$8,400-$13,000</strong> (14-day with Ranthambore safaris), pairing non-stop Sydney/Melbourne flights with <Link to="/rajasthan-palace-hotel-itinerary">iconic palace hotels</Link>, <Link to="/destination/ranthambore">Ranthambore tiger safaris</Link>, and <Link to="/private-rajasthan-tour-driver-guide">private SUVs</Link>. <Link to="/plan-journey">Plan your December-January or school-break dates</Link>.
               </p>
 
-              <h2>How much do Rajasthan luxury packages cost from Australia?</h2>
+              <h2>How do Australian travelers plan flights, e-Visa, and AUD costs?</h2>
               <p>
-                Explore all three Australian circuit blueprints across <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>, <Link to="/destination/jaisalmer">Jaisalmer</Link>, and <Link to="/destination/udaipur">Udaipur</Link> below.
+                Explore our three Australian circuit blueprints across <Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>, <Link to="/destination/jaisalmer">Jaisalmer</Link>, and <Link to="/destination/udaipur">Udaipur</Link> below, shown in both USD and indicative AUD equivalents.
               </p>
 
               <div className="guide-table-wrap">
@@ -170,6 +173,7 @@ const AustraliaPackages = () => {
                       <th scope="col">Package Tier</th>
                       <th scope="col">Duration</th>
                       <th scope="col">USD Rate (Per Person)</th>
+                      <th scope="col">Approx. AUD Equivalent</th>
                       <th scope="col">Route</th>
                     </tr>
                   </thead>
@@ -179,6 +183,7 @@ const AustraliaPackages = () => {
                         <td><strong>{pkg.name}</strong></td>
                         <td>{pkg.duration}</td>
                         <td>{pkg.priceUsd}</td>
+                        <td>{pkg.priceAud}</td>
                         <td>{pkg.route}</td>
                       </tr>
                     ))}
@@ -199,7 +204,7 @@ const AustraliaPackages = () => {
                     </p>
                     <div className="tier-price-box">
                       <div className="tier-price-main">{pkg.priceUsd}</div>
-                      <span className="tier-price-sub">{pkg.perPerson}</span>
+                      <span className="tier-price-sub">{pkg.priceAud} · {pkg.perPerson}</span>
                     </div>
                     <ul className="tier-features">
                       {pkg.features.map((feat, fIdx) => (
@@ -258,6 +263,27 @@ const AustraliaPackages = () => {
                     <p style={{ fontSize: '0.88rem', color: '#3A352D', marginTop: '0.5rem', marginBottom: 0, lineHeight: 1.6 }}>{f.tip}</p>
                   </div>
                 ))}
+              </div>
+
+              <h2>India e-Visa, AUD Transfers &amp; Australian Travel Verification</h2>
+              <div className="guide-callout" style={{ borderLeftColor: 'var(--color-sand)' }}>
+                <h4>Essential Planning Notes for Australian Passport Holders</h4>
+                <ul style={{ paddingLeft: '1.2rem', marginTop: '0.5rem', color: 'var(--color-text-deep)', lineHeight: 1.7 }}>
+                  <li><strong>Official India e-Visa:</strong> Australians apply online via the official Government of India portal (30-day double-entry or 1-year/5-year multiple-entry tourist e-Visa, typically approved in 48-72 hours). We supply hotel confirmations and local Jaipur sponsor contact details required on the form.</li>
+                  <li><strong>AUD Settlement &amp; Direct Savings:</strong> Quotes are anchored in USD (approx. AUD rates shown above at recent FX benchmarks) and can be paid via Australian bank international transfer (Wise/SWIFT) or Visa/Mastercard/Amex without retail Australian wholesaler markups.</li>
+                  <li><strong>Verified Reputation:</strong> Compare our Jaipur family operation directly on{' '}
+                    <a
+                      href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: 'var(--color-oxblood)', fontWeight: 600 }}
+                    >
+                      TripAdvisor
+                    </a>{' '}
+                    or read our{' '}
+                    <Link to="/about">20-year family history in Rajasthan</Link>.
+                  </li>
+                </ul>
               </div>
 
               <h2>Explore Other Regional &amp; International Guides</h2>

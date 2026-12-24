@@ -203,7 +203,7 @@ const FeaturedExperiences = () => {
             {infiniteExperiences.map((exp, index) => (
               <article key={exp.uniqueKey} className="experience-slide-card">
                 <Link
-                  to={exp.link || `/experience/${exp.id}`}
+                  to={exp.link || `/experience/${exp.slug}`}
                   className="experience-slide-link"
                   draggable={false}
                   onClick={handleLinkClick}

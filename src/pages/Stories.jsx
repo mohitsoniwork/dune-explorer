@@ -55,7 +55,7 @@ const Stories = () => {
               Growing up in Rajasthan, I was surrounded by historic forts, heritage palaces, colourful bazaars, seasonal festivals, and stories passed down through generations. To me, these were not tourist stops; they were part of everyday life. Travelling across India showed me every destination holds its own character and people worth knowing.
             </p>
             <p>
-              What inspired me most was not simply moving between places; it was seeing guests experience Rajasthan in ways no guidebook prepares them for. A quiet sunrise over <Link to="/destination/pushkar">Pushkar</Link> and the Aravalli Hills. Talking with a <Link to="/styles/local">local artisan</Link> whose family has practised block printing for generations, or visiting <Link to="/styles/village">rural Rajasthan villages</Link>. Silence in the Thar Desert on our <Link to="/experience/4">desert adventures</Link>.
+              What inspired me most was not simply moving between places; it was seeing guests experience Rajasthan in ways no guidebook prepares them for. A quiet sunrise over <Link to="/destination/pushkar">Pushkar</Link> and the Aravalli Hills. Talking with a <Link to="/styles/local">local artisan</Link> whose family has practised block printing for generations, or visiting <Link to="/styles/village">rural Rajasthan villages</Link>. Silence in the Thar Desert on our <Link to="/experience/thar-desert-adventures">desert adventures</Link>.
             </p>
 
             <blockquote className="stories-quote">
@@ -65,10 +65,10 @@ const Stories = () => {
             </blockquote>
 
             <p>
-              Every itinerary we design is personal. Every palace hotel, <Link to="/experience/6">heritage fort tour</Link>, <Link to="/experience/5">wildlife safari</Link>, and <Link to="/styles/heritage">architectural walk</Link> is chosen so you experience India with genuine depth.
+              Every itinerary we design is personal. Every palace hotel, <Link to="/experience/rajasthan-heritage-palaces">heritage fort tour</Link>, <Link to="/experience/ranthambore-wildlife-safari">wildlife safari</Link>, and <Link to="/styles/heritage">architectural walk</Link> is chosen so you experience India with genuine depth.
             </p>
             <p>
-              True luxury means having the freedom to experience a destination without logistics getting in the way: sunrise at the Taj Mahal before crowds arrive, <Link to="/experience/7">private palace escapes</Link>, or tracking leopards in <Link to="/styles/wildlife">Rajasthan wilderness reserves</Link>.
+              True luxury means having the freedom to experience a destination without logistics getting in the way: sunrise at the Taj Mahal before crowds arrive, <Link to="/experience/rajasthan-luxury-escapes">private palace escapes</Link>, or tracking leopards in <Link to="/styles/wildlife">Rajasthan wilderness reserves</Link>.
             </p>
             <p className="stories-emphasis">
               These are the experiences that become lifelong memories.

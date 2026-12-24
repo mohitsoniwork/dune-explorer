@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, X, Clock, Calendar, MessageCircle, Star, Sparkles, Train } from 'lucide-react';
+import { ChevronDown, ArrowRight, Check, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -184,9 +184,9 @@ const LuxuryTrains = () => {
 
                 <h2>Why do discerning travelers prefer private chauffeuring?</h2>
                 <p>
-                  For our <Link to="/experience/6">Heritage &amp; Palaces</Link>,{' '}
-                  <Link to="/experience/1">Royal Jaipur</Link>, and{' '}
-                  <Link to="/experience/3">Udaipur Luxury &amp; Wellness</Link> circuits, private chauffeured travel offers full pace control across{' '}
+                  For our <Link to="/experience/rajasthan-heritage-palaces">Heritage &amp; Palaces</Link>,{' '}
+                  <Link to="/experience/royal-jaipur-forts-palaces">Royal Jaipur</Link>, and{' '}
+                  <Link to="/experience/udaipur-luxury-wellness">Udaipur Luxury &amp; Wellness</Link> circuits, private chauffeured travel offers full pace control across{' '}
                   <Link to="/styles/heritage">heritage architecture stops</Link> and <Link to="/styles/luxury">palace suites</Link>.
                 </p>
               <p>

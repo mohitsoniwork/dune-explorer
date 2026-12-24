@@ -66,7 +66,7 @@ body.mobile-nav-open .sticky-mobile-cta {
   display: none !important;
 }
 
-/* Sticky mobile CTAs - Transparent floating action buttons */
+/* Sticky mobile CTAs - Centered floating action button */
 .sticky-mobile-cta {
   position: fixed;
   left: 0;
@@ -74,7 +74,7 @@ body.mobile-nav-open .sticky-mobile-cta {
   bottom: 0;
   z-index: 1100;
   display: none;
-  gap: 0.75rem;
+  justify-content: center;
   padding: 0.75rem 1rem calc(0.85rem + env(safe-area-inset-bottom));
   background: transparent;
   border-top: none;
@@ -82,12 +82,47 @@ body.mobile-nav-open .sticky-mobile-cta {
 }
 
 .sticky-mobile-cta .btn {
-  flex: 1;
-  padding: 0.85rem 1rem;
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 175px;
+  padding: 0.85rem 1.4rem;
   pointer-events: auto;
   border-radius: 999px;
   will-change: transform, box-shadow;
   transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.16s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.16s ease;
+}
+
+.sticky-mobile-cta .sticky-mobile-cta-btn {
+  animation: mobileCtaVibrate 8s ease-in-out infinite;
+}
+
+.sticky-mobile-cta .sticky-mobile-cta-btn:hover,
+.sticky-mobile-cta .sticky-mobile-cta-btn:active {
+  animation-play-state: paused;
+}
+
+@keyframes mobileCtaVibrate {
+  0%, 14%, 24%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  15.5% {
+    transform: translate3d(-4px, 0, 0) rotate(-1.2deg);
+  }
+  17% {
+    transform: translate3d(4px, 0, 0) rotate(1.2deg);
+  }
+  18.5% {
+    transform: translate3d(-3px, 0, 0) rotate(-0.9deg);
+  }
+  20% {
+    transform: translate3d(3px, 0, 0) rotate(0.9deg);
+  }
+  21.5% {
+    transform: translate3d(-2px, 0, 0) rotate(-0.4deg);
+  }
+  22.5% {
+    transform: translate3d(1px, 0, 0) rotate(0.2deg);
+  }
 }
 
 .sticky-mobile-cta .btn-primary {
@@ -107,25 +142,6 @@ body.mobile-nav-open .sticky-mobile-cta {
   background-color: var(--color-pink-active);
   transform: translateY(3px);
   box-shadow: 0 1px 0 var(--btn-3d-primary-edge), 0 3px 6px var(--btn-3d-primary-shadow);
-}
-
-.sticky-mobile-cta .btn-outline {
-  background-color: var(--color-ivory);
-  border: 1px solid var(--color-border-card);
-  color: var(--color-dark);
-  box-shadow: 0 4px 0 var(--btn-3d-light-edge), 0 8px 16px var(--btn-3d-light-shadow);
-}
-
-.sticky-mobile-cta .btn-outline:hover {
-  background-color: var(--color-cream);
-  color: var(--color-maroon);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 0 var(--btn-3d-light-edge), 0 12px 22px var(--btn-3d-light-shadow);
-}
-
-.sticky-mobile-cta .btn-outline:active {
-  transform: translateY(3px);
-  box-shadow: 0 1px 0 var(--btn-3d-light-edge), 0 3px 6px var(--btn-3d-light-shadow);
 }
 
 .sticky-mobile-cta .btn:focus-visible {
@@ -174,6 +190,7 @@ body.mobile-nav-open .sticky-mobile-cta {
 @media (prefers-reduced-motion: reduce) {
   .route-fallback::after,
   .floating-whatsapp,
+  .sticky-mobile-cta .sticky-mobile-cta-btn,
   .not-found-icon {
     animation: none !important;
   }

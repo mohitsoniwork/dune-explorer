@@ -15,9 +15,9 @@ const destinationsList = [
 ];
 
 const experiencesList = [
-  { to: '/experience/1', label: 'Royal Jaipur' },
-  { to: '/experience/2', label: 'Jaisalmer Safari' },
-  { to: '/experience/3', label: 'Udaipur Luxury' },
+  { to: '/experience/royal-jaipur-forts-palaces', label: 'Royal Jaipur' },
+  { to: '/experience/jaisalmer-desert-safari', label: 'Jaisalmer Safari' },
+  { to: '/experience/udaipur-luxury-wellness', label: 'Udaipur Luxury' },
   { to: '/styles/desert', label: 'Desert Adventures' },
   { to: '/styles/wildlife', label: 'Wildlife & Safari' },
   { to: '/styles/heritage', label: 'Heritage & Palaces' },
@@ -67,6 +67,16 @@ const transparentHeroRoutes = [
   '/luxury-rajasthan-tour-packages-usa',
   '/luxury-rajasthan-tour-packages-australia',
   '/luxury-rajasthan-tour-packages-japan',
+  '/golden-triangle-with-rajasthan-luxury-tour',
+  '/jawai-leopard-safari-rajasthan',
+  '/7-day-rajasthan-luxury-tour',
+  '/14-day-grand-rajasthan-luxury-itinerary',
+  '/rajasthan-private-driver-safety-tipping-guide',
+  '/visit-india-for-a-week',
+  '/india-evisa-guide-for-tourists',
+  '/jaipur-vs-udaipur-vs-jodhpur',
+  '/rajasthan-festivals-calendar',
+  '/jaipur-to-ranthambore-travel-guide',
 ];
 
 const Navbar = () => {

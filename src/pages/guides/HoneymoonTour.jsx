@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, Heart, Star, Clock, Calendar, MessageCircle, MapPin, Sparkles, Wine } from 'lucide-react';
+import { ChevronDown, ArrowRight, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -202,7 +202,7 @@ const HoneymoonTour = () => {
               <div className="guide-callout" style={{ borderLeftColor: 'var(--color-sand)' }}>
                 <h4>Discreet, Tailored & Completely Private</h4>
                 <p>
-                  Your journey includes a discreet private chauffeur, pre-booked excursions including <Link to="/experience/3">Udaipur lake wellness retreats</Link> and <Link to="/experience/2">Jaisalmer desert stays</Link>, and 24/7 concierge support handling candlelit dining reservations and luggage transfers.
+                  Your journey includes a discreet private chauffeur, pre-booked excursions including <Link to="/experience/udaipur-luxury-wellness">Udaipur lake wellness retreats</Link> and <Link to="/experience/jaisalmer-desert-safari">Jaisalmer desert stays</Link>, and 24/7 concierge support handling candlelit dining reservations and luggage transfers.
                 </p>
               </div>
 

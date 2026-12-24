@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
+import { ChevronDown, ArrowRight, Check, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -240,6 +240,45 @@ const UsPackages = () => {
                     <strong>24/7 On-Ground Concierge Care:</strong> Direct WhatsApp and phone support from our Jaipur headquarters throughout your trip.
                   </li>
                 </ul>
+              </div>
+
+              <h2>Direct Jaipur Operator vs US Agencies (Zero Middleman Markup)</h2>
+              <p>
+                Most US-based luxury tour companies act as resellers that subcontract ground operations in Rajasthan to local agencies while adding 30% to 50% agency commission. Working directly with our Jaipur family team means every dollar goes into flagship palace suites, licensed city historians, and a vetted Toyota Innova Crysta chauffeur.
+              </p>
+
+              <h2>Best Seasons for US Holidays (Thanksgiving, Winter &amp; Spring Break)</h2>
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">US Travel Window</th>
+                      <th scope="col">Rajasthan Weather</th>
+                      <th scope="col">Recommended Route</th>
+                      <th scope="col">Booking Lead Time</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Thanksgiving Week (Nov)</strong></td>
+                      <td>Crisp 24°C-28°C days, cool nights</td>
+                      <td>10-Day Golden Triangle + Jaipur &amp; Udaipur</td>
+                      <td>Reserve 4-6 months ahead</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Winter Break (Dec - Jan)</strong></td>
+                      <td>Sunny 20°C-24°C desert days</td>
+                      <td>12-Day Palaces &amp; Jaisalmer Desert Camp</td>
+                      <td>Reserve 5-7 months ahead</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Spring Break (Feb - Mar)</strong></td>
+                      <td>Mild warmth &amp; peak Ranthambore wildlife</td>
+                      <td>10-14 Day Palaces + Tiger &amp; Leopard Safari</td>
+                      <td>Reserve 3-5 months ahead</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
               <h2>Flight Routes from the US to Rajasthan</h2>

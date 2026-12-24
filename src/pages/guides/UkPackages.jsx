@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, ShieldCheck, Plane, Clock, Calendar, MessageCircle, MapPin, Globe, CreditCard } from 'lucide-react';
+import { ChevronDown, ArrowRight, Check, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -11,6 +11,7 @@ const packageTiers = [
     name: 'Classic Heritage Circuit (10 Days)',
     duration: '10 Days / 9 Nights',
     priceUsd: '$3,700 - $5,100',
+    priceGbp: '~GBP £2,900 - £4,000',
     perPerson: 'per person (double occupancy)',
     route: 'Delhi - Agra (Taj Mahal) - Jaipur - Jodhpur - Udaipur',
     features: [
@@ -28,6 +29,7 @@ const packageTiers = [
     badge: 'Most Popular',
     featured: true,
     priceUsd: '$6,400 - $9,400',
+    priceGbp: '~GBP £5,050 - £7,400',
     perPerson: 'per person (double occupancy)',
     route: 'Delhi - Jaipur - Jodhpur - Jaisalmer Desert - Ranakpur - Udaipur',
     features: [
@@ -43,6 +45,7 @@ const packageTiers = [
     name: 'Royal Palaces & Tiger Safari (14 Days)',
     duration: '14 Days / 13 Nights',
     priceUsd: '$8,300 - $12,800',
+    priceGbp: '~GBP £6,550 - £10,100',
     perPerson: 'per person (double occupancy)',
     route: 'Delhi - Agra - Ranthambore Tiger Reserve - Jaipur - Jodhpur - Jawai - Udaipur',
     features: [
@@ -158,9 +161,9 @@ const UkPackages = () => {
                 Direct Rajasthan luxury packages from the UK and Europe range from <strong>$3,700-$5,100</strong> (10-day Classic Heritage), <strong>$6,400-$9,400</strong> (12-day <Link to="/rajasthan-palace-hotel-itinerary">Palaces</Link> &amp; <Link to="/luxury-jaisalmer-desert-camps">Thar Desert</Link>), and <strong>$8,300-$12,800</strong> (14-day with <Link to="/destination/ranthambore">Ranthambore tiger safaris</Link>), removing the 25-40% UK agency markup via our Jaipur team (<Link to="/destination/jaipur">Jaipur</Link>, <Link to="/destination/udaipur">Udaipur</Link>, <Link to="/destination/jodhpur">Jodhpur</Link>). <Link to="/plan-journey">Request a bespoke quote</Link>.
               </p>
 
-              <h2>What is included in UK luxury Rajasthan tour packages?</h2>
+              <h2>UK Package Costs (USD &amp; Approx. GBP) and What Is Included</h2>
               <p>
-                Compare our three land package tiers below; all include <Link to="/private-rajasthan-tour-driver-guide">private Innova Crysta chauffeur travel</Link>, daily breakfast, licensed guides, and monument tickets.
+                Compare our three land package tiers below (including indicative GBP equivalents alongside USD invoicing); all include <Link to="/private-rajasthan-tour-driver-guide">private Innova Crysta chauffeur travel</Link>, daily breakfast, licensed guides, and monument tickets.
               </p>
 
               <div className="guide-table-wrap">
@@ -170,6 +173,7 @@ const UkPackages = () => {
                       <th scope="col">Package Tier</th>
                       <th scope="col">Duration</th>
                       <th scope="col">USD Rate (Per Person)</th>
+                      <th scope="col">Approx. GBP Equivalent</th>
                       <th scope="col">Route</th>
                     </tr>
                   </thead>
@@ -179,6 +183,7 @@ const UkPackages = () => {
                         <td><strong>{pkg.name}</strong></td>
                         <td>{pkg.duration}</td>
                         <td>{pkg.priceUsd}</td>
+                        <td>{pkg.priceGbp}</td>
                         <td>{pkg.route}</td>
                       </tr>
                     ))}
@@ -199,7 +204,7 @@ const UkPackages = () => {
                     </p>
                     <div className="tier-price-box">
                       <div className="tier-price-main">{pkg.priceUsd}</div>
-                      <span className="tier-price-sub">{pkg.perPerson}</span>
+                      <span className="tier-price-sub">{pkg.priceGbp} · {pkg.perPerson}</span>
                     </div>
                     <ul className="tier-features">
                       {pkg.features.map((feat, fIdx) => (
@@ -258,6 +263,15 @@ const UkPackages = () => {
                     <p style={{ fontSize: '0.88rem', color: '#3A352D', marginTop: '0.5rem', marginBottom: 0, lineHeight: 1.6 }}>{f.tip}</p>
                   </div>
                 ))}
+              </div>
+
+              <h2>UK Passport India e-Visa &amp; GBP Payment Notes</h2>
+              <div className="guide-callout" style={{ borderLeftColor: 'var(--color-sand)' }}>
+                <h4>How UK Visitors Obtain a Visa &amp; Settle Balances</h4>
+                <ul style={{ paddingLeft: '1.2rem', marginTop: '0.5rem', color: 'var(--color-text-deep)', lineHeight: 1.7 }}>
+                  <li><strong>UK e-Visa Window:</strong> British passport holders apply online 4 to 30 days ahead for a 30-day, 1-year, or 5-year tourist e-Visa via the official Indian portal; e-Visas cover arrivals at Delhi (DEL), Mumbai (BOM), and Jaipur (JAI).</li>
+                  <li><strong>GBP Transfers Without Agency Markups:</strong> Proposals are denominated in USD (indicative GBP equivalents shown above) and payable via UK bank SWIFT/Wise transfers or Visa/Mastercard without the 25%-40% UK high-street tour operator margin.</li>
+                </ul>
               </div>
 
               <h2>Explore Other Regional &amp; International Guides</h2>

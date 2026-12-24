@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, X, Star, Clock, Calendar, MessageCircle, MapPin, Sparkles, Moon, Sun, Wind } from 'lucide-react';
+import { ChevronDown, ArrowRight, Clock, Calendar, MessageCircle, MapPin, Sparkles, Moon, Sun } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -111,7 +111,7 @@ const DesertCamps = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                For a quiet luxury desert camp in <Link to="/destination/jaisalmer">Jaisalmer</Link>, skip crowded Sam Sand Dunes and book private dunes in Bherwa or Khuri: <Link to="/experience/2">The Serai by SUJAN ($1,100-$1,950+/night)</Link>, Suryagarh Desert Pavilions ($500-$990/night), or Dune Explorer Mobile Glamping ($360-$650/night). Pair your stay with a <Link to="/7-day-rajasthan-luxury-tour">7-day</Link> or <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-day tour</Link>, or <Link to="/plan-journey">reserve your Jaisalmer camp</Link>.
+                For a quiet luxury desert camp in <Link to="/destination/jaisalmer">Jaisalmer</Link>, skip crowded Sam Sand Dunes and book private dunes in Bherwa or Khuri: <Link to="/experience/jaisalmer-desert-safari">The Serai by SUJAN ($1,100-$1,950+/night)</Link>, Suryagarh Desert Pavilions ($500-$990/night), or Dune Explorer Mobile Glamping ($360-$650/night). Pair your stay with a <Link to="/7-day-rajasthan-luxury-tour">7-day</Link> or <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-day tour</Link>, or <Link to="/plan-journey">reserve your Jaisalmer camp</Link>.
               </p>
 
               <h2>Which Jaisalmer luxury desert camp is best for you?</h2>
@@ -178,7 +178,7 @@ const DesertCamps = () => {
 
               <h2>What to Expect Inside a Premier Luxury Tent</h2>
               <p>
-                Modern <Link to="/experience/4">Thar Desert adventures</Link> and <Link to="/styles/desert">desert glamping journeys</Link> pair private dunes with <Link to="/styles/village">rural desert village visits</Link> and full suite comfort:
+                Modern <Link to="/experience/thar-desert-adventures">Thar Desert adventures</Link> and <Link to="/styles/desert">desert glamping journeys</Link> pair private dunes with <Link to="/styles/village">rural desert village visits</Link> and full suite comfort:
               </p>
               <ul style={{ paddingLeft: '1.2rem', marginBottom: '1.5rem', color: 'var(--color-text-deep)' }}>
                 <li style={{ marginBottom: '0.5rem' }}><strong>King-Size Teak Beds:</strong> High thread-count Egyptian cotton linens, feather duvets, and electric warming blankets.</li>

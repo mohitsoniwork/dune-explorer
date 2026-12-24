@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Compass, Clock, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
+import { Compass, Clock, ArrowRight, ShieldCheck } from 'lucide-react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { getRouteMeta } from '../data/routeMeta';
 import './GuidesHub.css';
@@ -187,6 +187,56 @@ export const guidesData = [
     highlights: ['Zero commissioned shop stops', 'Tolls, permits & driver stay covered', 'Clear USD & INR tipping table'],
     image: '/images/india-village.webp',
   },
+  {
+    slug: 'visit-india-for-a-week',
+    title: 'Visit India for a Week: 7-Day Private India Tours',
+    category: 'Itinerary',
+    badge: '1-Week India',
+    readTime: '8 min read',
+    summary: 'Turn 7 days in India into an unhurried private tour of Delhi, Agra Taj Mahal, Jaipur palaces, and Ranthambore tigers or Udaipur lakes.',
+    highlights: ['Three 7-day India options', 'Taj Mahal & tiger timing', 'Private chauffeur & hotel tiers'],
+    image: '/images/experiences/heritage-palaces/jaipur-palace-grandeur.jpg',
+  },
+  {
+    slug: 'india-evisa-guide-for-tourists',
+    title: 'India e-Visa Guide for USA, UK & Australia Tourists',
+    category: 'Costs & Planning',
+    badge: 'Entry & Visas',
+    readTime: '6 min read',
+    summary: 'Official Government portal walkthrough covering 30-day vs 5-year e-Visas, documents checklist, eligible airports, and traps to avoid.',
+    highlights: ['30-day vs 1-yr / 5-yr e-Visa', 'Official gov.in portal rules', 'Approved within 48-72 hours'],
+    image: '/images/home/home-hero.webp',
+  },
+  {
+    slug: 'jaipur-vs-udaipur-vs-jodhpur',
+    title: 'Jaipur vs Udaipur vs Jodhpur: Which Cities Should You Visit?',
+    category: 'Itinerary',
+    badge: 'City Comparison',
+    readTime: '7 min read',
+    summary: 'Compare atmosphere, palace hotels, crafts, driving links, and recommended nights across Rajasthan top three royal heritage cities.',
+    highlights: ['Side-by-side matrix', '2-city vs 3-city pairings', 'Palace hotel tier picks'],
+    image: '/images/Udaipur/pexels-chetan-jha-624961868-17397822.jpg',
+  },
+  {
+    slug: 'rajasthan-festivals-calendar',
+    title: 'Rajasthan Festivals Calendar (2026 & 2027 Dates)',
+    category: 'Costs & Planning',
+    badge: 'Festivals',
+    readTime: '7 min read',
+    summary: 'Official dates for Pushkar Camel Fair, Jaisalmer Desert Festival, Diwali, Jaipur Literature Festival, and private courtyard Royal Holi.',
+    highlights: ['Pushkar Fair Nov 17-24, 2026', 'Desert Festival Feb 18-20, 2027', 'Royal Holi Mar 22, 2027'],
+    image: '/images/Pushkar/pexels-open-borders-36795132.jpg',
+  },
+  {
+    slug: 'jaipur-to-ranthambore-travel-guide',
+    title: 'How to Get from Jaipur & Delhi to Ranthambore (Car vs Train)',
+    category: 'Wildlife & Safari',
+    badge: 'Safari Transit',
+    readTime: '6 min read',
+    summary: 'Highway drive times (~3.5h from Jaipur), Sawai Madhopur train trade-offs, and how to catch an afternoon game drive on arrival day.',
+    highlights: ['3.5h door-to-door SUV transfer', 'Agra -> Ranthambore -> Jaipur loop', 'Syncing 2:30 PM safari entries'],
+    image: '/images/Ranthambore/pexels-amitrai10-37715052.jpg',
+  },
 ];
 
 const categories = ['All Guides', 'Itinerary', 'Palace Stays', 'Costs & Planning', 'Desert & Glamping', 'Wildlife & Safari', 'Occasions'];
@@ -322,9 +372,9 @@ const GuidesHub = () => {
             <h2>Ready to Transform These Ideas Into a Bespoke Journey?</h2>
             <p>
               Every itinerary we craft is custom-tailored to your timing, preferred{' '}
-              <Link to="/experience/6">palace and fort stays</Link>,{' '}
-              <Link to="/experience/4">desert expeditions</Link>,{' '}
-              <Link to="/experience/7">luxury escapes</Link>, or serene{' '}
+              <Link to="/experience/rajasthan-heritage-palaces">palace and fort stays</Link>,{' '}
+              <Link to="/experience/thar-desert-adventures">desert expeditions</Link>,{' '}
+              <Link to="/experience/rajasthan-luxury-escapes">luxury escapes</Link>, or serene{' '}
               <Link to="/destination/pushkar">Pushkar retreats</Link>. Explore our{' '}
               <Link to="/styles/luxury">luxury</Link>,{' '}
               <Link to="/styles/heritage">heritage</Link>,{' '}

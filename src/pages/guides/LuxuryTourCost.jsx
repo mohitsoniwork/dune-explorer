@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, Check, ArrowRight, ShieldCheck, Clock, Calendar, HelpCircle, MessageCircle } from 'lucide-react';
+import { ChevronDown, Check, ArrowRight, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -59,8 +59,8 @@ const costBreakdownItems = [
   {
     component: '5-Star Heritage & Palace Hotels',
     share: '50% - 60%',
-    range: '$250 - $1,050+ per room / night',
-    details: 'Restored boutique forts cost $220-$380/night; flagship royal palaces like Taj Lake Palace or Rambagh Palace average $750-$1,800/night in peak season.',
+    range: '$220 - $1,950+ per room / night',
+    details: 'Restored boutique forts cost $220-$580/night; flagship royal palaces like Rambagh Palace ($780-$1,750+), Taj Lake Palace ($850-$1,800+), and Umaid Bhawan ($900-$1,950+) vary by suite and season.',
   },
   {
     component: 'Private Chauffeur & Luxury Transport',
@@ -180,10 +180,10 @@ const LuxuryTourCost = () => {
               <h2>How much does a luxury Rajasthan tour cost per day?</h2>
               <p>
                 Explore our three transparent pricing tiers below, whether you choose{' '}
-                <Link to="/experience/7">bespoke luxury escapes</Link>,{' '}
-                <Link to="/experience/6">royal heritage fort circuits</Link>,{' '}
-                <Link to="/experience/1">Royal Jaipur cultural stays</Link>, or{' '}
-                <Link to="/experience/3">Udaipur wellness retreats</Link>. Compare{' '}
+                <Link to="/experience/rajasthan-luxury-escapes">bespoke luxury escapes</Link>,{' '}
+                <Link to="/experience/rajasthan-heritage-palaces">royal heritage fort circuits</Link>,{' '}
+                <Link to="/experience/royal-jaipur-forts-palaces">Royal Jaipur cultural stays</Link>, or{' '}
+                <Link to="/experience/udaipur-luxury-wellness">Udaipur wellness retreats</Link>. Compare{' '}
                 <Link to="/rajasthan-palace-hotel-itinerary">Rajasthan palace hotel nightly rates</Link> and{' '}
                 <Link to="/luxury-ranthambore-tiger-safari">Ranthambore safari lodge pricing</Link> across our{' '}
                 <Link to="/destinations">six destinations</Link>.

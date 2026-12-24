@@ -223,7 +223,7 @@ const GoldenTriangleRajasthan = () => (
       <p>
         Overseas agencies sub-contract Delhi-Agra-Jaipur transport to local brokers, adding 25% to 40% markup. With Dune Explorer, your{' '}
         <Link to="/private-rajasthan-tour-driver-guide">private Toyota Innova Crysta chauffeur</Link> stays with you end-to-end, while you explore{' '}
-        <Link to="/experience/6">royal forts and palaces</Link> and{' '}
+        <Link to="/experience/rajasthan-heritage-palaces">royal forts and palaces</Link> and{' '}
         <Link to="/styles/heritage">UNESCO heritage circuits</Link> with zero shopping detours.
       </p>
     </div>

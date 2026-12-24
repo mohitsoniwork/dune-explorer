@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, Star, Clock, Calendar, MessageCircle, MapPin, Compass, ShieldCheck, Camera, Eye } from 'lucide-react';
+import { ChevronDown, ArrowRight, Clock, Calendar, MessageCircle, MapPin } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -126,7 +126,7 @@ const TigerSafari = () => {
           <div className="guide-layout">
             <article className="guide-article">
               <p className="guide-lead">
-                <Link to="/destination/ranthambore">Ranthambore National Park</Link> runs October 1 to June 30 across 10 safari zones, with core lake Zones 1-5 selling out 90-120 days ahead. Dune Explorer books private 4x4 Gypsy game drives paired with Aman-i-Khas ($1,400-$2,300+/night), SUJAN Sher Bagh ($1,150-$2,100/night), and Oberoi Vanyavilas ($950-$1,800/night) across our <Link to="/experience/5">wildlife safari itineraries</Link>. <Link to="/plan-journey">Reserve safari permits early</Link>.
+                <Link to="/destination/ranthambore">Ranthambore National Park</Link> runs October 1 to June 30 across 10 safari zones, with core lake Zones 1-5 selling out 90-120 days ahead. Dune Explorer books private 4x4 Gypsy game drives paired with Aman-i-Khas ($1,400-$2,300+/night), SUJAN Sher Bagh ($1,150-$2,100/night), and Oberoi Vanyavilas ($950-$1,800/night) across our <Link to="/experience/ranthambore-wildlife-safari">wildlife safari itineraries</Link>. <Link to="/plan-journey">Reserve safari permits early</Link>.
               </p>
 
               <h2>Which luxury safari lodges in Ranthambore are best?</h2>
@@ -203,7 +203,7 @@ const TigerSafari = () => {
               <div className="guide-callout">
                 <h4>Exclusively Private 4x4 Gypsies</h4>
                 <p>
-                  At Dune Explorer, we never place our guests in 20-seater canters. Your <Link to="/experience/5">wildlife safari</Link> and <Link to="/styles/wildlife">conservation-led wilderness route</Link> use an open-top private Gypsy with a senior naturalist and driver, or combine cleanly with <Link to="/experience/7">palace escapes</Link>.
+                  At Dune Explorer, we never place our guests in 20-seater canters. Your <Link to="/experience/ranthambore-wildlife-safari">wildlife safari</Link> and <Link to="/styles/wildlife">conservation-led wilderness route</Link> use an open-top private Gypsy with a senior naturalist and driver, or combine cleanly with <Link to="/experience/rajasthan-luxury-escapes">palace escapes</Link>.
                 </p>
               </div>
 

@@ -54,7 +54,7 @@ const Experiences = () => {
                 viewport={{ once: true, margin: '-50px' }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                <Link to={exp.link || `/experience/${exp.id}`} className="experience-card-link">
+                <Link to={exp.link || `/experience/${exp.slug}`} className="experience-card-link">
                   <div className="experience-img-wrapper">
                     <div className="experience-img-arch">
                       <AutoImageSlider images={exp.images} alt={exp.title} />

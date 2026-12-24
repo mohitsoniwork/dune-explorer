@@ -130,10 +130,13 @@ const SevenDayItinerary = () => (
     ]}
   >
     <p className="guide-lead">
-      A 7-day luxury Rajasthan tour package works best across three cities so you spend mornings at forts rather than on highways. Pick{' '}
-      <Link to="/destination/jaipur">Jaipur</Link>-<Link to="/destination/jodhpur">Jodhpur</Link>-<Link to="/destination/udaipur">Udaipur</Link> for lake palaces, or{' '}
-      <Link to="/destination/jaisalmer">Jaisalmer</Link> for a private Thar Desert camp. Rates average $360 to $1,100+ per person/day.{' '}
-      <Link to="/plan-journey">Request your 1-week itinerary</Link>.
+      Want to <strong>visit India for a week</strong> or book a 7-day luxury Rajasthan tour package? A 1-week private India tour works best across three hubs so you spend mornings at forts rather than on highways. Pick{' '}
+      <Link to="/destination/jaipur">Jaipur</Link>-<Link to="/destination/jodhpur">Jodhpur</Link>-<Link to="/destination/udaipur">Udaipur</Link> for lake palaces,{' '}
+      <Link to="/destination/jaisalmer">Jaisalmer</Link> for a private Thar Desert camp, or combine Delhi and the Taj Mahal via our{' '}
+      <Link to="/visit-india-for-a-week">1-week India tour planner</Link>. Rates average $360 to $1,100+ per person/day.{' '}
+      <Link to="/plan-journey">Request your 1-week itinerary</Link> or browse our{' '}
+      <Link to="/faq">travel FAQ</Link> and{' '}
+      <Link to="/gallery">photo gallery</Link>.
     </p>
 
     <h2>Comparing the best 7-day luxury Rajasthan tour packages</h2>

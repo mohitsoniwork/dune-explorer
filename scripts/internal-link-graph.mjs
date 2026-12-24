@@ -46,6 +46,11 @@ const GUIDE_SLUGS = {
   'src/pages/guides/SevenDayItinerary.jsx': '/7-day-rajasthan-luxury-tour',
   'src/pages/guides/FourteenDayItinerary.jsx': '/14-day-grand-rajasthan-luxury-itinerary',
   'src/pages/guides/RajasthanSafetyTippingGuide.jsx': '/rajasthan-private-driver-safety-tipping-guide',
+  'src/pages/guides/VisitIndiaOneWeek.jsx': '/visit-india-for-a-week',
+  'src/pages/guides/IndiaEvisaGuide.jsx': '/india-evisa-guide-for-tourists',
+  'src/pages/guides/CityComparisonGuide.jsx': '/jaipur-vs-udaipur-vs-jodhpur',
+  'src/pages/guides/RajasthanFestivalsCalendar.jsx': '/rajasthan-festivals-calendar',
+  'src/pages/guides/JaipurToRanthambore.jsx': '/jaipur-to-ranthambore-travel-guide',
 };
 
 const PAGE_SLUGS = {
@@ -63,7 +68,7 @@ const PAGE_SLUGS = {
   'src/pages/Stories.jsx': '/stories',
   'src/pages/TermsAndConditions.jsx': '/terms-and-conditions',
   'src/pages/DestinationDetail.jsx': '/destination/[id]',
-  'src/pages/ExperienceDetail.jsx': '/experience/[id]',
+  'src/pages/ExperienceDetail.jsx': '/experience/[slug]',
   'src/pages/StyleDetail.jsx': '/styles/[styleId]',
 };
 
@@ -81,13 +86,13 @@ const KNOWN_ROUTES = [
   '/destination/jaisalmer',
   '/destination/ranthambore',
   '/destination/pushkar',
-  '/experience/1',
-  '/experience/2',
-  '/experience/3',
-  '/experience/4',
-  '/experience/5',
-  '/experience/6',
-  '/experience/7',
+  '/experience/royal-jaipur-forts-palaces',
+  '/experience/jaisalmer-desert-safari',
+  '/experience/udaipur-luxury-wellness',
+  '/experience/thar-desert-adventures',
+  '/experience/ranthambore-wildlife-safari',
+  '/experience/rajasthan-heritage-palaces',
+  '/experience/rajasthan-luxury-escapes',
   '/styles/luxury',
   '/styles/desert',
   '/styles/heritage',

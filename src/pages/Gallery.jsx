@@ -11,28 +11,82 @@ const cityMeta = {
   jaipur: {
     name: 'Jaipur',
     tagline: 'The Pink City · Palaces, Forts & Royal Courtyards',
+    altScenes: [
+      'Amer Fort ramparts overlooking Maota Lake in Jaipur',
+      'carved Pink City palace archways and royal courtyards in Jaipur',
+      'sunrise light across heritage sandstone jharokhas in Jaipur',
+      'Hawa Mahal and traditional bazaar architecture in Old Jaipur',
+      'Rambagh and Rajput palace gardens in Jaipur, Rajasthan',
+    ],
   },
   jaisalmer: {
     name: 'Jaisalmer',
     tagline: 'The Golden Citadel · Thar Desert Dunes & Haveli Carvings',
+    altScenes: [
+      'golden sand dunes of the Thar Desert near Jaisalmer at sunset',
+      'Sonar Quila living Golden Fort rising over Jaisalmer',
+      'intricately carved Patwon Ki Haveli sandstone facade in Jaisalmer',
+      'private camel trek and serene desert horizon outside Jaisalmer',
+      'Gadisar Lake stone pavilions illuminated in golden desert light',
+    ],
   },
   udaipur: {
     name: 'Udaipur',
     tagline: 'The City of Lakes · Floating Palaces & Serene Waters',
+    altScenes: [
+      'white marble Taj Lake Palace floating on Lake Pichola in Udaipur',
+      'City Palace balconies reflecting across calm Udaipur lake waters',
+      'sunset boat cruise gliding past Jagmandir Island in Udaipur',
+      'Aravalli hill panorama framing Monsoon Palace and Udaipur lakes',
+      'Ambrai Ghat twilight views of royal Udaipur palaces',
+    ],
   },
   jodhpur: {
     name: 'Jodhpur',
     tagline: 'The Blue Realm · Mehrangarh Citadel & Desert Ramparts',
+    altScenes: [
+      'Mehrangarh Fort towering over the blue houses of Jodhpur',
+      'indigo-painted Brahmpuri rooftops beneath Mehrangarh cliffs',
+      'carved red-sandstone battlements and ramparts of Jodhpur Fort',
+      'Jaswant Thada marble cenotaph and desert horizon in Jodhpur',
+    ],
   },
   ranthambore: {
     name: 'Ranthambore',
     tagline: 'Royal Wilderness · Bengal Tigers & Ancient Forest Ruins',
+    altScenes: [
+      'wild Royal Bengal tiger patrolling Ranthambore National Park',
+      'Aravalli forest trails and lake shores in Ranthambore Reserve',
+      'private open-top Gypsy safari route near Ranthambore Fort ruins',
+      'wilderness reflection at Padam Talao lake in Ranthambore',
+    ],
   },
   pushkar: {
     name: 'Pushkar',
     tagline: 'Sacred Oasis · Holy Ghats, Temples & Desert Horizons',
+    altScenes: [
+      'sacred Pushkar Lake steps and whitewashed temple ghats',
+      'evening aarti lights reflecting across calm Pushkar water',
+      'Aravalli valley and desert camel trails surrounding Pushkar',
+      'traditional Rajasthan temple bells and heritage rooftops in Pushkar',
+    ],
   },
 };
+
+function getGalleryAltText(cityKey, meta, src, index) {
+  const lower = String(src || '').toLowerCase();
+  if (lower.includes('dunes')) {
+    return `${meta.name} golden Thar Desert sand dunes and desert camp horizon (${index + 1})`;
+  }
+  if (lower.includes('jodhpur-fort')) {
+    return `Mehrangarh Fort rising above the Blue City of ${meta.name} (${index + 1})`;
+  }
+  const scenes = meta.altScenes || [];
+  if (scenes.length > 0) {
+    return `${scenes[index % scenes.length]} — Dune Explorer ${meta.name} travel photography`;
+  }
+  return `${meta.name} luxury heritage and travel view — Dune Explorer Rajasthan photography`;
+}
 
 const cityKeys = ['jaipur', 'jaisalmer', 'udaipur', 'jodhpur', 'ranthambore', 'pushkar'];
 
@@ -232,7 +286,7 @@ const CitySliderTrack = ({ cityKey, onPhotoClick }) => {
               <div className="photo-card-inner">
                 <img
                   src={item.src}
-                  alt={`${meta.name} heritage photography ${item.originalIndex + 1}`}
+                  alt={getGalleryAltText(cityKey, meta, item.src, item.originalIndex)}
                   width={isLandscape ? 660 : 344}
                   height={isLandscape ? 440 : 574}
                   className="photo-card-img"
@@ -460,7 +514,12 @@ const Gallery = () => {
             >
               <img
                 src={lightboxData.src}
-                alt="Enlarged view"
+                alt={getGalleryAltText(
+                  lightboxData.cityKey,
+                  cityMeta[lightboxData.cityKey] || { name: 'Rajasthan', altScenes: [] },
+                  lightboxData.src,
+                  lightboxData.index || 0
+                )}
                 width="1200"
                 height="800"
                 className="lightbox-zoom-img"

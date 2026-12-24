@@ -3,7 +3,7 @@ import { imageManifest } from './imageManifest.js';
 export const experiencesData = [
   {
     id: 1,
-    slug: 'royal-jaipur',
+    slug: 'royal-jaipur-forts-palaces',
     title: 'Royal Jaipur',
     subtitle: 'Where every street echoes the legacy of kings and queens.',
     type: 'Heritage & Culture',
@@ -30,7 +30,7 @@ export const experiencesData = [
   },
   {
     id: 2,
-    slug: 'jaisalmer-safari',
+    slug: 'jaisalmer-desert-safari',
     title: 'Jaisalmer Desert Safari',
     subtitle: 'Experience the thrill of the Golden Desert in Jaisalmer.',
     location: 'Jaisalmer, Rajasthan',
@@ -59,7 +59,7 @@ export const experiencesData = [
   },
   {
     id: 3,
-    slug: 'udaipur-luxury',
+    slug: 'udaipur-luxury-wellness',
     title: 'Udaipur Luxury & Wellness',
     subtitle: 'Experience royal living amidst the timeless beauty of Udaipur.',
     type: 'Luxury & Wellness',
@@ -87,7 +87,7 @@ export const experiencesData = [
   },
   {
     id: 4,
-    slug: 'desert-adventures',
+    slug: 'thar-desert-adventures',
     link: '/styles/desert',
     title: 'Desert Adventures',
     subtitle: 'Experience the magic of the Thar Desert beneath endless golden skies.',
@@ -116,7 +116,7 @@ export const experiencesData = [
   },
   {
     id: 5,
-    slug: 'wildlife-safari',
+    slug: 'ranthambore-wildlife-safari',
     link: '/styles/wildlife',
     title: 'Wildlife & Safari',
     subtitle: 'Embark on unforgettable safaris through India\'s most spectacular wilderness.',
@@ -146,7 +146,7 @@ export const experiencesData = [
   },
   {
     id: 6,
-    slug: 'heritage-palaces',
+    slug: 'rajasthan-heritage-palaces',
     link: '/styles/heritage',
     title: 'Heritage & Palaces',
     subtitle: 'Explore majestic forts, royal palaces, and timeless legacies.',
@@ -175,7 +175,7 @@ export const experiencesData = [
   },
   {
     id: 7,
-    slug: 'luxury-escapes',
+    slug: 'rajasthan-luxury-escapes',
     link: '/styles/luxury',
     title: 'Luxury Escapes',
     subtitle: 'Curated premium stays and exclusive personalized experiences.',

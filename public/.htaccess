@@ -12,6 +12,15 @@ ErrorDocument 404 /index.html
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+)/$ /$1 [R=301,L]
 
+  # Redirect legacy numeric /experience/1..7 URLs to descriptive slugs
+  RewriteRule ^experience/1/?$ /experience/royal-jaipur-forts-palaces [R=301,L]
+  RewriteRule ^experience/2/?$ /experience/jaisalmer-desert-safari [R=301,L]
+  RewriteRule ^experience/3/?$ /experience/udaipur-luxury-wellness [R=301,L]
+  RewriteRule ^experience/4/?$ /experience/thar-desert-adventures [R=301,L]
+  RewriteRule ^experience/5/?$ /experience/ranthambore-wildlife-safari [R=301,L]
+  RewriteRule ^experience/6/?$ /experience/rajasthan-heritage-palaces [R=301,L]
+  RewriteRule ^experience/7/?$ /experience/rajasthan-luxury-escapes [R=301,L]
+
   # Return real HTTP 404 for nonexistent discovery/feed/data files (avoids SPA 200 soft-404s)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

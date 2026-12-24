@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, Star, Clock, Calendar, MessageCircle, MapPin, Sparkles, ShieldCheck } from 'lucide-react';
+import { ChevronDown, ArrowRight, Clock, Calendar, MessageCircle, MapPin } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -184,7 +184,7 @@ const PalaceHotels = () => {
 
               <h2>Intimate Boutique Forts & Havelis</h2>
               <p>
-                In addition to grand city palaces in our <Link to="/styles/luxury">ultra-luxury collection</Link>, rural Rajasthan is dotted with <Link to="/styles/heritage">historic noble forts</Link> owned by local thakurs. These properties pair naturally with our <Link to="/experience/6">Heritage &amp; Palaces</Link> routes:
+                In addition to grand city palaces in our <Link to="/styles/luxury">ultra-luxury collection</Link>, rural Rajasthan is dotted with <Link to="/styles/heritage">historic noble forts</Link> owned by local thakurs. These properties pair naturally with our <Link to="/experience/rajasthan-heritage-palaces">Heritage &amp; Palaces</Link> routes:
               </p>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '1.2rem', margin: '1.5rem 0' }}>

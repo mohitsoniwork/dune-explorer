@@ -48,8 +48,17 @@ const Destinations = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          <h1>Rajasthan Tour Packages &amp; Heritage Destinations</h1>
-          <p>{rajasthanOverview.description}</p>
+          <h1>Places to Visit in Rajasthan: Heritage Destinations</h1>
+          <p>
+            {rajasthanOverview.description} Browse our{' '}
+            <Link to="/gallery" style={{ color: 'var(--color-pink-soft)', textDecoration: 'underline' }}>
+              Rajasthan photo gallery
+            </Link>{' '}
+            or read common route answers on our{' '}
+            <Link to="/faq" style={{ color: 'var(--color-pink-soft)', textDecoration: 'underline' }}>
+              travel FAQ
+            </Link>.
+          </p>
         </motion.div>
       </header>
 

@@ -70,8 +70,8 @@ export const ROUTE_SEO_SNAPSHOTS = {
   },
 
   destinations: {
-    h1: 'Rajasthan Tour Packages and Royal Destinations',
-    lead: `Our luxury Rajasthan tour packages span ${BRAND_FACTS.destinationsCount} core royal destinations: Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, and Pushkar. Every private itinerary includes a dedicated Toyota Innova Crysta or Fortuner chauffeur, handpicked heritage palace hotels or secluded Jaisalmer desert camps, and zero-commission regional historians.`,
+    h1: 'Places to Visit in Rajasthan and Custom Tour Destinations',
+    lead: `Looking for the best places to visit in Rajasthan on private Rajasthan tours and India tours? Dune Explorer connects ${BRAND_FACTS.destinationsCount} core royal hubs: Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, and Pushkar with a dedicated Toyota Innova Crysta chauffeur, heritage palaces, and zero-commission city historians.`,
     links: [
       { label: 'Jaipur luxury palace stays & Amber Fort', to: '/destination/jaipur' },
       { label: 'Udaipur Lake Pichola palace hotels', to: '/destination/udaipur' },
@@ -107,10 +107,10 @@ export const ROUTE_SEO_SNAPSHOTS = {
     h1: 'Private Rajasthan Experiences, Desert Camps and Tiger Safaris',
     lead: `Dune Explorer curates ${BRAND_FACTS.experiencesCount} signature Rajasthan experiences across royal palaces, Thar Desert dunes, and Ranthambore wildlife reserves. All safaris, Lake Pichola solar-boat charters, and heritage walks are arranged privately for your party.`,
     links: [
-      { label: 'Royal Jaipur heritage experience (3 Days)', to: '/experience/1' },
-      { label: 'Jaisalmer Desert Safari experience (2 Days)', to: '/experience/2' },
-      { label: 'Udaipur Luxury & Wellness experience (4 Days)', to: '/experience/3' },
-      { label: 'Ranthambore Wildlife & Safari', to: '/experience/5' },
+      { label: 'Royal Jaipur heritage experience (3 Days)', to: '/experience/royal-jaipur-forts-palaces' },
+      { label: 'Jaisalmer Desert Safari experience (2 Days)', to: '/experience/jaisalmer-desert-safari' },
+      { label: 'Udaipur Luxury & Wellness experience (4 Days)', to: '/experience/udaipur-luxury-wellness' },
+      { label: 'Ranthambore Wildlife & Safari', to: '/experience/ranthambore-wildlife-safari' },
       { label: 'Customize your private experiences', to: '/plan-journey' },
     ],
     table: {
@@ -199,7 +199,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
       caption: 'Luxury Rajasthan Cost Breakdown by Trip Component (USD)',
       headers: ['Component', 'Budget Share', 'Typical Price Range', 'What Is Covered'],
       rows: [
-        ['5-Star Heritage & Palace Hotels', '50% - 60%', '$250 - $1,050+ / room / night', 'Boutique heritage forts ($220-$380) to flagship palaces ($750-$1,800 peak)'],
+        ['5-Star Heritage & Palace Hotels', '50% - 60%', '$220 - $1,950+ / room / night', 'Boutique heritage forts ($220-$580) to flagship palaces ($780-$1,950+ peak)'],
         ['Private Chauffeur & Luxury SUV', '15% - 20%', '$80 - $150 / vehicle / day', 'Dedicated driver, Toyota Crysta or SUV, fuel, highway tolls, permits, driver lodging'],
         ['Private Licensed City Guides', '8% - 12%', '$50 - $100 / full day', 'Government-licensed historians in Jaipur, Jodhpur, Udaipur, Jaisalmer'],
         ['Curated Private Experiences', '10% - 15%', '$60 - $450 / experience', 'Thar Desert glamping, Ranthambore Gypsy safari, Lake Pichola charter, ballooning'],
@@ -331,7 +331,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
     offerRange: { lowPrice: '360', highPrice: '1950', priceCurrency: 'USD', name: 'Luxury Desert Camp in Jaisalmer (Per Night)' },
     links: [
       { label: 'Explore Jaisalmer Golden Fort & desert stays', to: '/destination/jaisalmer' },
-      { label: 'View our Jaisalmer Desert Safari experience', to: '/experience/2' },
+      { label: 'View our Jaisalmer Desert Safari experience', to: '/experience/jaisalmer-desert-safari' },
       { label: 'Include a Jaisalmer desert camp in a 7-day tour', to: '/7-day-rajasthan-luxury-tour' },
       { label: 'Include Jaisalmer in a 10-day Rajasthan route', to: '/10-day-luxury-rajasthan-itinerary' },
       { label: 'Reserve your luxury desert camp stay', to: '/plan-journey' },
@@ -366,7 +366,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
     lead: 'Ranthambore National Park runs October 1 through June 30 across Zones 1-10, with core Zones 1-5 selling out 90-120 days ahead. Dune Explorer arranges private open-top 4x4 Gypsy safaris paired with luxury tented lodges like Aman-i-Khas ($1,400-$2,300+/night), SUJAN Sher Bagh ($1,150-$2,100/night), and Oberoi Vanyavilas ($950-$1,800/night).',
     links: [
       { label: 'Explore Ranthambore wildlife itineraries', to: '/destination/ranthambore' },
-      { label: 'View our Wildlife & Safari experiences', to: '/experience/5' },
+      { label: 'View our Wildlife & Safari experiences', to: '/experience/ranthambore-wildlife-safari' },
       { label: 'Check monthly tiger safari weather', to: '/best-time-to-visit-rajasthan' },
       { label: 'Reserve private Gypsy permits early', to: '/plan-journey' },
     ],
@@ -488,6 +488,10 @@ export const ROUTE_SEO_SNAPSHOTS = {
         q: 'What are typical tipping guidelines for drivers and guides?',
         a: 'Tipping is voluntary: roughly $15-$25 per day per party for your multi-day chauffeur and $10-$20 per full day for local city historians.',
       },
+      {
+        q: 'Is it better to hire a private driver or take trains in Rajasthan?',
+        a: 'For multi-city luxury circuits across Jaipur, Jodhpur, Jaisalmer dunes, Ranakpur, and Udaipur, a private chauffeur-driven Toyota Innova Crysta avoids station transfers and reaches rural forts and desert camps without rail bottlenecks.',
+      },
     ],
   },
 
@@ -523,7 +527,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
 
   'luxury-rajasthan-tour-packages-uk': {
     h1: 'Luxury Rajasthan Tour Packages From the UK and Europe',
-    lead: 'Dune Explorer UK and European luxury Rajasthan packages range from $3,700-$5,100 (10-day Classic Heritage) to $6,400-$9,400 (12-day Grand Palaces & Desert) and $8,300-$12,800 (14-day Palaces & Tiger Safari), eliminating the 25-40% UK high-street agency markup with direct Jaipur curation.',
+    lead: 'Dune Explorer UK and European luxury Rajasthan packages range from $3,700-$5,100 (~GBP £2,900-£4,000) for 10 days, $6,400-$9,400 (~GBP £5,050-£7,400) for 12 days with Jaisalmer desert glamping, and $8,300-$12,800 (~GBP £6,550-£10,100) for 14 days with tiger safaris, paired with UK e-Visa guidance and London Heathrow non-stop flights without UK agency markups.',
     offerRange: { lowPrice: '3700', highPrice: '12800', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour Packages from UK & Europe' },
     links: [
       { label: 'Explore Udaipur & Lake Pichola palaces', to: '/destination/udaipur' },
@@ -549,7 +553,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
 
   'luxury-rajasthan-tour-packages-australia': {
     h1: 'Luxury Rajasthan Tour Packages for Australian Travelers',
-    lead: 'Australian luxury Rajasthan tours start at $3,800-$5,300 (10 days), $6,500-$9,600 (12 days with Thar Desert), and $8,400-$13,000 (14 days with Ranthambore & Jawai wildlife), aligned cleanly with Australian December-January summer holidays and Easter school breaks.',
+    lead: 'Australian luxury Rajasthan tours start at $3,800-$5,300 (~AUD $5,800-$8,100) for 10 days, $6,500-$9,600 (~AUD $9,950-$14,700) for 12 days with Thar Desert, and $8,400-$13,000 (~AUD $12,850-$19,900) for 14 days with Ranthambore & Jawai wildlife, aligned with Australian December-January holidays, e-Visa guidance, and non-stop Sydney/Melbourne flights.',
     offerRange: { lowPrice: '3800', highPrice: '13000', priceCurrency: 'USD', name: 'Luxury Rajasthan Tour Packages for Australian Travelers' },
     links: [
       { label: 'Compare Ranthambore & Jawai wildlife trips', to: '/luxury-ranthambore-tiger-safari' },
@@ -676,7 +680,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
     links: [
       { label: 'Explore Ranthambore tiger safari zones & lodges', to: '/luxury-ranthambore-tiger-safari' },
       { label: 'Combine tigers and leopards in 14 days', to: '/14-day-grand-rajasthan-luxury-itinerary' },
-      { label: 'Browse curated wildlife safari packages', to: '/experience/5' },
+      { label: 'Browse curated wildlife safari packages', to: '/experience/ranthambore-wildlife-safari' },
       { label: 'Plan a private Jawai or Ranthambore tour', to: '/plan-journey' },
     ],
     table: {
@@ -788,6 +792,135 @@ export const ROUTE_SEO_SNAPSHOTS = {
       },
     ],
   },
+
+  'visit-india-for-a-week': {
+    h1: 'Visit India for a Week: Three 7-Day Private India & Rajasthan Itineraries',
+    lead: 'To visit India for a week without exhausting flight hops, focus on Delhi, Agra (Taj Mahal), Jaipur, and either Ranthambore tiger safaris or Udaipur lakes by private Toyota Innova Crysta chauffeur ($2,450-$7,500+ per person double occupancy).',
+    links: [
+      { label: 'Compare 7-day Rajasthan-only packages', to: '/7-day-rajasthan-luxury-tour' },
+      { label: 'Explore Golden Triangle with Rajasthan extensions', to: '/golden-triangle-with-rajasthan-luxury-tour' },
+      { label: 'Compare Jaipur vs Udaipur vs Jodhpur', to: '/jaipur-vs-udaipur-vs-jodhpur' },
+      { label: 'Request a 1-week custom India itinerary', to: '/plan-journey' },
+    ],
+    table: {
+      caption: '1-Week India Tour Blueprints (7 Days / 6 Nights)',
+      headers: ['Route', 'Nights', 'Indicative USD / Person', 'Focus'],
+      rows: [
+        ['Delhi + Agra + Ranthambore + Jaipur', '2N DEL · 1N AGR · 2N RTR · 2N JAI', '$2,520 - $6,200+', 'Taj Mahal, Bengal tigers, Pink City palaces'],
+        ['Delhi + Jaipur + Jodhpur + Udaipur', '1N DEL · 2N JAI · 1N JDH · 3N UDR', '$2,600 - $7,500+', 'Iconic heritage palaces & Lake Pichola'],
+        ['Golden Triangle + Jaisalmer Dunes', '1N DEL · 1N AGR · 2N JAI · 2N JSA + 1N', '$2,450 - $6,400+', 'Taj Mahal + secluded Thar Desert glamping'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Can you visit India for a week comfortably from the USA, UK, or Australia?',
+        a: 'Yes, by landing in Delhi (DEL) and sticking strictly to Northern India (Delhi, Agra, Jaipur, Ranthambore, or open-jaw Udaipur) rather than crossing regions mid-week.',
+      },
+    ],
+  },
+
+  'india-evisa-guide-for-tourists': {
+    h1: 'India e-Visa Guide for USA, UK, Australian & European Tourists',
+    lead: 'Travelers from the USA, UK, Australia, Canada, Japan, and Europe apply online via official portal indianvisaonline.gov.in for a 30-day double-entry, 1-year, or 5-year multiple-entry India e-Tourist Visa, with approvals typically issued within 48 to 72 hours.',
+    links: [
+      { label: 'Review US traveler Rajasthan tour packages', to: '/luxury-rajasthan-tour-packages-usa' },
+      { label: 'Review UK & Europe Rajasthan packages', to: '/luxury-rajasthan-tour-packages-uk' },
+      { label: 'Review Australian traveler packages', to: '/luxury-rajasthan-tour-packages-australia' },
+      { label: 'Plan a private India & Rajasthan tour', to: '/plan-journey' },
+    ],
+    table: {
+      caption: 'India Tourist e-Visa Tiers at a Glance',
+      headers: ['e-Visa Type', 'Entry Terms', 'Application Window'],
+      rows: [
+        ['30-Day e-Tourist', 'Double entry within 30 days', 'Apply 4 to 30 days pre-arrival'],
+        ['1-Year e-Tourist', 'Multiple entries across 365 days', 'Apply up to 120 days pre-arrival'],
+        ['5-Year e-Tourist', 'Multiple entries across 5 years', 'Apply up to 120 days pre-arrival'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'How do travelers avoid third-party India visa markups?',
+        a: 'Use only the official Government domain ending in gov.in (indianvisaonline.gov.in/evisa) and keep your first hotel address or Jaipur tour sponsor contact ready.',
+      },
+    ],
+  },
+
+  'jaipur-vs-udaipur-vs-jodhpur': {
+    h1: 'Jaipur vs Udaipur vs Jodhpur: Which Rajasthan Cities Should You Visit?',
+    lead: 'Compare Rajasthan top three heritage hubs: Jaipur (Amber Fort, vibrant bazaars, Rambagh Palace), Udaipur (Lake Pichola, Taj Lake Palace romantic calm), and Jodhpur (Mehrangarh cliff fort, indigo alleys, Umaid Bhawan).',
+    links: [
+      { label: 'Jaipur Pink City tour guide', to: '/destination/jaipur' },
+      { label: 'Udaipur City of Lakes guide', to: '/destination/udaipur' },
+      { label: 'Jodhpur Blue City guide', to: '/destination/jodhpur' },
+      { label: 'Browse all 6 Rajasthan places to visit', to: '/destinations' },
+    ],
+    table: {
+      caption: 'Jaipur vs Udaipur vs Jodhpur Comparison Matrix',
+      headers: ['City', 'Recommended Stay', 'Key Identity', 'Flagship Stay'],
+      rows: [
+        ['Jaipur', '2 - 3 Nights', 'Pink City forts & artisan crafts', 'Rambagh Palace / Oberoi Rajvilas'],
+        ['Udaipur', '2 - 3 Nights', 'Lake palaces & sunset cruises', 'Taj Lake Palace / Oberoi Udaivilas'],
+        ['Jodhpur', '2 Nights', '400ft Mehrangarh Fort & Blue lanes', 'Umaid Bhawan Palace / RAAS'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Should a 7-day Rajasthan tour pick Jaipur and Udaipur or Jaipur and Jodhpur?',
+        a: 'Pick Jaipur and Udaipur for lakes and romance; pick Jaipur and Jodhpur only when continuing west into a Jaisalmer Thar Desert camp.',
+      },
+    ],
+  },
+
+  'rajasthan-festivals-calendar': {
+    h1: 'Rajasthan Festivals Calendar (2026 & 2027): Pushkar Fair, Desert Festival & Holi',
+    lead: 'Official lunar festival planning across Rajasthan: Pushkar Camel Fair (November 17-24, 2026; expected November 6-14, 2027), Jaisalmer Desert Festival (February 18-20, 2027), Royal Holi in Udaipur (March 22, 2027), plus Diwali and Jaipur Literature Festival.',
+    links: [
+      { label: 'Check month-by-month weather calendar', to: '/best-time-to-visit-rajasthan' },
+      { label: 'Pushkar Oasis & Camel Fair tours', to: '/destination/pushkar' },
+      { label: 'Reserve festival palace suites early', to: '/plan-journey' },
+    ],
+    table: {
+      caption: '2026 - 2027 Rajasthan Major Festival Calendar',
+      headers: ['Festival', 'City', 'Confirmed / Lunar Window'],
+      rows: [
+        ['Pushkar Camel Fair', 'Pushkar', 'November 17 - 24, 2026 (Expected Nov 6 - 14, 2027)'],
+        ['Jaisalmer Desert Festival', 'Jaisalmer', 'February 18 - 20, 2027 (Magh Purnima)'],
+        ['Royal Holi', 'Udaipur & Jaipur', 'March 21 - 22, 2027 (Rangwali Holi Mar 22)'],
+        ['Diwali & Jodhpur RIFF', 'Jaipur / Udaipur / Jodhpur', 'October - November lunar cycle'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'When should I book heritage hotels for Pushkar Camel Fair or Diwali?',
+        a: 'Book 5 to 7 months ahead for Pushkar pool villas and Jaipur/Udaipur heritage palaces during Diwali and Pushkar Fair weeks.',
+      },
+    ],
+  },
+
+  'jaipur-to-ranthambore-travel-guide': {
+    h1: 'Jaipur and Delhi to Ranthambore: Private SUV Drive vs Train Travel Guide',
+    lead: 'Getting from Jaipur to Ranthambore Tiger Reserve (Sawai Madhopur) takes roughly 3 to 3.5 hours by private Toyota Innova Crysta SUV (~175 km via Tonk), allowing guests to leave Jaipur after breakfast and join the afternoon 2:30 PM 4x4 Gypsy safari the same day.',
+    links: [
+      { label: 'Ranthambore tiger zones 1-10 & lodges', to: '/luxury-ranthambore-tiger-safari' },
+      { label: 'Compare Jawai leopards vs Ranthambore', to: '/jawai-leopard-safari-rajasthan' },
+      { label: 'Read private driver vs train trade-offs', to: '/private-rajasthan-tour-driver-guide' },
+    ],
+    table: {
+      caption: 'Jaipur / Agra / Delhi to Ranthambore Transit Comparison',
+      headers: ['Origin City', 'Private SUV Drive Time', 'Train Option'],
+      rows: [
+        ['Jaipur -> Ranthambore', '3 to 3.5 hours (~175 km door-to-door)', '~2 hours to Sawai Madhopur Junction (SWM)'],
+        ['Agra Taj Mahal -> Ranthambore', '4.5 to 5 hours via Fatehpur Sikri', '~4 hours rail + separate station pickup'],
+        ['Delhi -> Ranthambore', '5.5 to 6.5 hours expressway/NH', '~4.5 to 5.5 hours Express rail'],
+      ],
+    },
+    faqs: [
+      {
+        q: 'Can I reach Ranthambore in time for an afternoon tiger safari after leaving Jaipur in the morning?',
+        a: 'Yes. Departing Jaipur at 9:30 AM puts you at Aman-i-Khas, SUJAN Sher Bagh, or Oberoi Vanyavilas before 1:00 PM for lunch and the afternoon Gypsy game drive.',
+      },
+    ],
+  },
 };
 
 export function getSnapshotForRoute(routePath) {
@@ -824,8 +957,8 @@ export function getSnapshotForRoute(routePath) {
   }
 
   if (routePath.startsWith('experience/')) {
-    const expId = Number(routePath.split('/')[1]);
-    const exp = experiencesData.find((e) => e.id === expId);
+    const expSlug = routePath.split('/')[1];
+    const exp = experiencesData.find((e) => e.slug === expSlug || String(e.id) === expSlug);
     if (exp) {
       return {
         h1: `${exp.title}: ${exp.type} (${exp.duration})`,
@@ -874,7 +1007,7 @@ export function generateLlmsTxt(routes) {
   const experienceBullets = experiencesData
     .map(
       (e) =>
-        `- [${e.title} (${e.duration})](${BRAND_FACTS.url}/experience/${e.id}): ${e.type} - ${e.subtitle}`
+        `- [${e.title} (${e.duration})](${BRAND_FACTS.url}/experience/${e.slug}): ${e.type} - ${e.subtitle}`
     )
     .join('\n');
 

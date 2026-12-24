@@ -1,17 +1,12 @@
 import { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { 
-  Building2, 
-  Car, 
-  Crown, 
-  Sparkles, 
-  MapPin, 
-  Calendar, 
-  ArrowRight, 
-  MessageCircle, 
-  Compass,
-  Clock,
+import {
+  Car,
+  MapPin,
+  Calendar,
+  ArrowRight,
+  MessageCircle,
   ShieldCheck,
   Star
 } from 'lucide-react';
@@ -22,11 +17,20 @@ import AutoImageSlider from '../components/ui/AutoImageSlider';
 import ExperiencePhotoSlider from '../components/common/ExperiencePhotoSlider';
 import './DestinationDetail.css';
 
+const destinationGuideMap = {
+  jaipur: { to: '/rajasthan-palace-hotel-itinerary', label: 'Compare Jaipur Palace Hotels' },
+  udaipur: { to: '/rajasthan-palace-hotel-itinerary', label: 'Compare Udaipur Palace Hotels' },
+  jodhpur: { to: '/10-day-luxury-rajasthan-itinerary', label: 'See Jodhpur in 10-Day Route' },
+  jaisalmer: { to: '/luxury-jaisalmer-desert-camps', label: 'Compare Jaisalmer Desert Camps' },
+  ranthambore: { to: '/luxury-ranthambore-tiger-safari', label: 'Read Ranthambore Safari Guide' },
+  pushkar: { to: '/best-time-to-visit-rajasthan', label: 'Check Pushkar Fair Season Dates' },
+};
+
 const DestinationDetail = () => {
   const { id } = useParams();
   const destination = destinationsList.find(d => d.id.toLowerCase() === (id || '').toLowerCase());
-
   const destinationMeta = destination ? getRouteMeta(`destination/${destination.id.toLowerCase()}`) : null;
+  const companionGuide = destination ? destinationGuideMap[destination.id.toLowerCase()] : null;
 
   usePageMeta({
     title: destinationMeta?.title || (destination
@@ -401,6 +405,12 @@ const DestinationDetail = () => {
                   <MessageCircle size={18} />
                   <span>Chat with Tour Curator</span>
                 </a>
+
+                {companionGuide && (
+                  <Link to={companionGuide.to} className="dest-back-link">
+                    {companionGuide.label}
+                  </Link>
+                )}
 
                 <Link to="/destinations" className="dest-back-link">
                   View All Destinations

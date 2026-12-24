@@ -286,7 +286,7 @@ export const destinationsList = [
     heroSubtitle: 'Rising like a golden mirage from the heart of the Great Thar Desert.',
     duration: '2-3 Days',
     images: imageManifest['jaisalmer'] || [],
-    description: 'Rising from the heart of the Thar Desert like a golden mirage, Jaisalmer features a living fort, ornate sandstone havelis, and expansive sand dunes. Immerse yourself in premium desert safaris and secluded luxury camps under the stars.',
+    description: 'Rising from the heart of the Thar Desert like a golden mirage, Jaisalmer features a 12th-century living Golden Fort, ornate Patwon Ki Haveli sandstone facades, and serene Gadisar Lake before opening into private Bherwa and Khuri desert camps.',
     highlights: ['Jaisalmer Fort', 'Sam Sand Dunes', 'Patwon Ki Haveli', 'Gadisar Lake'],
     history: [
       'Founded in 1156 AD by the Rajput ruler Rawal Jaisal, Jaisalmer grew rich as a key caravan oasis along the historic Silk Road. Its golden yellow Jurassic sandstone walls earned it the title of the Golden City, housing the world\'s only surviving living medieval fort where families still reside inside.',
@@ -467,7 +467,7 @@ export const destinationsList = [
     heroSubtitle: 'A sacred desert lake town of 500 temples, royal ghats, and mystic serenity.',
     duration: '2 Days',
     images: imageManifest['pushkar'] || [],
-    description: 'A holy town wrapping around a sacred lake, Pushkar is famous for its hundreds of temples and the annual Camel Fair. Enjoy a serene, spiritually rich atmosphere infused with colorful culture and luxury boutique stays.',
+    description: 'A sacred oasis built around Pushkar Lake and its 52 ghats, home to one of India\'s finest Brahma temples and host to the annual Pushkar Camel Fair (November 17 to November 24, 2026 on Kartik Purnima; expected November 6 to November 14, 2027).',
     highlights: ['Pushkar Lake', 'Brahma Temple', 'Pushkar Camel Fair', 'Savitri Temple'],
     history: [
       'According to Hindu mythology, Lord Brahma, the creator of the universe, dropped a sacred lotus flower from the heavens; where the petals fell, the sacred Pushkar Lake was formed. Pushkar is one of the oldest existing towns in India and home to one of the world\'s very few consecrated temples dedicated to Lord Brahma.',
@@ -511,6 +511,10 @@ export const destinationsList = [
       {
         title: 'Organic Rose Farming & Perfume Distillation Tour',
         description: 'Visit the world-famous Pushkar damask rose fields and discover how natural pure rose water and Gulab attar are distilled.'
+      },
+      {
+        title: 'Pushkar Camel Fair Privately Guided Access (Nov 17-24, 2026 / Nov 6-14, 2027)',
+        description: 'Visit during the Kartik Purnima lunar festival with private morning camel market walks, tranquil villa sanctuary off the festival grounds, and private ghats seating.'
       },
       {
         title: 'Sunset Camel Safari Across Untouched Rural Dunes',

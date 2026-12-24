@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, Clock, Calendar, MapPin, Car, Compass, MessageCircle, Star } from 'lucide-react';
+import { ChevronDown, ArrowRight, Check, Clock, Calendar, Car, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -165,6 +165,15 @@ const TenDayItinerary = () => {
                 Our flagship 10-day luxury Rajasthan itinerary covers 5 core stops by private Toyota Innova Crysta chauffeur: <Link to="/destination/jaipur">Jaipur</Link> (Days 1-2), <Link to="/destination/jodhpur">Jodhpur</Link> (Days 3-4), <Link to="/destination/jaisalmer">Jaisalmer desert camps</Link> (Days 5-6), Ranakpur (Day 7), and <Link to="/destination/udaipur">Udaipur lake palaces</Link> (Days 8-10). <Link to="/plan-journey">Customize this route for your travel dates</Link>.
               </p>
 
+                <div className="guide-callout" style={{ marginBottom: '1.5rem' }}>
+                  <h4>Estimated 10-Day Route Pricing (Per Person, Double Occupancy)</h4>
+                  <p style={{ marginBottom: 0 }}>
+                    <strong>Boutique Heritage Tier:</strong> $3,600 - $5,400 ·{' '}
+                    <strong>Grand Royal Palace Tier:</strong> $7,000 - $11,000 ·{' '}
+                    <strong>Ultra-Bespoke Suites:</strong> $14,000+ (includes 9 nights heritage hotels, private Toyota Innova Crysta chauffeur, fuel/tolls, licensed city historians, and Jaisalmer desert glamping; see full <Link to="/luxury-rajasthan-tour-cost">Rajasthan tour cost breakdown</Link>).
+                  </p>
+                </div>
+
               <h2>What is the best 10-day luxury Rajasthan route?</h2>
               <div className="guide-table-wrap">
                 <table className="guide-table">
@@ -244,7 +253,7 @@ const TenDayItinerary = () => {
               <div className="guide-callout">
                 <h4>Flexible En-Route Stops &amp; Alternative Lengths</h4>
                 <p>
-                  Having a private chauffeur means you can stop at <Link to="/destination/pushkar">sacred Lake Pushkar</Link>, join <Link to="/styles/local">authentic cultural walks</Link>, reserve <Link to="/experience/4">private Thar Desert adventures</Link>, or book a <Link to="/experience/2">Jaisalmer luxury desert camp</Link>. Looking for a shorter or longer trip? Compare our <Link to="/7-day-rajasthan-luxury-tour">7-day Rajasthan tour packages</Link>, <Link to="/golden-triangle-with-rajasthan-luxury-tour">Golden Triangle extensions</Link>, or the <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-day grand itinerary</Link>.
+                  Having a private chauffeur means you can stop at <Link to="/destination/pushkar">sacred Lake Pushkar</Link>, join <Link to="/styles/local">authentic cultural walks</Link>, reserve <Link to="/experience/thar-desert-adventures">private Thar Desert adventures</Link>, or book a <Link to="/experience/jaisalmer-desert-safari">Jaisalmer luxury desert camp</Link>. Looking for a shorter or longer trip? Compare our <Link to="/7-day-rajasthan-luxury-tour">7-day Rajasthan tour packages</Link>, <Link to="/golden-triangle-with-rajasthan-luxury-tour">Golden Triangle extensions</Link>, or the <Link to="/14-day-grand-rajasthan-luxury-itinerary">14-day grand itinerary</Link>.
                 </p>
               </div>
 

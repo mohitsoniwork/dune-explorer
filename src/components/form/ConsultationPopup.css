@@ -1,0 +1,369 @@
+/* Hallmark · v2.0.0 · theme: editorial · genre: editorial · built: the project · redesign: polish */
+/* Keep warm oxblood, sand, and parchment tones consistent with site root tokens while enforcing token discipline and accessible control states. */
+/* Hallmark · reduced-motion: .consultation-spin and modal transitions respect prefers-reduced-motion */
+
+:root {
+  --popup-scrim: rgba(23, 20, 16, 0.72);
+  --popup-surface: #FFF6F5;
+  --popup-surface-field: #FFFDF9;
+  --popup-surface-code: #FFF9F8;
+  --popup-shadow: 0 28px 65px rgba(14, 3, 3, 0.42);
+  --popup-ink-pill: #FFFDF9;
+  --popup-ink-sub: #554842;
+  --popup-ink-field: #1A1A1A;
+  --popup-ink-placeholder: #7D726C;
+  --popup-ink-error: #9E1C1C;
+  --popup-ink-footer: #5C504A;
+  --popup-ink-privacy: #6E5D55;
+  --popup-ink-success: #4D433E;
+  --popup-border-field: rgba(79, 14, 14, 0.16);
+  --popup-border-code: rgba(79, 14, 14, 0.12);
+  --popup-focus-glow: rgba(79, 14, 14, 0.14);
+  --popup-btn-hover: #F5CACA;
+  --popup-btn-shadow: rgba(79, 14, 14, 0.16);
+  --popup-btn-disabled-bg: #EFE2E1;
+  --popup-btn-disabled-ink: #5D4444;
+  --popup-wa-hover: #175538;
+}
+
+.consultation-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  background: var(--popup-scrim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.consultation-card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  background: var(--popup-surface);
+  border-radius: 22px;
+  padding: 2rem 2rem 1.65rem;
+  box-shadow: var(--popup-shadow);
+  color: var(--color-oxblood);
+  margin: auto;
+}
+
+.consultation-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.15rem;
+}
+
+.consultation-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  background: var(--color-oxblood);
+  color: var(--popup-ink-pill);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.consultation-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--popup-border-code);
+  background: var(--popup-surface-field);
+  color: var(--color-oxblood);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.consultation-close:hover {
+  background: var(--color-pink-soft);
+  transform: scale(1.06);
+}
+
+.consultation-close:focus-visible,
+.consultation-submit-btn:focus-visible,
+.consultation-whatsapp-link:focus-visible,
+.consultation-privacy-link:focus-visible {
+  outline: 2px solid var(--color-oxblood);
+  outline-offset: 2px;
+  transition: none;
+}
+
+.consultation-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.7rem, 3.6vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.16;
+  color: var(--color-oxblood);
+  margin: 0 0 0.65rem;
+  letter-spacing: -0.01em;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.consultation-sub {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--popup-ink-sub);
+  margin: 0 0 1.35rem;
+}
+
+.consultation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+}
+
+.consultation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.consultation-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--popup-border-field);
+  background: var(--popup-surface-field);
+  color: var(--popup-ink-field);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.consultation-input::placeholder {
+  color: var(--popup-ink-placeholder);
+}
+
+.consultation-input:focus-visible,
+.consultation-phone-group:focus-within {
+  border-color: var(--color-oxblood);
+  box-shadow: 0 0 0 3px var(--popup-focus-glow);
+  transition: none;
+}
+
+.consultation-phone-group {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  background: var(--popup-surface-field);
+  border: 1px solid var(--popup-border-field);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.consultation-code-select {
+  height: 100%;
+  border: none;
+  background: var(--popup-surface-code);
+  color: var(--color-oxblood);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0 0.45rem 0 0.65rem;
+  border-right: 1px solid var(--popup-border-code);
+  cursor: pointer;
+  outline: none;
+  flex-shrink: 0;
+}
+
+.consultation-code-select:focus-visible {
+  outline: 2px solid var(--color-oxblood);
+  outline-offset: -2px;
+}
+
+.consultation-phone-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0 0.9rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--popup-ink-field);
+  outline: none;
+}
+
+.consultation-phone-input::placeholder {
+  color: var(--popup-ink-placeholder);
+}
+
+.consultation-error {
+  font-size: 0.8125rem;
+  color: var(--popup-ink-error);
+  font-weight: 500;
+  padding-left: 0.25rem;
+}
+
+.consultation-submit-btn {
+  width: 100%;
+  height: 48px;
+  margin-top: 0.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--btn-3d-primary-edge);
+  background: var(--color-pink-soft);
+  color: var(--color-oxblood);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 0 var(--btn-3d-primary-edge), 0 8px 20px var(--popup-btn-shadow);
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.consultation-spin {
+  animation: consultationSpin 0.9s linear infinite;
+}
+
+@keyframes consultationSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.consultation-submit-btn:hover:not(:disabled) {
+  background: var(--popup-btn-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 var(--btn-3d-primary-edge), 0 12px 24px var(--popup-btn-shadow);
+}
+
+.consultation-submit-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--btn-3d-primary-edge);
+}
+
+.consultation-submit-btn:disabled {
+  background: var(--popup-btn-disabled-bg);
+  color: var(--popup-btn-disabled-ink);
+  border-color: var(--popup-btn-disabled-ink);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.consultation-footer-note {
+  margin-top: 1.05rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--popup-ink-footer);
+}
+
+.consultation-footer-guarantee {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  font-weight: 500;
+  color: var(--color-oxblood);
+}
+
+.consultation-privacy-link {
+  display: inline-block;
+  margin-top: 0.2rem;
+  color: var(--popup-ink-privacy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.8125rem;
+}
+
+.consultation-privacy-link:hover {
+  color: var(--color-oxblood);
+}
+
+.consultation-success {
+  text-align: center;
+  padding: 0.75rem 0 0.35rem;
+}
+
+.consultation-success-icon {
+  color: var(--color-whatsapp);
+  margin: 0 auto 0.85rem;
+  display: inline-flex;
+}
+
+.consultation-success h3 {
+  font-family: var(--font-heading);
+  color: var(--color-oxblood);
+  font-size: 1.55rem;
+  margin: 0 0 0.55rem;
+}
+
+.consultation-success p {
+  color: var(--popup-ink-success);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 1.25rem;
+}
+
+.consultation-success-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.consultation-whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  height: 44px;
+  border-radius: 999px;
+  background: var(--color-whatsapp);
+  color: var(--popup-ink-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.consultation-whatsapp-link:hover {
+  background: var(--popup-wa-hover);
+}
+
+@media (max-width: 480px) {
+  .consultation-card {
+    padding: 1.5rem 1.35rem 1.35rem;
+    border-radius: 18px;
+  }
+
+  .consultation-heading {
+    font-size: 1.58rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .consultation-spin {
+    animation: none !important;
+  }
+
+  .consultation-close,
+  .consultation-input,
+  .consultation-phone-group,
+  .consultation-submit-btn,
+  .consultation-whatsapp-link {
+    transition: none !important;
+  }
+}

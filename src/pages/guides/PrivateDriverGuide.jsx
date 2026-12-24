@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowRight, Check, ShieldCheck, Car, Users, Clock, Calendar, MessageCircle, MapPin, Award } from 'lucide-react';
+import { ChevronDown, ArrowRight, Check, Users, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
 import './GuidePages.css';
@@ -87,6 +87,10 @@ const driverFaqs = [
   {
     q: 'How are tipping guidelines structured for drivers and guides in India?',
     a: 'Tipping is discretionary. For a private chauffeur over a multi-day trip, $15-$25 per day per party is customary; for full-day city historians, $10-$20 per day is typical.',
+  },
+  {
+    q: 'Is it better to hire a private driver or take trains in Rajasthan?',
+    a: 'For multi-city luxury circuits across Jaipur, Jodhpur, Jaisalmer, Ranakpur, and Udaipur, a private chauffeur-driven Toyota Innova Crysta is markedly superior: it eliminates station transfers, connects hill forts and desert towns without rail bottlenecks (like Ranakpur or Bherwa desert camps), and allows spontaneous cultural stops.',
   },
   {
     q: 'Why is self-driving not recommended for tourists in Rajasthan?',
@@ -228,6 +232,45 @@ const PrivateDriverGuide = () => {
                     </div>
                   </div>
                 ))}
+              </div>
+
+              <h2>Is It Better to Hire a Private Driver or Take Trains in Rajasthan?</h2>
+              <p>
+                While first-class Indian Railways overnight trains have nostalgic appeal, key luxury destinations across Rajasthan, including Jaisalmer dunes, the 15th-century Ranakpur marble temples, and Jawai leopard hills, lie hours from mainline stations. A private chauffeur connects doorstep to palace courtyard effortlessly:
+              </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Travel Factor</th>
+                      <th scope="col">Private Chauffeur SUV (Innova Crysta / Fortuner)</th>
+                      <th scope="col">Point-to-Point Trains in Rajasthan</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Door-to-Door Ease</strong></td>
+                      <td>Hotel lobby pickup to next palace porte-cochere; luggage loaded once.</td>
+                      <td>Requires early station taxis, platform porters, and arrival hotel transfers.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Route Coverage</strong></td>
+                      <td>Reaches Ranakpur, Pushkar, Kumbhalgarh, Jawai, and private Khuri dunes directly.</td>
+                      <td>Rail only stops in major cities; rural forts and desert camps still require cars.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Schedule Flexibility</strong></td>
+                      <td>Depart after breakfast; pause for Pushkar Lake or Abhaneri stepwell en route.</td>
+                      <td>Fixed departure hours, potential winter fog delays, and advance seat lotteries.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>All-In Cost ($85-$145/day)</strong></td>
+                      <td>Fuel, FASTag tolls, state permits, parking, and driver lodging all included.</td>
+                      <td>Lower ticket fare alone, but separate station cabs add cost and friction.</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
               <h2>How Our Private Guides Enhance Your Exploration</h2>

@@ -106,10 +106,16 @@ const WhyChooseUs = () => {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.65, delay: prefersReduced ? 0 : 0.45 }}
             >
-              <div className="award-badge">
+              <a
+                href="https://www.tripadvisor.com/Attraction_Review-g304555-d34884828-Reviews-Dune_Explorer-Jaipur_Jaipur_District_Rajasthan.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="award-badge"
+                style={{ textDecoration: 'none' }}
+              >
                 <Award size={22} aria-hidden="true" />
-                <span>Travelers' Choice</span>
-              </div>
+                <span>Featured on TripAdvisor</span>
+              </a>
               <div className="award-badge">
                 <BadgeCheck size={22} aria-hidden="true" />
                 <span>Certified Local Guides</span>

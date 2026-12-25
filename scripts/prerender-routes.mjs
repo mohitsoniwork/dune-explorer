@@ -152,6 +152,21 @@ for (const r of routes) {
       ],
     });
 
+    const travelAgencyProvider = {
+      '@type': 'TravelAgency',
+      '@id': 'https://duneexplorer.com/#travel-agency',
+      name: 'Dune Explorer',
+      url: 'https://duneexplorer.com',
+      telephone: '+916375060566',
+      image: 'https://duneexplorer.com/og-image.jpg',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Jaipur',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+    };
+
     if (snapshot?.offerRange) {
       schemasToInject.push({
         '@context': 'https://schema.org',
@@ -159,11 +174,7 @@ for (const r of routes) {
         name: snapshot.offerRange.name || cleanTitle,
         description: r.description,
         touristType: ['Luxury Travelers', 'International Guests', 'Couples'],
-        provider: {
-          '@type': 'TravelAgency',
-          name: 'Dune Explorer',
-          url: 'https://duneexplorer.com',
-        },
+        provider: travelAgencyProvider,
         offers: {
           '@type': 'AggregateOffer',
           priceCurrency: snapshot.offerRange.priceCurrency,
@@ -188,11 +199,7 @@ for (const r of routes) {
         name: cleanTitle,
         description: r.description,
         touristType: ['Luxury Travelers', 'Couples', 'Honeymooners', 'Cultural Explorers'],
-        provider: {
-          '@type': 'TravelAgency',
-          name: 'Dune Explorer',
-          url: 'https://duneexplorer.com',
-        },
+        provider: travelAgencyProvider,
       });
     } else {
       schemasToInject.push({
@@ -201,7 +208,7 @@ for (const r of routes) {
         headline: cleanTitle,
         description: r.description,
         datePublished: '2026-10-27',
-        dateModified: '2026-12-17',
+        dateModified: '2026-12-26',
         author: {
           '@type': 'Organization',
           name: 'Dune Explorer Specialists',

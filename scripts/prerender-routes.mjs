@@ -167,6 +167,7 @@ for (const r of routes) {
         streetAddress: 'Khatipura',
         addressLocality: 'Jaipur',
         addressRegion: 'Rajasthan',
+        postalCode: '302012',
         addressCountry: 'IN',
       },
     };

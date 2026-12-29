@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Calendar, Clock, MessageCircle, Thermometer, Sparkles } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
+import { getGuideMeta, formatGuideDate } from '../../data/guideAuthors';
 import './GuidePages.css';
 
 const seasonSummary = [
@@ -142,8 +143,7 @@ const BestTimeToVisit = () => {
         <img
           src="/images/jodhpur-fort.webp"
           alt="Best Time to Visit Rajasthan Forts and Palaces"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -170,7 +170,7 @@ const BestTimeToVisit = () => {
           </div>
           <div className="guide-meta-info">
             <span><Clock size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> 9 min read</span>
-            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Updated for 2026/2027 Season</span>
+            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Updated {formatGuideDate(getGuideMeta('best-time-to-visit-rajasthan')?.dateModified)}</span>
           </div>
         </div>
       </div>
@@ -271,9 +271,52 @@ const BestTimeToVisit = () => {
                 </p>
               </div>
 
-              <h2>Booking Advice: When to Reserve Your Journey</h2>
+              <h2 id="peak-booking-window">How far in advance should palace suites be booked for Nov-Feb peak season?</h2>
               <p>
-                Because Rajasthan hosts some of the most celebrated palace hotels in the world, inventory is finite. For stays between November and February, reserving <strong>4 to 6 months in advance</strong> is strongly advised to guarantee your preferred suite categories at iconic properties like:
+                Reserve <strong>4 to 6 months in advance</strong> for standard November to February travel, and <strong>6 to 9 months ahead</strong> for Diwali, Pushkar Camel Fair, or Christmas and New Year weeks. Iconic palace properties operate with small room inventories, and <Link to="/luxury-ranthambore-tiger-safari">Ranthambore core safari permits (Zones 1-5)</Link> open on strict Rajasthan Forest Department quotas that sell out 90 to 120 days ahead.
+              </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Travel Window</th>
+                      <th scope="col">Recommended Lead Time</th>
+                      <th scope="col">Why Book Early</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Christmas, New Year &amp; Pushkar Fair</strong></td>
+                      <td>6 to 9 months ahead</td>
+                      <td>Flagship suites and gala-night rooms at Taj Lake Palace, Rambagh and Umaid Bhawan sell out first.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>November - February (Peak Season)</strong></td>
+                      <td>4 to 6 months ahead</td>
+                      <td>Secures preferred palace room categories, desert camp tents and connected SUV logistics.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Ranthambore Core Zones 1-5</strong></td>
+                      <td>90 to 120 days ahead</td>
+                      <td>Forest Department restricts private 4x4 Gypsy quotas per morning and afternoon drive.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>October, March &amp; April (Shoulder)</strong></td>
+                      <td>2 to 3 months ahead</td>
+                      <td>Good suite availability with 20-30% softer nightly rates than December peak weeks.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>July - September (Monsoon Escapes)</strong></td>
+                      <td>4 to 6 weeks ahead</td>
+                      <td>Calm Aravalli lake retreats in Udaipur remain tranquil (note: core tiger parks are closed).</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p>
+                Flagship properties with the tightest winter inventory include:
               </p>
               <ul style={{ paddingLeft: '1.5rem', marginBottom: '1.5rem', color: '#3A352D', lineHeight: 1.8 }}>
                 <li><strong>Taj Lake Palace & Oberoi Udaivilas</strong> (Udaipur)</li>
@@ -331,7 +374,7 @@ const BestTimeToVisit = () => {
                   Plan Your Journey
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20planning%20a%20luxury%20Rajasthan%20tour%20and%20want%20advice%20on%20dates"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20planning%20a%20luxury%20Rajasthan%20tour%20and%20want%20advice%20on%20dates"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -368,7 +411,7 @@ const BestTimeToVisit = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">How Much Does a Luxury Rajasthan Tour Cost?</h3>
                 <span className="related-card-tag">Pricing Guide</span>
@@ -378,7 +421,7 @@ const BestTimeToVisit = () => {
             </Link>
 
             <Link to="/destinations" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Jaipur Pink City" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Jaipur Pink City" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Curated Cities & Fortresses</h3>
                 <span className="related-card-tag">Destinations</span>
@@ -388,7 +431,7 @@ const BestTimeToVisit = () => {
             </Link>
 
             <Link to="/plan-journey" className="related-card">
-              <img src="/images/jaisalmer-dunes.jpg" alt="Plan Your Journey" className="related-card-img" />
+              <img src="/images/jaisalmer-dunes.jpg" alt="Plan Your Journey" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Design Your Bespoke Royal Tour</h3>
                 <span className="related-card-tag">Custom Itineraries</span>

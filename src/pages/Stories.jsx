@@ -25,6 +25,9 @@ const Stories = () => {
         <img
           src="/images/india-village.webp"
           alt="India Journey"
+          width="1500"
+          height="1000"
+          fetchPriority="high"
           className="stories-hero-img"
         />
         <div className="stories-hero-overlay"></div>

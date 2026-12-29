@@ -119,8 +119,7 @@ const UkPackages = () => {
         <img
           src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Tour Packages from UK and Europe"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -347,7 +346,7 @@ const UkPackages = () => {
                   Get a Custom Quote
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20inquiring%20about%20luxury%20Rajasthan%20tour%20packages%20from%20the%20UK"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20inquiring%20about%20luxury%20Rajasthan%20tour%20packages%20from%20the%20UK"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -392,7 +391,7 @@ const UkPackages = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10 Day Luxury Rajasthan Itinerary</h3>
                 <span className="related-card-tag">Itineraries</span>
@@ -402,7 +401,7 @@ const UkPackages = () => {
             </Link>
 
             <Link to="/best-time-to-visit-rajasthan" className="related-card">
-              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit" className="related-card-img" />
+              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Best Time to Visit Rajasthan for Luxury Travel</h3>
                 <span className="related-card-tag">Seasonal Planning</span>
@@ -412,7 +411,7 @@ const UkPackages = () => {
             </Link>
 
             <Link to="/rajasthan-luxury-honeymoon" className="related-card">
-              <img src="/images/Udaipur/pexels-chetan-jha-624961868-17397822.jpg" alt="Rajasthan Honeymoon Tour" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-chetan-jha-624961868-17397822.jpg" alt="Rajasthan Honeymoon Tour" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Rajasthan Honeymoon Luxury Tour</h3>
                 <span className="related-card-tag">Honeymoons</span>

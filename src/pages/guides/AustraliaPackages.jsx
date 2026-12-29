@@ -119,8 +119,7 @@ const AustraliaPackages = () => {
         <img
           src="/images/jaipur/_DSC0038.jpg"
           alt="Luxury Rajasthan Tour Packages for Australian Travelers"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -357,7 +356,7 @@ const AustraliaPackages = () => {
                   Get a Custom Quote
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20inquiring%20about%20luxury%20Rajasthan%20tour%20packages%20from%20Australia"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20inquiring%20about%20luxury%20Rajasthan%20tour%20packages%20from%20Australia"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -402,7 +401,7 @@ const AustraliaPackages = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/luxury-ranthambore-tiger-safari" className="related-card">
-              <img src="/images/Ranthambore/pexels-amitrai10-37715052.jpg" alt="Ranthambore Tiger Safari" className="related-card-img" />
+              <img src="/images/Ranthambore/pexels-amitrai10-37715052.jpg" alt="Ranthambore Tiger Safari" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Luxury Ranthambore Tiger Safari Guide</h3>
                 <span className="related-card-tag">Wildlife</span>
@@ -412,7 +411,7 @@ const AustraliaPackages = () => {
             </Link>
 
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10-Day Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10-Day Rajasthan Itinerary" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10-Day Classic Luxury Rajasthan Route</h3>
                 <span className="related-card-tag">Flagship</span>
@@ -422,7 +421,7 @@ const AustraliaPackages = () => {
             </Link>
 
             <Link to="/best-time-to-visit-rajasthan" className="related-card">
-              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit Rajasthan" className="related-card-img" />
+              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit Rajasthan" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Best Time to Visit Rajasthan</h3>
                 <span className="related-card-tag">Seasons</span>

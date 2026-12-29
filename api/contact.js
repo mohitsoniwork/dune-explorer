@@ -11,6 +11,28 @@ const DESTINATION_OPTIONS = [
   'Jaipur', 'Udaipur', 'Jodhpur', 'Jaisalmer', 'Pushkar', 'Ranthambore', 'Bikaner', 'Mount Abu',
 ];
 const ACCOMMODATION_OPTIONS = ['heritage', 'luxury-resorts', 'boutique', 'camps'];
+const REFERRAL_SOURCE_OPTIONS = [
+  'ChatGPT',
+  'Google Gemini',
+  'Perplexity',
+  'Other AI Tool (Claude, Copilot, etc.)',
+  'Google Search',
+  'Bing / Other Search Engine',
+  'Instagram',
+  'YouTube',
+  'Facebook',
+  'LinkedIn',
+  'Reddit',
+  'X (Twitter)',
+  'Pinterest',
+  'TripAdvisor',
+  'Tourist.com',
+  'Travel Blog / Article',
+  'Friend / Family (In-Person Referral)',
+  'Hotel / Concierge Referral',
+  'Past Guest / Returning Traveler',
+  'Other',
+];
 
 const MAX_NAME_LENGTH = 100;
 const MAX_TEXT_LENGTH = 80;
@@ -154,6 +176,7 @@ async function forwardToEmail(isDuplicate, sanitized) {
 
   const name = sanitized.name || 'Not provided';
   const subjectPrefix = isDuplicate ? '\u{1F501} Existing Customer Query' : '\u{1F195} New Customer Query';
+  const referralSource = sanitized.referralSource || 'Not specified';
   const params = {
     subject: `${subjectPrefix} \u2014 ${name}`,
     name,
@@ -165,6 +188,7 @@ async function forwardToEmail(isDuplicate, sanitized) {
     accommodation: sanitized.accommodation || 'Not specified',
     interests: sanitized.interests.join(', ') || 'None selected',
     destinations: sanitized.destinations.join(', ') || 'None selected',
+    referral_source: referralSource,
     notes: sanitized.notes || 'No special requests',
     timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
   };
@@ -233,6 +257,7 @@ export default async function handler(req, res) {
   }
 
   const accommodation = pickAllowed(parsed.accommodation, ACCOMMODATION_OPTIONS);
+  const referralSource = pickAllowed(parsed.referralSource, REFERRAL_SOURCE_OPTIONS);
   const interests = pickArray(parsed.interests, INTEREST_OPTIONS, INTEREST_OPTIONS.length);
   const destinations = pickArray(parsed.destinations, DESTINATION_OPTIONS, DESTINATION_OPTIONS.length);
 
@@ -251,7 +276,7 @@ export default async function handler(req, res) {
     return json(res, 400, { status: 'error', message: 'Security check failed. Please try again.' });
   }
 
-  const sanitized = { name, email: emailAddress, whatsapp, country, travelDates, travelers, accommodation, interests, destinations, notes };
+  const sanitized = { name, email: emailAddress, whatsapp, country, travelDates, travelers, accommodation, referralSource, interests, destinations, notes };
 
   const sheetsResult = await forwardToSheets(sanitized);
   const isDuplicate = sheetsResult.status === 'duplicate';

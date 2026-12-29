@@ -261,6 +261,9 @@ const GuidesHub = () => {
         <img
           src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Travel Guides"
+          width="1400"
+          height="933"
+          fetchPriority="high"
           className="guides-hub-hero-img"
         />
         <div className="guides-hub-hero-overlay"></div>
@@ -315,6 +318,8 @@ const GuidesHub = () => {
                   <img
                     src={guide.image}
                     alt={guide.title}
+                    width="640"
+                    height="420"
                     className="guide-card-image"
                     loading="lazy"
                     onError={(e) => {

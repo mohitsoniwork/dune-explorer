@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Check, Users, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
+import { getGuideMeta, formatGuideDate } from '../../data/guideAuthors';
 import './GuidePages.css';
 
 const fleetVehicles = [
@@ -118,8 +119,7 @@ const PrivateDriverGuide = () => {
         <img
           src="/images/india-village.webp"
           alt="Private Rajasthan Tour with Chauffeur and Driver"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -146,7 +146,7 @@ const PrivateDriverGuide = () => {
           </div>
           <div className="guide-meta-info">
             <span><Clock size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> 8 min read</span>
-            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Safety & Standards Guide</span>
+            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Updated {formatGuideDate(getGuideMeta('private-rajasthan-tour-driver-guide')?.dateModified)}</span>
           </div>
         </div>
       </div>
@@ -290,6 +290,55 @@ const PrivateDriverGuide = () => {
                 </p>
               </div>
 
+              <h2 id="driver-quote-inclusions">Does a private Rajasthan driver quote include fuel, permits, tolls and driver lodging?</h2>
+              <p>
+                Yes. Every Dune Explorer private chauffeur quote includes <strong>fuel, interstate border permits (Delhi, Uttar Pradesh and Rajasthan), highway FASTag tolls, monument parking fees, and separate driver lodging and meal allowances</strong> in writing. Average rates for a private air-conditioned Toyota Innova Crysta range from <strong>$85 to $145 per day</strong>, with zero hidden highway surcharges.
+              </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Quote Item</th>
+                      <th scope="col">Status</th>
+                      <th scope="col">Written Guarantee / Policy</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Fuel, FASTag tolls &amp; parking</strong></td>
+                      <td>Included</td>
+                      <td>Covered across your entire agreed city-to-city circuit with no cash reimbursement asked from guests.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Interstate border permits</strong></td>
+                      <td>Included</td>
+                      <td>Commercial tourist permits for Delhi, Agra (UP) and Rajasthan highways are prepaid prior to pickup.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Driver lodging &amp; meals</strong></td>
+                      <td>Included</td>
+                      <td>Palace driver quarters or separate vetted accommodation and meal allowances are handled by Dune Explorer.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Commission-shopping stops</strong></td>
+                      <td>Prohibited</td>
+                      <td>Zero unrequested gem, carpet, textile or emporium detours; chauffeurs are paid fair fixed retainers instead of shop kickbacks.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Voluntary tipping &amp; extra detours</strong></td>
+                      <td>Separate</td>
+                      <td>Discretionary tips ($15-$25/day chauffeur; $10-$20/day city guide). Unplanned multi-hour off-route changes are quoted before departure.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h2 id="no-commission-guarantee">How do we guarantee zero commission-shopping stops in Jaipur?</h2>
+              <p>
+                Commission shopping traps happen when agencies sell discounted car rates and drivers recover margin through kickbacks from carpet, gem or textile emporiums. Dune Explorer pays vetted chauffeurs fair daily retainers and enforces a <strong>written zero-commission clause</strong> on every Jaipur, Jodhpur, Udaipur and Agra itinerary. If you ever want to visit a verified artisan workshop, it happens only when you request it (see our <Link to="/rajasthan-private-driver-safety-tipping-guide">safety, scam avoidance and tipping guide</Link>).
+              </p>
+
               <h2>What Does a Private Driver & Guide Cost?</h2>
               <p>
                 On average, an air-conditioned luxury SUV (such as a Toyota Innova Crysta) with a private chauffeur costs approximately <strong>$85 to $145 per day</strong>.
@@ -346,7 +395,7 @@ const PrivateDriverGuide = () => {
                   Plan Your Tour
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20a%20private%20tour%20with%20a%20driver%20and%20guide%20in%20Rajasthan"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20a%20private%20tour%20with%20a%20driver%20and%20guide%20in%20Rajasthan"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -405,7 +454,7 @@ const PrivateDriverGuide = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10 Day Luxury Rajasthan Itinerary" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10 Day Luxury Rajasthan Itinerary</h3>
                 <span className="related-card-tag">Itineraries</span>
@@ -415,7 +464,7 @@ const PrivateDriverGuide = () => {
             </Link>
 
             <Link to="/best-time-to-visit-rajasthan" className="related-card">
-              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit" className="related-card-img" />
+              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Best Time to Visit Rajasthan for Luxury Travel</h3>
                 <span className="related-card-tag">Seasonal Planning</span>
@@ -425,7 +474,7 @@ const PrivateDriverGuide = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Tour Cost Breakdown" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Tour Cost Breakdown" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Rajasthan Tour Cost Per Person</h3>
                 <span className="related-card-tag">Pricing Guide</span>

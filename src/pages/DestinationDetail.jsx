@@ -397,7 +397,7 @@ const DestinationDetail = () => {
                 </Link>
 
                 <a
-                  href={`https://wa.me/916375060566?text=${whatsappMessage}`}
+                  href={`https://wa.me/919950620566?text=${whatsappMessage}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-outline dest-whatsapp-btn"

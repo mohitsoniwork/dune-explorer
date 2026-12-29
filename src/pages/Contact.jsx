@@ -20,14 +20,14 @@ const contactMethods = [
   {
     icon: <Phone size={28} aria-hidden="true" />,
     title: 'Call Us',
-    lines: ['+91 63750 60566'],
-    href: 'tel:+916375060566',
+    lines: ['+91 99506 20566'],
+    href: 'tel:+919950620566',
   },
   {
     icon: <MessageCircle size={28} aria-hidden="true" />,
     title: 'WhatsApp',
-    lines: ['Chat with our travel experts', '+91 63750 60566'],
-    href: 'https://wa.me/916375060566',
+    lines: ['Chat with our travel experts', '+91 99506 20566'],
+    href: 'https://wa.me/919950620566',
     external: true,
   },
   {

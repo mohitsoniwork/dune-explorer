@@ -39,6 +39,9 @@ const StyleDetail = () => {
         <img
           src={style.heroImage}
           alt={style.title}
+          width="1500"
+          height="1000"
+          fetchPriority="high"
           className="style-detail-hero-img"
           onError={(e) => {
             e.currentTarget.onerror = null;

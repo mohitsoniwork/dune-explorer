@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Clock, Calendar, MessageCircle, MapPin } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
+import { getGuideMeta, formatGuideDate } from '../../data/guideAuthors';
 import './GuidePages.css';
 
 const safariLodges = [
@@ -59,7 +60,7 @@ const safariFaqs = [
   },
   {
     q: 'Are Ranthambore private Gypsy safaris guaranteed Zones 1-5 with permits included?',
-    a: 'Yes, when reserved 90 to 120 days ahead: Dune Explorer secures official Rajasthan Forest Department private Gypsy permits prioritizing core lake Zones 1-5 inside your itemized safari quote with naturalist fees covered.',
+    a: 'Core lake Zones 1-5 are prioritized (never promised last-minute because the Rajasthan Forest Department controls quota release). When reserved 90 to 120 days ahead, Dune Explorer books official private Gypsy permits, vehicle, driver and naturalist fees inside your itemized quote.',
   },
   {
     q: 'How many safaris should I do for a guaranteed tiger sighting?',
@@ -87,8 +88,7 @@ const TigerSafari = () => {
         <img
           src="/images/Ranthambore/pexels-amitrai10-37715052.jpg"
           alt="Luxury Ranthambore Tiger Safari"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -115,7 +115,7 @@ const TigerSafari = () => {
           </div>
           <div className="guide-meta-info">
             <span><Clock size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> 9 min read</span>
-            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Safari Season Guide</span>
+            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Updated {formatGuideDate(getGuideMeta('luxury-ranthambore-tiger-safari')?.dateModified)}</span>
           </div>
         </div>
       </div>
@@ -199,6 +199,50 @@ const TigerSafari = () => {
                 ))}
               </div>
 
+              <h2 id="safari-permit-inclusions">Are Ranthambore private Gypsy safaris guaranteed Zones 1-5 with permits included?</h2>
+              <p>
+                <strong>Permit fees, the private open-top 4x4 Gypsy, driver, licensed naturalist and lodge pickup are all included</strong> in your itemized quote. However, <strong>no operator can unconditionally guarantee Zones 1-5 on last-minute bookings</strong> because the Rajasthan Forest Department assigns daily quotas strictly on a first-come online system. Booking <strong>90 to 120 days ahead</strong> gives you the strongest chance of securing core lake Zones 1-5 first, with scenic buffer Zones 6-10 as backup if core permits are already exhausted.
+              </p>
+
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Safari Quote Component</th>
+                      <th scope="col">Included?</th>
+                      <th scope="col">Operational Detail</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Official Forest Department Permit</strong></td>
+                      <td>Yes</td>
+                      <td>Issued under each guest&apos;s exact passport name, number and nationality (carry the matching original passport on drive day).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Private Open-Top 4x4 Gypsy &amp; Driver</strong></td>
+                      <td>Yes</td>
+                      <td>Exclusive vehicle for your party (up to 4-6 guests), never a shared 20-seat Canter.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Government-Registered Naturalist</strong></td>
+                      <td>Yes</td>
+                      <td>Assigned per vehicle to track pugmarks, alarm calls and wildlife corridors.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Zones 1-5 Priority Window</strong></td>
+                      <td>90-120 days</td>
+                      <td>Core zones release and sell out months early; late requests may be allotted Zones 6-10 (still active tiger and leopard habitat).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Camera / Telephoto Fees</strong></td>
+                      <td>Per rule</td>
+                      <td>Standard DSLR/mirrorless cameras are included on standard permits; specialist pro video rigs require separate Forest Department fees.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
               <h2>Private 4x4 Gypsy vs Shared Canter: Why It Matters</h2>
               <div className="guide-callout">
                 <h4>Exclusively Private 4x4 Gypsies</h4>
@@ -255,7 +299,7 @@ const TigerSafari = () => {
                   Plan Safari Journey
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20a%20luxury%20Ranthambore%20tiger%20safari"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20a%20luxury%20Ranthambore%20tiger%20safari"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -312,7 +356,7 @@ const TigerSafari = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/rajasthan-palace-hotel-itinerary" className="related-card">
-              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Palace Hotels Rajasthan" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Palace Hotels Rajasthan" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Stay Like Royalty: Best Palace Hotels</h3>
                 <span className="related-card-tag">Palace Stays</span>
@@ -322,7 +366,7 @@ const TigerSafari = () => {
             </Link>
 
             <Link to="/luxury-jaisalmer-desert-camps" className="related-card">
-              <img src="/images/jaisalmer-dunes.jpg" alt="Desert Camps" className="related-card-img" />
+              <img src="/images/jaisalmer-dunes.jpg" alt="Desert Camps" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Luxury Jaisalmer Desert Camp Stay</h3>
                 <span className="related-card-tag">Desert Glamping</span>
@@ -332,7 +376,7 @@ const TigerSafari = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Tour Costs" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Tour Costs" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Rajasthan Tour Cost Per Person</h3>
                 <span className="related-card-tag">Pricing Guide</span>

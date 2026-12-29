@@ -98,6 +98,9 @@ const Faq = () => {
         <img
           src="/images/home-hero.webp"
           alt="Golden sand dunes of the Thar Desert at sunset"
+          width="1500"
+          height="1000"
+          fetchPriority="high"
           className="faq-hero-img"
         />
         <div className="faq-hero-overlay"></div>

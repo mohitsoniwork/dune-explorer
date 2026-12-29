@@ -6,7 +6,8 @@ export const BRAND_FACTS = {
   name: 'Dune Explorer',
   url: 'https://duneexplorer.com',
   email: 'info@duneexplorer.com',
-  phone: '+91 63750 60566',
+  phone: '+91 99506 20566',
+  whatsapp: '+91 99506 20566',
   city: 'Jaipur',
   region: 'Rajasthan',
   country: 'India',
@@ -60,7 +61,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
       },
       {
         q: 'How do I book a custom Rajasthan itinerary?',
-        a: 'Submit your preferred travel dates, group size, and destinations on /plan-journey or contact +91 63750 60566. Our Jaipur specialists return an itemized itinerary and quote within 24 hours with zero obligation.',
+        a: 'Submit your preferred travel dates, group size, and destinations on /plan-journey or contact +91 99506 20566. Our Jaipur specialists return an itemized itinerary and quote within 24 hours with zero obligation.',
       },
       {
         q: 'Does Dune Explorer work through third-party agencies or operate directly?',
@@ -288,6 +289,10 @@ export const ROUTE_SEO_SNAPSHOTS = {
         q: 'When are Ranthambore National Park core tiger zones open?',
         a: 'Ranthambore is open from October 1 through June 30, and closes during the July-September monsoon season.',
       },
+      {
+        q: 'How far in advance should palace suites be booked for Nov-Feb peak season?',
+        a: 'Reserve 4 to 6 months ahead for standard November to February travel, and 6 to 9 months ahead for Diwali, Pushkar Camel Fair, or Christmas and New Year weeks. Ranthambore core Zones 1-5 permits should be requested 90 to 120 days prior.',
+      },
     ],
   },
 
@@ -392,7 +397,7 @@ export const ROUTE_SEO_SNAPSHOTS = {
       },
       {
         q: 'Are Ranthambore private Gypsy safaris guaranteed Zones 1-5 with permits included?',
-        a: 'Yes, when booked 90 to 120 days ahead: Dune Explorer reserves official Rajasthan Forest Department Gypsy permits (targeting core Zones 1-5 first) inside your itemized safari quote with naturalist fees covered.',
+        a: 'Core lake Zones 1-5 are prioritized (never promised last-minute because the Rajasthan Forest Department controls quota release). When reserved 90 to 120 days ahead, Dune Explorer books official private Gypsy permits, vehicle, driver and naturalist fees inside your itemized quote.',
       },
     ],
   },
@@ -1053,7 +1058,7 @@ ${guideBullets}
 
 ## Contact & Operations
 - [Dune Explorer Official Website](${BRAND_FACTS.url}/): Bespoke luxury Rajasthan tours and itinerary inquiries
-- [Contact Concierge & WhatsApp (${BRAND_FACTS.phone})](${BRAND_FACTS.url}/contact): Jaipur operations desk (${BRAND_FACTS.email} | ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country})
+- [Contact Concierge & WhatsApp (${BRAND_FACTS.whatsapp})](${BRAND_FACTS.url}/contact): Jaipur operations desk (${BRAND_FACTS.email} | ${BRAND_FACTS.city}, ${BRAND_FACTS.region}, ${BRAND_FACTS.country})
 `
     )
     .normalize('NFD')

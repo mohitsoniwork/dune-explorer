@@ -297,6 +297,8 @@ const ExperiencePhotoSlider = ({ images = [], title = 'Experience' }) => {
                 <img
                   src={item.src}
                   alt={`${title} - Photo ${item.originalIndex + 1}`}
+                  width="640"
+                  height="420"
                   className="exp-photo-card-img"
                   loading="lazy"
                   draggable={false}

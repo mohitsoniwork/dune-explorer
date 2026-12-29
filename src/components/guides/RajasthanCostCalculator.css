@@ -1,0 +1,333 @@
+.cost-calc {
+  background: #FAF5EE;
+  border: 1px solid rgba(187, 135, 96, 0.45);
+  border-radius: 12px;
+  padding: 1.8rem;
+  margin: 2rem 0;
+  box-shadow: 0 8px 24px rgba(79, 14, 14, 0.06);
+}
+
+.cost-calc-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(187, 135, 96, 0.28);
+}
+
+.cost-calc-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.cost-calc-icon {
+  color: var(--color-oxblood);
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+.cost-calc-title {
+  margin: 0 0 0.25rem !important;
+  font-size: 1.35rem !important;
+  color: var(--color-oxblood) !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.cost-calc-sub {
+  margin: 0 !important;
+  font-size: 0.9rem !important;
+  color: #544A3D !important;
+  line-height: 1.5 !important;
+}
+
+.cost-calc-currency {
+  display: flex;
+  gap: 0.35rem;
+  background: #FFFFFF;
+  border: 1px solid rgba(187, 135, 96, 0.35);
+  border-radius: 999px;
+  padding: 0.2rem;
+}
+
+.cost-calc-curr-btn {
+  border: none;
+  background: transparent;
+  color: #4D4336;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.cost-calc-curr-btn.active {
+  background: var(--color-oxblood);
+  color: #FFFDF0;
+}
+
+.cost-calc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 820px) {
+  .cost-calc {
+    padding: 1.25rem;
+  }
+
+  .cost-calc-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.cost-calc-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.cost-calc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cost-calc-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.cost-calc-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #2A251D;
+}
+
+.cost-calc-value-pill {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-oxblood);
+  background: rgba(187, 135, 96, 0.18);
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+}
+
+.cost-calc-range {
+  width: 100%;
+  accent-color: var(--color-oxblood);
+  cursor: pointer;
+}
+
+.cost-calc-select {
+  width: 100%;
+  padding: 0.62rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(187, 135, 96, 0.45);
+  background: #FFFFFF;
+  color: #2A251D;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+.cost-calc-tier-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+@media (max-width: 520px) {
+  .cost-calc-tier-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.cost-calc-tier-btn {
+  text-align: left;
+  padding: 0.6rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid rgba(187, 135, 96, 0.4);
+  background: #FFFFFF;
+  color: #2A251D;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.cost-calc-tier-btn strong {
+  display: block;
+  font-size: 0.8rem;
+  margin-bottom: 0.15rem;
+  color: var(--color-oxblood);
+}
+
+.cost-calc-tier-btn span {
+  display: block;
+  font-size: 0.74rem;
+  color: #5E5346;
+}
+
+.cost-calc-tier-btn.active {
+  background: #4F0E0E;
+  border-color: #4F0E0E;
+}
+
+.cost-calc-tier-btn.active strong,
+.cost-calc-tier-btn.active span {
+  color: #FFFDF0;
+}
+
+.cost-calc-addons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.cost-calc-addon {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  color: #3A352D;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.cost-calc-addon.disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cost-calc-addon input {
+  margin-top: 0.15rem;
+  accent-color: var(--color-oxblood);
+}
+
+.cost-calc-summary {
+  background: #FFFFFF;
+  border: 1px solid rgba(187, 135, 96, 0.4);
+  border-radius: 10px;
+  padding: 1.35rem;
+}
+
+.cost-calc-result-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6B5D4D;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.cost-calc-result-main {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+  font-weight: 700;
+  color: var(--color-oxblood);
+  line-height: 1.2;
+}
+
+.cost-calc-result-total {
+  font-size: 0.88rem;
+  color: #4E4539;
+  margin-top: 0.25rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(187, 135, 96, 0.25);
+}
+
+.cost-calc-breakdown {
+  list-style: none;
+  padding: 0;
+  margin: 0.9rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cost-calc-breakdown li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+  color: #3A352D;
+}
+
+.cost-calc-breakdown li strong {
+  color: #2A251D;
+  white-space: nowrap;
+}
+
+.cost-calc-note {
+  font-size: 0.79rem;
+  color: #6B4F30;
+  background: #FAF5EE;
+  border-left: 3px solid var(--color-sand);
+  padding: 0.55rem 0.75rem;
+  border-radius: 0 6px 6px 0;
+  margin: 0.8rem 0;
+  line-height: 1.45;
+}
+
+.cost-calc-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.cost-calc-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  text-align: center;
+}
+
+.cost-calc-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #1E6B47;
+  color: #1E6B47;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.cost-calc-wa-btn:hover {
+  background: #1E6B47;
+  color: #FFFFFF;
+}
+
+.cost-calc-assumptions {
+  margin-top: 1.25rem;
+  padding-top: 0.95rem;
+  border-top: 1px dashed rgba(187, 135, 96, 0.4);
+  font-size: 0.82rem;
+  color: #544A3D;
+  line-height: 1.55;
+}
+
+.cost-calc-assumptions p {
+  margin: 0 0 0.4rem !important;
+  font-size: 0.82rem !important;
+  color: #544A3D !important;
+  line-height: 1.55 !important;
+}
+
+.cost-calc-assumptions p:last-child {
+  margin-bottom: 0 !important;
+}

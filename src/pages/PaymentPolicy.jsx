@@ -163,7 +163,7 @@ const PaymentPolicy = () => {
           <div className="policy-contact">
             <h3>Dune Explorer Concierge</h3>
             <p><strong>Email:</strong> info@duneexplorer.com</p>
-            <p><strong>Direct &amp; WhatsApp:</strong> +91 63750 60566</p>
+            <p><strong>Direct &amp; WhatsApp:</strong> +91 99506 20566</p>
             <p><strong>Address:</strong> Khatipura, Jaipur, Rajasthan, India</p>
           </div>
         </div>

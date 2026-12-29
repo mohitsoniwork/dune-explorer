@@ -123,8 +123,7 @@ const TenDayItinerary = () => {
         <img
           src="/images/jaipur/DSC_5623-01.jpeg"
           alt="10 Day Luxury Rajasthan Itinerary"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -305,7 +304,7 @@ const TenDayItinerary = () => {
                   Customise Itinerary
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20customising%20the%2010-day%20luxury%20Rajasthan%20itinerary"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20customising%20the%2010-day%20luxury%20Rajasthan%20itinerary"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -358,7 +357,7 @@ const TenDayItinerary = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/best-time-to-visit-rajasthan" className="related-card">
-              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit Rajasthan" className="related-card-img" />
+              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit Rajasthan" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Best Time to Visit Rajasthan for Luxury Travel</h3>
                 <span className="related-card-tag">Seasonal Planning</span>
@@ -368,7 +367,7 @@ const TenDayItinerary = () => {
             </Link>
 
             <Link to="/private-rajasthan-tour-driver-guide" className="related-card">
-              <img src="/images/india-village.webp" alt="Private Tour Driver and Guide" className="related-card-img" />
+              <img src="/images/india-village.webp" alt="Private Tour Driver and Guide" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Private Rajasthan Tour With Driver and Guide</h3>
                 <span className="related-card-tag">Transport & Safety</span>
@@ -378,7 +377,7 @@ const TenDayItinerary = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">How Much Does a Luxury Rajasthan Tour Cost?</h3>
                 <span className="related-card-tag">Cost Breakdown</span>

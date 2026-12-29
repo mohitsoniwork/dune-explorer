@@ -4,6 +4,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, Check, ArrowRight, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
+import { getGuideMeta, formatGuideDate } from '../../data/guideAuthors';
+import RajasthanCostCalculator from '../../components/guides/RajasthanCostCalculator';
 import './GuidePages.css';
 
 const pricingTiers = [
@@ -162,7 +164,7 @@ const LuxuryTourCost = () => {
           </div>
           <div className="guide-meta-info">
             <span><Clock size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> 8 min read</span>
-            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Updated for 2026 Season</span>
+            <span><Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Updated {formatGuideDate(getGuideMeta('luxury-rajasthan-tour-cost')?.dateModified)}</span>
           </div>
         </div>
       </div>
@@ -177,7 +179,7 @@ const LuxuryTourCost = () => {
                 A private luxury Rajasthan tour costs <strong>$360 to $540 per person per day</strong> for restored heritage havelis, <strong>$700 to $1,100 per day</strong> for flagship palace stays (<Link to="/destination/udaipur">Udaipur</Link> and <Link to="/destination/jaipur">Jaipur</Link>), and <strong>$1,400+ per day</strong> for ultra-bespoke safaris and royal suites. <Link to="/plan-journey">Request an itemized quote in 24 hours</Link>.
               </p>
 
-              <h2>How much does a luxury Rajasthan tour cost per day?</h2>
+              <h2 id="realistic-prices">How much does a luxury Rajasthan tour cost per day?</h2>
               <p>
                 Explore our three transparent pricing tiers below, whether you choose{' '}
                 <Link to="/experience/rajasthan-luxury-escapes">bespoke luxury escapes</Link>,{' '}
@@ -221,7 +223,11 @@ const LuxuryTourCost = () => {
                 ))}
               </div>
 
-              <h2>Where does your luxury Rajasthan tour budget go?</h2>
+              <div id="cost-calculator">
+                <RajasthanCostCalculator />
+              </div>
+
+              <h2 id="component-breakdown">Where does your luxury Rajasthan tour budget go?</h2>
               <p>
                 To understand where your money goes when booking a luxury tour across Jaipur, Jodhpur, Udaipur, and Jaisalmer, here is how a typical trip expenditure is distributed:
               </p>
@@ -249,7 +255,7 @@ const LuxuryTourCost = () => {
                 </table>
               </div>
 
-              <h2>Sample 10-Day Luxury Itinerary Cost Scenario</h2>
+              <h2 id="sample-itinerary">Sample 10-Day Luxury Itinerary Cost Scenario</h2>
               <p>
                 For a classic 10-day Golden Triangle and Royal Rajasthan tour (Delhi, Agra, Jaipur, Jodhpur, and Udaipur) for 2 adults during peak season:
               </p>
@@ -262,7 +268,7 @@ const LuxuryTourCost = () => {
                 </p>
               </div>
 
-              <h2>Key Factors That Influence Your Tour Cost</h2>
+              <h2 id="cost-factors">Key Factors That Influence Your Tour Cost</h2>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.2rem', margin: '1.5rem 0' }}>
                 <div style={{ background: '#FFFFFF', border: '1px solid rgba(187, 135, 96, 0.35)', borderRadius: '10px', padding: '1.2rem', boxShadow: '0 4px 16px rgba(79, 14, 14, 0.04)' }}>
                   <h4 style={{ color: 'var(--color-oxblood)', marginBottom: '0.4rem', fontWeight: 700 }}>1. Season of Travel</h4>
@@ -285,7 +291,7 @@ const LuxuryTourCost = () => {
               </div>
 
               {/* FAQ Section */}
-              <div className="guide-faq-section">
+              <div className="guide-faq-section" id="faqs">
                 <h2>Frequently Asked Questions About Rajasthan Tour Costs</h2>
                 <div style={{ marginTop: '1.5rem' }}>
                   {faqItems.map((item, idx) => {
@@ -333,7 +339,7 @@ const LuxuryTourCost = () => {
                   Plan Your Journey
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20would%20like%20a%20cost%20estimate%20for%20a%20luxury%20Rajasthan%20tour"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20would%20like%20a%20cost%20estimate%20for%20a%20luxury%20Rajasthan%20tour"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -347,6 +353,7 @@ const LuxuryTourCost = () => {
                 <h4>Inside This Guide</h4>
                 <ul>
                   <li><a href="#realistic-prices">Price Ranges at a Glance</a></li>
+                  <li><a href="#cost-calculator">Interactive Cost Estimator</a></li>
                   <li><a href="#component-breakdown">Where Your Budget Goes</a></li>
                   <li><a href="#sample-itinerary">10-Day Cost Scenario</a></li>
                   <li><a href="#cost-factors">Key Factors Influencing Cost</a></li>

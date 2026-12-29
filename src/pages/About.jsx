@@ -115,6 +115,8 @@ const About = () => {
                 <img
                   src="/images/about/about-travel-diary.jpg"
                   alt="Dune Explorer travel diary: guests on a jeep safari and laughing beside a local gentleman holding his moustache"
+                  width="779"
+                  height="1024"
                   className="about-diary-img"
                   loading="lazy"
                 />
@@ -170,7 +172,7 @@ const About = () => {
                 <ArrowRight size={18} aria-hidden="true" />
               </Link>
               <a
-                href={`https://wa.me/916375060566?text=${whatsappMessage}`}
+                href={`https://wa.me/919950620566?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-outline about-whatsapp-btn"

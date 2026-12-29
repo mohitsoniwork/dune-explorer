@@ -3,6 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { PRERENDER_ROUTES, SEO_TITLE_MAX_LENGTH, formatSeoTitle } from '../src/data/routeMeta.js';
 import { getSnapshotForRoute, generateLlmsTxt } from '../src/data/seoSnapshots.js';
+import { getGuideMeta, buildAuthorSchema, formatGuideDate } from '../src/data/guideAuthors.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -159,7 +160,7 @@ for (const r of routes) {
       url: 'https://duneexplorer.com',
       logo: 'https://duneexplorer.com/logo.png',
       image: 'https://duneexplorer.com/og-image.jpg',
-      telephone: '+916375060566',
+      telephone: '+919950620566',
       email: 'info@duneexplorer.com',
       priceRange: '$$$',
       address: {
@@ -206,28 +207,40 @@ for (const r of routes) {
         touristType: ['Luxury Travelers', 'Couples', 'Honeymooners', 'Cultural Explorers'],
         provider: travelAgencyProvider,
       });
-    } else {
+    }
+
+    const guideMeta = getGuideMeta(r.path);
+    if (guideMeta) {
       schemasToInject.push({
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: cleanTitle,
         description: r.description,
-        datePublished: '2026-10-27',
-        dateModified: '2026-12-26',
-        author: {
-          '@type': 'Organization',
-          name: 'Dune Explorer Specialists',
-          url: 'https://duneexplorer.com',
-        },
+        datePublished: guideMeta.datePublished,
+        dateModified: guideMeta.dateModified,
+        author: buildAuthorSchema(guideMeta.author),
         publisher: {
           '@type': 'Organization',
           name: 'Dune Explorer',
+          url: 'https://duneexplorer.com',
           logo: {
             '@type': 'ImageObject',
             url: 'https://duneexplorer.com/logo.png',
           },
         },
         mainEntityOfPage: url,
+      });
+    } else if (
+      !r.path.startsWith('destination/') &&
+      !r.path.startsWith('experience/') &&
+      !snapshot?.offerRange
+    ) {
+      schemasToInject.push({
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: cleanTitle,
+        description: r.description,
+        url,
       });
     }
   }
@@ -266,6 +279,10 @@ for (const r of routes) {
 
   const h1Text = snapshot?.h1 || r.title.split('|')[0].trim();
   const leadText = snapshot?.lead || r.description;
+  const guideMetaForHtml = getGuideMeta(r.path);
+  const bylineHtml = guideMetaForHtml
+    ? `\n      <p style="font-size:0.9rem;color:#5e5446;margin:0.5rem 0 1rem;">By <a href="${escapeHtml(guideMetaForHtml.author.url)}">${escapeHtml(guideMetaForHtml.author.name)}</a> &middot; Published ${escapeHtml(formatGuideDate(guideMetaForHtml.datePublished))} &middot; Updated ${escapeHtml(formatGuideDate(guideMetaForHtml.dateModified))}</p>`
+    : '';
   const tableHtml = renderTableHtml(snapshot?.table);
   const linksHtml = renderSnapshotLinks(snapshot?.links);
   const faqsHtml = renderFaqsHtml(snapshot?.faqs);
@@ -286,7 +303,7 @@ for (const r of routes) {
       </nav>
     </header>
     <main style="max-width: 960px; margin: 2rem auto; padding: 0 1.5rem; font-family: sans-serif; color: #3C3A33;">
-      <h1 style="color: #1A1A1A;">${escapeHtml(h1Text)}</h1>
+      <h1 style="color: #1A1A1A;">${escapeHtml(h1Text)}</h1>${bylineHtml}
       <p style="font-size: 1.1rem; line-height: 1.65;">${escapeHtml(leadText)}</p>
       <figure style="margin: 1.25rem 0;">
         <img src="/images/home-hero.webp" alt="${escapeHtml(h1Text)} — Dune Explorer Rajasthan" width="1500" height="1000" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 8px; display: block;" />

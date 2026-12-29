@@ -261,7 +261,7 @@ const ConsultationPopup = ({ isAppLoading }) => {
                 </p>
                 <div className="consultation-success-actions">
                   <a
-                    href={`https://wa.me/916375060566?text=${encodeURIComponent(
+                    href={`https://wa.me/919950620566?text=${encodeURIComponent(
                       `Hello Dune Explorer! I just requested a Rajasthan trip consultation (${name.trim()}).`
                     )}`}
                     target="_blank"

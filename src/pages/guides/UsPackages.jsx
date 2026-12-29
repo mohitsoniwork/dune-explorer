@@ -116,8 +116,7 @@ const UsPackages = () => {
         <img
           src="/images/jaipur/DSC_5623-01.jpeg"
           alt="Luxury Rajasthan Tour Packages for US Travelers"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -382,7 +381,7 @@ const UsPackages = () => {
                   Get a Custom Quote
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20inquiring%20about%20luxury%20Rajasthan%20tour%20packages%20from%20the%20US"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20inquiring%20about%20luxury%20Rajasthan%20tour%20packages%20from%20the%20US"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -427,7 +426,7 @@ const UsPackages = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/rajasthan-palace-hotel-itinerary" className="related-card">
-              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Rajasthan Palace Hotels" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Rajasthan Palace Hotels" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Rajasthan Palace Hotels &amp; Heritage Stays</h3>
                 <span className="related-card-tag">Palaces</span>
@@ -437,7 +436,7 @@ const UsPackages = () => {
             </Link>
 
             <Link to="/10-day-luxury-rajasthan-itinerary" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10-Day Rajasthan Itinerary" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="10-Day Rajasthan Itinerary" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">10-Day Classic Luxury Rajasthan Route</h3>
                 <span className="related-card-tag">Flagship</span>
@@ -447,7 +446,7 @@ const UsPackages = () => {
             </Link>
 
             <Link to="/luxury-jaisalmer-desert-camps" className="related-card">
-              <img src="/images/jaisalmer-dunes.jpg" alt="Desert Camps Rajasthan" className="related-card-img" />
+              <img src="/images/jaisalmer-dunes.jpg" alt="Desert Camps Rajasthan" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Luxury Jaisalmer Desert Camps &amp; Glamping</h3>
                 <span className="related-card-tag">Glamping</span>

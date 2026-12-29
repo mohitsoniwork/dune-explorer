@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import './Footer.css';
 
 const CONTACT_KEY = 0x5a;
-const ENCODED_WA = [99, 107, 108, 105, 109, 111, 106, 108, 106, 111, 108, 108];
+const ENCODED_WA = [99, 107, 99, 99, 111, 106, 108, 104, 106, 111, 108, 108];
 
 const decodeContact = (bytes) => String.fromCharCode(...bytes.map((b) => b ^ CONTACT_KEY));
 
@@ -214,8 +214,14 @@ const Footer = () => {
           </p>
           <p className="footer-contact-row">
             <span>Phone:</span>{' '}
-            <a href="tel:+916375060566" className="footer-contact-link">
-              +91 63750 60566
+            <a href="tel:+919950620566" className="footer-contact-link">
+              +91 99506 20566
+            </a>
+          </p>
+          <p className="footer-contact-row">
+            <span>WhatsApp:</span>{' '}
+            <a href="https://wa.me/919950620566" target="_blank" rel="noopener noreferrer" className="footer-contact-link">
+              +91 99506 20566
             </a>
           </p>
           <p className="footer-contact-row">

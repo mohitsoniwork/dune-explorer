@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowRight, Clock, Calendar, MessageCircle } from 'lucide-react';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { getRouteMeta } from '../../data/routeMeta';
+import { getGuideMeta, formatGuideDate } from '../../data/guideAuthors';
 import './GuidePages.css';
 
 /**
@@ -31,6 +32,8 @@ const GuideShell = ({
   children,
 }) => {
   usePageMeta(getRouteMeta(routeKey));
+  const guideMeta = getGuideMeta(routeKey);
+  const updatedText = guideMeta ? `Updated ${formatGuideDate(guideMeta.dateModified)}` : editionLabel;
 
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -79,7 +82,7 @@ const GuideShell = ({
               <Clock size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> {readTime}
             </span>
             <span>
-              <Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> {editionLabel}
+              <Calendar size={15} style={{ verticalAlign: 'middle', marginRight: 4 }} /> {updatedText}
             </span>
           </div>
         </div>
@@ -137,7 +140,7 @@ const GuideShell = ({
                   {sidebarCtaButton}
                 </Link>
                 <a
-                  href={`https://wa.me/916375060566?text=${encodeURIComponent(whatsappMessage)}`}
+                  href={`https://wa.me/919950620566?text=${encodeURIComponent(whatsappMessage)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"

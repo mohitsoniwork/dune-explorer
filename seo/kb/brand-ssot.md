@@ -6,7 +6,7 @@ Last verified: 2026-12-17
 - **Headquarters:** Jaipur, Rajasthan, India
 - **Experience:** Family-run travel specialists with two decades of showing travelers around Rajasthan (`src/pages/About.jsx`)
 - **Contact Email:** info@duneexplorer.com
-- **Telephone / WhatsApp:** +91 63750 60566
+- **Telephone & WhatsApp:** +91 99506 20566
 - **Response Commitment:** Personalized itinerary and itemized quote within 24 hours (`src/pages/Faq.jsx`, `src/data/routeMeta.js`)
 - **Primary Conversions:** `/plan-journey` (custom itinerary request form), `/contact`, WhatsApp concierge
 

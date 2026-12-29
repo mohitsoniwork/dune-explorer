@@ -89,8 +89,7 @@ const HoneymoonTour = () => {
         <img
           src="/images/Udaipur/pexels-chetan-jha-624961868-17397822.jpg"
           alt="Rajasthan Honeymoon Luxury Tour"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -254,7 +253,7 @@ const HoneymoonTour = () => {
                   Plan Royal Honeymoon
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20planning%20a%20luxury%20Rajasthan%20honeymoon"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20am%20interested%20in%20planning%20a%20luxury%20Rajasthan%20honeymoon"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -299,7 +298,7 @@ const HoneymoonTour = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/rajasthan-palace-hotel-itinerary" className="related-card">
-              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Palace Hotels Rajasthan" className="related-card-img" />
+              <img src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg" alt="Palace Hotels Rajasthan" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Stay Like Royalty: Best Palace Hotels</h3>
                 <span className="related-card-tag">Palace Stays</span>
@@ -309,7 +308,7 @@ const HoneymoonTour = () => {
             </Link>
 
             <Link to="/luxury-jaisalmer-desert-camps" className="related-card">
-              <img src="/images/jaisalmer-dunes.jpg" alt="Desert Camps" className="related-card-img" />
+              <img src="/images/jaisalmer-dunes.jpg" alt="Desert Camps" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Luxury Jaisalmer Desert Camp Stay</h3>
                 <span className="related-card-tag">Desert Glamping</span>
@@ -319,7 +318,7 @@ const HoneymoonTour = () => {
             </Link>
 
             <Link to="/best-time-to-visit-rajasthan" className="related-card">
-              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit" className="related-card-img" />
+              <img src="/images/jodhpur-fort.webp" alt="Best Time to Visit" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Best Time to Visit Rajasthan for Luxury Travel</h3>
                 <span className="related-card-tag">Seasonal Planning</span>

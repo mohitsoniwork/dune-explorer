@@ -4,6 +4,10 @@ ErrorDocument 404 /index.html
   RewriteEngine On
   RewriteBase /
 
+  # Redirect www to canonical non-www HTTPS (handles root and all subpaths)
+  RewriteCond %{HTTP_HOST} ^www\.duneexplorer\.com$ [NC]
+  RewriteRule ^(.*)$ https://duneexplorer.com/$1 [R=301,L]
+
   # Keep root and index untouched
   RewriteRule ^$ - [L]
   RewriteRule ^index\.html$ - [L]

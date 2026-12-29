@@ -29,6 +29,7 @@ const MultiStepForm = () => {
     accommodation: '',
     interests: [],
     destinations: paramDest ? [paramDest.charAt(0).toUpperCase() + paramDest.slice(1).toLowerCase()] : [],
+    referralSource: '',
     notes: '',
   });
 
@@ -106,6 +107,7 @@ const MultiStepForm = () => {
       accommodation: '',
       interests: [],
       destinations: [],
+      referralSource: '',
       notes: '',
     });
     setIsSubmitted(false);
@@ -284,6 +286,51 @@ const MultiStepForm = () => {
         </div>
 
         <div className="form-section-block">
+          <div className="form-group" style={{ marginBottom: '1.25rem' }}>
+            <label className="form-label" htmlFor="form-referral-source">
+              How did you hear about us?
+            </label>
+            <select
+              className="form-control"
+              id="form-referral-source"
+              name="referralSource"
+              value={formData.referralSource}
+              onChange={handleInputChange}
+            >
+              <option value="">Select an option (optional)</option>
+              <optgroup label="AI Search &amp; Assistants">
+                <option value="ChatGPT">ChatGPT</option>
+                <option value="Google Gemini">Google Gemini</option>
+                <option value="Perplexity">Perplexity</option>
+                <option value="Other AI Tool (Claude, Copilot, etc.)">Other AI Tool (Claude, Copilot, etc.)</option>
+              </optgroup>
+              <optgroup label="Search Engines">
+                <option value="Google Search">Google Search</option>
+                <option value="Bing / Other Search Engine">Bing / Other Search Engine</option>
+              </optgroup>
+              <optgroup label="Social Media">
+                <option value="Instagram">Instagram</option>
+                <option value="YouTube">YouTube</option>
+                <option value="Facebook">Facebook</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="Reddit">Reddit</option>
+                <option value="X (Twitter)">X (Twitter)</option>
+                <option value="Pinterest">Pinterest</option>
+              </optgroup>
+              <optgroup label="Travel Platforms &amp; Guides">
+                <option value="TripAdvisor">TripAdvisor</option>
+                <option value="Tourist.com">Tourist.com</option>
+                <option value="Travel Blog / Article">Travel Blog / Article</option>
+              </optgroup>
+              <optgroup label="Referrals &amp; In-Person">
+                <option value="Friend / Family (In-Person Referral)">Friend / Family (In-Person Referral)</option>
+                <option value="Hotel / Concierge Referral">Hotel / Concierge Referral</option>
+                <option value="Past Guest / Returning Traveler">Past Guest / Returning Traveler</option>
+              </optgroup>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
           <div className="form-group">
             <label className="form-label" htmlFor="form-notes">Additional Notes or Special Requirements</label>
             <textarea

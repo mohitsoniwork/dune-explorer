@@ -105,8 +105,7 @@ const PalaceHotels = () => {
         <img
           src="/images/Udaipur/pexels-kushal-verma-123877130-9952977.jpg"
           alt="Luxury Rajasthan Palace Hotels"
-          className="guide-hero-img"
-        />
+          className="guide-hero-img" width="1500" height="1000" fetchPriority="high" />
         <div className="guide-hero-overlay"></div>
         <motion.div
           className="guide-hero-content"
@@ -289,7 +288,7 @@ const PalaceHotels = () => {
                   Enquire Palace Itinerary
                 </Link>
                 <a
-                  href="https://wa.me/916375060566?text=Hello%20Dune%20Explorer,%20I%20would%20like%20to%20plan%20a%20luxury%20Rajasthan%20palace%20hotel%20tour"
+                  href="https://wa.me/919950620566?text=Hello%20Dune%20Explorer,%20I%20would%20like%20to%20plan%20a%20luxury%20Rajasthan%20palace%20hotel%20tour"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="sidebar-whatsapp-btn"
@@ -334,7 +333,7 @@ const PalaceHotels = () => {
           </h2>
           <div className="related-guides-grid">
             <Link to="/luxury-jaisalmer-desert-camps" className="related-card">
-              <img src="/images/jaisalmer-dunes.jpg" alt="Luxury Jaisalmer Desert Camps" className="related-card-img" />
+              <img src="/images/jaisalmer-dunes.jpg" alt="Luxury Jaisalmer Desert Camps" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Luxury Jaisalmer Desert Camp Stay</h3>
                 <span className="related-card-tag">Desert Glamping</span>
@@ -344,7 +343,7 @@ const PalaceHotels = () => {
             </Link>
 
             <Link to="/palace-on-wheels-vs-royal-rajasthan" className="related-card">
-              <img src="/images/Jaisalmer/pexels-axp-photography-500641970-19160088.jpg" alt="Luxury Trains Rajasthan" className="related-card-img" />
+              <img src="/images/Jaisalmer/pexels-axp-photography-500641970-19160088.jpg" alt="Luxury Trains Rajasthan" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">Palace on Wheels vs Royal Rajasthan</h3>
                 <span className="related-card-tag">Luxury Rail</span>
@@ -354,7 +353,7 @@ const PalaceHotels = () => {
             </Link>
 
             <Link to="/luxury-rajasthan-tour-cost" className="related-card">
-              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" />
+              <img src="/images/jaipur/DSC_5623-01.jpeg" alt="Rajasthan Tour Cost" className="related-card-img" width="640" height="420" loading="lazy" />
               <div className="related-card-body">
                 <h3 className="related-card-title">How Much Does a Luxury Rajasthan Tour Cost?</h3>
                 <span className="related-card-tag">Pricing Guide</span>

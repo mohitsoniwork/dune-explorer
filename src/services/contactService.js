@@ -20,6 +20,7 @@ async function forwardToSheets(formData) {
       accommodation: formData.accommodation || 'Not specified',
       interests: Array.isArray(formData.interests) ? formData.interests.join(', ') : (formData.interests || 'None selected'),
       destinations: Array.isArray(formData.destinations) ? formData.destinations.join(', ') : (formData.destinations || 'None selected'),
+      referralSource: formData.referralSource || 'Not specified',
       notes: formData.notes || 'No special requests',
       consent: formData.consent ?? true,
     };
@@ -51,6 +52,7 @@ async function forwardToEmail(formData, isDuplicate = false) {
 
   const name = formData.name || 'Explorer';
   const subjectPrefix = isDuplicate ? '🔁 Existing Customer Query' : '🆕 New Customer Query';
+  const referralSource = formData.referralSource || 'Not specified';
   const params = {
     subject: `${subjectPrefix} — ${name}`,
     name,
@@ -62,6 +64,7 @@ async function forwardToEmail(formData, isDuplicate = false) {
     accommodation: formData.accommodation || 'Not specified',
     interests: Array.isArray(formData.interests) ? formData.interests.join(', ') : (formData.interests || 'None selected'),
     destinations: Array.isArray(formData.destinations) ? formData.destinations.join(', ') : (formData.destinations || 'None selected'),
+    referral_source: referralSource,
     notes: formData.notes || 'No special requests',
     timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
   };
